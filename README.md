@@ -1,44 +1,57 @@
-# GRG-GRQ-Catalog (ASKAP / CASDA Southern-Sky Catalog, v1.0)
-
-**End-to-end reproducible repository** for independent scientific auditing of **44 newly identified southern-sky Giant Radio Galaxy / Quasar (GRG/GRQ) systems** ($D_{\rm proj} \ge 0.7\,\mathrm{Mpc}$, *Planck* 2018 cosmology) mined from public **ASKAP** archival data via **CASDA**.
+# Southern-Sky Catalog of 44 Candidate Giant Radio Galaxy / Quasar Systems from Public ASKAP Archival Data (v1.1)
 
 - **Author:** Tan Hung Nguyen (ORCID: [0009-0005-7802-7881](https://orcid.org/0009-0005-7802-7881))
 - **Affiliation:** Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam
 - **Contact:** `seseiu25010@student.hcmiu.edu.vn` (institutional) / `nicknguyen123462@gmail.com` (permanent)
-- **Target Journal:** *Publications of the Astronomical Society of Australia (PASA)* (Draft v0 included)
-- **License:** `CC-BY-4.0`
+- **Release date (UTC):** `2026-12-21`
+- **Catalog version:** `v1.1` (synced from audit-remediated master catalog `v9`)
+- **License:** Creative Commons Attribution 4.0 International (`CC-BY-4.0`)
 
-## Catalog Summary (`v1.0` / master `v8`)
+## Summary
 
-| Subset | Count | Verification Status |
-| :--- | ---: | :--- |
-| **Table 1 (`z_spec` GRGs/GRQs)** | **28** | `0` hits in 17,925 VizieR GRG/GRQ rows · `SciX/NASA ADS` CLEAN · `arXiv API` CLEAN · `unWISE-neo7` + `Milliquas v8` + `SDSS DR16Q` + `Gaia DR3` CLEAN |
-| **Table 2 (`z_phot` candidates)** | **16** | `0` hits in 17,925 VizieR GRG/GRQ rows · `SciX/NASA ADS` CLEAN · `arXiv API` CLEAN (`0` remaining HTTP 429) · `unWISE-neo7` CLEAN |
-| **Known GRG re-detected (excluded)** | **1** | `B4_7 J034208-0435` (*Villarreal Hernández & Andernach 2018*, `2018arXiv180807178V`) |
-| **Audited Holds / Rejects / NaN ledger** | **53** | Includes real interlopers caught (e.g., `B7A_05 = PKS 0101-025`, `z_spec=2.03184` vs host `3.0964`) & 5 Table 1 downgrades (`#11, #23, N8, M14, B5C_11`) |
+End-to-end reproducible repository for independent scientific auditing of **44 candidate southern-sky Giant Radio Galaxy / Quasar (GRG/GRQ) systems** mined from public **ASKAP** archival data via **CASDA** (accompanying Draft v1.1 prepared for *PASA*).
 
-## Repository Structure
+- **Native radio cutouts:** `data/casda_fits/b1..b7/` (`99` CASDA `taylor.0` FITS cutouts, `94` finite, `5` all-NaN).
+- **Phase 4 v2 bundle:** `data/phase4_v2_bundle/rnaas_verification_bundle.zip`.
+- **Raw Phase 5 JSON outputs:** `results/phase5/`.
+- **Forensic overlays:** `proofs/` (`t1_unwise_zooms/`, `b7_zooms/`).
+- **Manuscript draft:** `paper/pasa_paper1/` (`main.tex`, `tables_generated.tex`, `references.bib`, `figures/`).
+- **Reproducible scripts:** `scripts/`.
+- **Full repo checksums:** `SHA256SUMS_REPO.txt` (LF-normalized via `.gitattributes`). All radio morphology measurements are derived from public archival **ASKAP** continuum cutouts accessed via the CSIRO ASKAP Science Data Archive (**CASDA**; EMU, RACS-mid/low/high, FLASH, and WALLABY surveys).
 
-| Path | Contents |
+- **Table 1 (`table1_zspec_grgs.csv`) — `28` candidate giant radio systems with spectroscopic host redshifts (`z_spec`):** All `28` return `0` matches within `120"` in 17,925 rows from 9 public VizieR GRG/GRQ catalogs and `0` hits in `arXiv API` queries. Host `z_spec` values do not by themselves prove physical association between disconnected lobes; individual flags and edge-clipping notes are preserved.
+- **Table 2 (`table2_zphot_candidates.csv`) — `16` photometric-redshift (`z_phot`) GRG candidates:** All `16` return `0` matches within `120"` in the 17,925-row VizieR GRG/GRQ compilation and `0` hits in `arXiv API` queries (`HTTP 429` remaining: `0`). Strictly segregated from Table 1 (`z_spec`).
+- **Known GRG re-detected (`known_redetected.csv`) — `1` system:** `B4_7 J034208-0435` (`Villarreal Hernández & Andernach 2018`, `2018arXiv180807178V`), explicitly excluded from the new candidate count.
+- **Audited processing ledger (`holds_rejects_ledger.csv`) — `53` entries:** Contains `25` rejections, `20` holds, `5` `HOLD_INTERLOPER` downgrades from Table 1 (`#11, #23, N8, M14, B5C_11`), and `3` NaN retry entries (not 53 independent extra systems).
+
+## Key `v1.1` Remediation Fixes (from Independent Audit)
+
+- Corrected `J234258.7-292203` redshift typo `0.964 -> 0.8157` (`2QZ Z_BEST=0.8157`, `QUALBEST=11`, `VII/241` `r=0.44"`, `VII/294` `z=0.816`), `isl=1i` on `FLASH SB81017`.
+- Aligned Phase 4 metadata: `J023435` (`2i` inside `r≤96"` aperture), `J000416` (`RACS`), `J003132` (`1i` on EMU), and populated `z_type="z_phot"` across all Table 2 rows.
+- Updated 6 Batch 7 `ref` entries from stale `arX=429` to `arX=0 (retried OK)`.
+- Normalized all text files to `LF` line endings for deterministic cross-platform SHA-256 verification.
+
+## Files Included
+
+| File | Description |
 | :--- | :--- |
-| `catalog/` | Clean CSV tables (`table1_zspec_grgs.csv`, `table2_zphot_candidates.csv`, `known_redetected.csv`, `holds_rejects_ledger.csv`), JSON master catalog, `CITATION.cff`, `SHA256SUMS.txt` |
-| `data/casda_fits/b1..b7/` | All **99 native CASDA `taylor.0` FITS cutouts** (`12.86 MB`) for independent re-measurement of RMS, contours, angular extent, and `D_proj` |
-| `data/phase4_v2_bundle/` | `rnaas_verification_bundle.zip` (Phase 4 v2 verification bundle, included: `True`, `10.40 MB`) |
-| `results/phase5/` | All **30 raw JSON measurement, cross-match, arXiv, interloper-audit, and Track C null-control outputs** |
-| `proofs/` | Forensic multi-wavelength overlay sheets (`t1_unwise_zooms/`, `b7_zooms/` — **10 PNGs**) |
-| `paper/pasa_paper1/` | Draft v0 LaTeX manuscript (`main.tex`, `tables_generated.tex`, `references.bib`, `figures/fig1..fig3.png`) |
-| `docs/` | Human-readable master catalog (`16_paper1_master_grg_catalog.md`) |
-| `scripts/` | Audit, packaging, and figure-generation Python scripts (8 scripts) |
-| `SHA256SUMS_REPO.txt` | SHA-256 checksums for every file in this repository |
+| `table1_zspec_grgs.csv` | `28` candidate giant radio systems with host `z_spec` |
+| `table2_zphot_candidates.csv` | `16` candidate giant radio systems with `z_phot` |
+| `known_redetected.csv` | `1` previously published GRG re-detected and excluded |
+| `holds_rejects_ledger.csv` | `53` processing ledger entries (holds, rejects, downgrades, NaN retries) |
+| `paper1_master_grg_catalog_v8.json` | Canonical JSON master catalog (updated to `v9` schema inside) |
+| `table1_interloper_audit.json` | Retroactive Table 1 interloper audit log (`#13` & `#18` flags noted) |
+| `casda_p5_b7_arxiv.json` | Batch 7 `arXiv API` retry log (`0` remaining `HTTP 429`) |
+| `track_c_null_fixed.json` | `Track C` separation vs azimuthally shuffled null comparison |
+| `CITATION.cff` | Citation metadata (CFF 1.2.0) |
+| `SHA256SUMS.txt` | LF-normalized SHA-256 checksums for all files in this deposit |
 
-## End-to-End Scientific Audit Checklist (What to Check)
+## Known Limitations & Open External Checks
 
-1. **Checksum integrity:** Verify `SHA256SUMS_REPO.txt` (and `catalog/SHA256SUMS.txt`).
-2. **Independent FITS re-measurement:** Recompute background RMS, `3σ` / `5σ` connected islands, LAS (arcsec), and Planck 2018 `D_proj` (Mpc) directly from `data/casda_fits/b1..b7/*.fits` and compare against `results/phase5/casda_p5_b1..b7_measurements.json` and `catalog/table1_zspec_grgs.csv`.
-3. **Host & redshift sanity:** Confirm `z_spec` vs `z_phot` segregation (never merge Table 2 into Table 1) and verify `B4_7` stays excluded.
-4. **Interloper gate:** Inspect `proofs/t1_unwise_zooms/` and `proofs/b7_zooms/` to confirm `B7A_05` (`PKS 0101-025`), `B6C_29`, `B6C_14`, `B6C_30`, and the 5 downgraded Table 1 sources (`#11, #23, N8, M14, B5C_11`) are properly excluded from Table 1.
-5. **Known open check:** `SIMBAD TAP` experienced outages (`CDS HTTP 404` / `CfA timeout`) during the final audit and should be re-queried before final journal submission.
-6. **ASKAP calibration caveats:** Flux-scale systematic uncertainties are survey-dependent (`~6%` RACS-mid center, `~10%` RACS-high mosaics, higher near tile edges).
+- **Novelty completeness:** `SIMBAD TAP` experienced outages (`CDS HTTP 404` / `CfA timeout`) during verification, and independent automated full-text `NASA ADS` queries remain open. Zero hits in the 9 VizieR catalogs and `arXiv API` do not guarantee absolute novelty.
+- **Cutout edge-clipping & mask sensitivity:** `M11`, `M1`, `B4_2`, and `B4_3` touch cutout boundaries (wider cutouts recommended); `#3` and `#18` have mask-sensitive LAS; `B3_11` reports the inner `1i` structure only.
+- **ASKAP flux-scale calibration uncertainty:** Approximately `6%` for RACS-mid near field center and `10%` for RACS-high mosaics (higher toward tile edges).
+- **Track C statistical note:** The reported `p = 3.2e-6` is a parametric Poisson tail (`lambda = 55.75`); for `M = 20` Monte Carlo draws, the minimum empirical permutation p-value is `1/(20+1) = 0.0476`.
 
 ## ASKAP / CASDA Acknowledgment
 

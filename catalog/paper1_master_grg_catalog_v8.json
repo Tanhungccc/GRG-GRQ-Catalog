@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-21T09:34:03.156949+00:00",
+  "timestamp_utc": "2026-12-21T10:43:46.505210+00:00",
   "total_table1_zspec": 28,
   "total_table2_zphot": 16,
   "total_paper1": 44,
@@ -16,14 +16,15 @@
     {
       "name": "J234258.7-292203",
       "batch": "Phase4_v2",
-      "z": 0.964,
+      "z": 0.8157,
       "z_type": "z_spec",
       "d_mpc": "1.262-1.308",
-      "isl": "3i",
-      "survey": "EMU/GLEAM-X",
+      "isl": "1i",
+      "survey": "FLASH SB81017 / RACS / GLEAM-X",
       "ref": "RNAAS #1",
-      "note": "\u03b1_SW=-0.82, \u03b1_NE=-0.98 (4.9\u03c3), Mg II 20.2\u03c3",
-      "unwise_gate": "PASS"
+      "note": "CORRECTED from typo z=0.964 -> 2QZ Z_BEST=0.8157 (1i on FLASH SB81017); α_SW=-0.82, α_NE=-0.98 (4.9σ), Mg II 20.2σ",
+      "unwise_gate": "PASS",
+      "z_src": "2QZ (QUALBEST=11; VII/241 r=0.44\", VII/294 z=0.816)"
     },
     {
       "name": "J023435.8-380015",
@@ -31,11 +32,12 @@
       "z": 1.423,
       "z_type": "z_spec",
       "d_mpc": "1.556-1.573",
-      "isl": "3i",
+      "isl": "2i",
       "survey": "EMU SB74400",
       "ref": "RNAAS #2",
-      "note": "C III] 9.1\u03c3, Mg II 10.3\u03c3; blind re-detected in Track C",
-      "unwise_gate": "PASS"
+      "note": "C III] 9.0σ, Mg II 10.3σ; 2i inside r≤96\" aperture (PA 22°); blind re-detected in Track C",
+      "unwise_gate": "PASS",
+      "z_src": "6dFGS (Q=3; Mg II/C III] fit z≈1.411-1.413)"
     },
     {
       "name": "J000416.7-290235",
@@ -44,10 +46,11 @@
       "z_type": "z_spec",
       "d_mpc": "0.841-0.944",
       "isl": "2i",
-      "survey": "EMU",
+      "survey": "RACS (low2/mid/high)",
       "ref": "RNAAS #4",
-      "note": "6dFGS QSO q=4; do not claim definitive backflow bridge",
-      "unwise_gate": "PASS"
+      "note": "6dFGS QSO q=4 (Milliquas z=0.553); multi-band RACS 0.841-0.944 Mpc; do not claim definitive backflow bridge",
+      "unwise_gate": "PASS",
+      "z_src": "6dFGS (Q=4, cz=167392 km/s)"
     },
     {
       "name": "#1 J213644-0027",
@@ -58,9 +61,10 @@
       "isl": "2i",
       "survey": "EMU SB64905",
       "ref": "NED=3,arX=0",
-      "note": "L1/L2 cleared in 45\" zoom; lateral min=-13.8\u03c3 (use 5\u03c3=1.796 Mpc)",
+      "note": "L1/L2 cleared in 45\" zoom; lateral min=-13.8σ (use 5σ=1.796 Mpc)",
       "file": "cutout-2381914-imagecube-397312.fits",
-      "unwise_gate": "PASS"
+      "unwise_gate": "PASS",
+      "z_src": "SDSS DR16Q (z=1.830; zPipe=3.433 noted)"
     },
     {
       "name": "#31 J034443-0155",
@@ -110,7 +114,7 @@
       "isl": "1i",
       "survey": "EMU SB50423",
       "ref": "NED=15,arX=0",
-      "note": "1i unbroken, min=-3.0\u03c3",
+      "note": "1i unbroken, min=-3.0σ; mask-sensitive LAS (133.0\" core-only at 5σ vs 157.1\" w/ branch)",
       "file": "cutout-2381915-imagecube-156115.fits",
       "unwise_gate": "PASS"
     },
@@ -136,7 +140,7 @@
       "isl": "1i",
       "survey": "EMU SB55326",
       "ref": "NED=3,arX=0",
-      "note": "1i; caveat: soft galaxy r\u22483.6\" inside L1 inner contour",
+      "note": "1i; caveat: soft galaxy r≈3.6\" inside L1; JSON flag: P2 4.71\" from SDSS QSO z=2.54731 (detached at 5σ; core+S=0.922 Mpc)",
       "file": "cutout-2381919-imagecube-277052.fits",
       "unwise_gate": "PASS"
     },
@@ -149,7 +153,7 @@
       "isl": "3i",
       "survey": "EMU SB83885",
       "ref": "arX=0",
-      "note": "459\u03c3 core; L1/L2 spotless; caveat: inner N knot sits on 3-4 faint warm galaxies",
+      "note": "459σ core; L1/L2 spotless; caveat: inner N knot sits on 3-4 faint warm galaxies; cutout edge-clipped (wider cutout recommended)",
       "file": "cutout-2382025-imagecube-615949.fits",
       "unwise_gate": "PASS"
     },
@@ -162,7 +166,7 @@
       "isl": "3i",
       "survey": "EMU SB62618",
       "ref": "arX=0",
-      "note": "12.2\u03c3 core; blazing L1 + inward-tailed teardrop L2; spotless",
+      "note": "12.2σ core; blazing L1 + inward-tailed teardrop L2; spotless",
       "file": "cutout-2382027-imagecube-365174.fits",
       "unwise_gate": "PASS"
     },
@@ -175,7 +179,7 @@
       "isl": "1i",
       "survey": "FLASH SB63446",
       "ref": "arX=0",
-      "note": "1i unbroken (FLASH UNCERTAIN flag; RACS-mid SB72567 confirms 1.91 Mpc 2i); 45\" zoom clears L1/L2",
+      "note": "1i unbroken (FLASH UNCERTAIN flag; RACS-mid SB72567 confirms 1.91 Mpc 2i); 45\" zoom clears L1/L2; FLASH cutout edge-clipped",
       "file": "cutout-2382028-imagecube-382484.fits",
       "unwise_gate": "PASS"
     },
@@ -188,7 +192,7 @@
       "isl": "3i",
       "survey": "EMU SB77346",
       "ref": "NED=1,arX=0",
-      "note": "9.8\u03c3 core; aligned teardrop L1/L2; spotless",
+      "note": "9.8σ core; aligned teardrop L1/L2; spotless",
       "file": "cutout-2382030-imagecube-529845.fits",
       "unwise_gate": "PASS"
     },
@@ -201,7 +205,7 @@
       "isl": "1i",
       "survey": "EMU SB74272",
       "ref": "arX=0(B1)",
-      "note": "1i S-/Z-bent giant; 111\u03c3 core unbroken; 45\" zoom clears L1/L2",
+      "note": "1i S-/Z-bent giant; 111σ core; mask-sensitive LAS; JSON flag: P1 1.45\" from QSO z=0.60587 on separate island (>80\" off main)",
       "file": "cutout-2382039-imagecube-488820.fits",
       "unwise_gate": "PASS"
     },
@@ -214,7 +218,7 @@
       "isl": "3i",
       "survey": "EMU SB50423",
       "ref": "arX=0",
-      "note": "111\u03c3 core; mushroom N & crescent S lobes; spotless",
+      "note": "111σ core; mushroom N & crescent S lobes; spotless",
       "file": "cutout-2382034-imagecube-156115.fits",
       "unwise_gate": "PASS"
     },
@@ -253,7 +257,7 @@
       "isl": "1i",
       "survey": "EMU SB62584",
       "ref": "NED=35,arX=429",
-      "note": "1i (3\u03c3) museum-grade FR-II, spotless L1/L2; check ref=35 lit. & arXiv",
+      "note": "1i (3σ) museum-grade FR-II, spotless L1/L2; check ref=35 lit. & arXiv",
       "file": "cutout-2382071-imagecube-361054.fits",
       "unwise_gate": "PASS"
     },
@@ -266,7 +270,7 @@
       "isl": "1i",
       "survey": "EMU SB90028",
       "ref": "NED=34,arX=0",
-      "note": "INNER 1i triple ONLY (detached E edge dot excluded: 5\u03c3=87.2\", 3\u03c3=132.1\", 1097 px); check ref=34 lit.",
+      "note": "INNER 1i triple ONLY (detached E edge dot excluded: 5σ=87.2\", 3σ=132.1\", 1097 px); check ref=34 lit.",
       "file": "cutout-2382068-imagecube-658836.fits",
       "unwise_gate": "PASS"
     },
@@ -281,7 +285,8 @@
       "ref": "NED=7,arX=429",
       "note": "NEDz=0.8858(SLS); textbook FR-II, L1/L2 spotless; check arXiv",
       "file": "cutout-2382079-imagecube-284710.fits",
-      "unwise_gate": "PASS"
+      "unwise_gate": "PASS",
+      "z_src": "SDSS DR16Q (z=0.880; zPipe=0.885701)"
     },
     {
       "name": "B4_2 J011012-0310",
@@ -292,7 +297,7 @@
       "isl": "1i",
       "survey": "EMU SB85722",
       "ref": "NED=12,arX=429",
-      "note": "NEDz=0.2084(SLS); 1i (3\u03c3) / 2i (5\u03c3) textbook FR-II, L1/L2 spotless; check ref=12 & arXiv",
+      "note": "NEDz=0.2084(SLS); 1i (3σ) / 2i (5σ) textbook FR-II, L1/L2 spotless; check ref=12 & arXiv; cutout edge-clipped",
       "file": "cutout-2382080-imagecube-625854.fits",
       "unwise_gate": "PASS"
     },
@@ -305,7 +310,7 @@
       "isl": "2i",
       "survey": "EMU SB89704",
       "ref": "NED=6,VizGRG=0",
-      "note": "Museum-grade 2i FR-II; 186\u03c3 core bridged NW via jet to resolved L1 + SE teardrop L2; -3.6\u03c3, spotless",
+      "note": "Museum-grade 2i FR-II; 186σ core bridged NW via jet to resolved L1 + SE teardrop L2; -3.6σ, spotless",
       "file": "cutout-2382096-imagecube-656088.fits",
       "unwise_gate": "PASS"
     },
@@ -318,7 +323,7 @@
       "isl": "2i",
       "survey": "EMU SB51448",
       "ref": "NED=7,VizGRG=0",
-      "note": "Textbook 2i FR-II; 132\u03c3 core bridged SE into resolved lobe + elongated NW L1; -3.3\u03c3, spotless",
+      "note": "Textbook 2i FR-II; 132σ core bridged SE into resolved lobe + elongated NW L1; -3.3σ, spotless",
       "file": "cutout-2382093-imagecube-173515.fits",
       "unwise_gate": "PASS"
     },
@@ -331,7 +336,7 @@
       "isl": "1i",
       "survey": "EMU SB59253",
       "ref": "NED=5,VizGRG=0",
-      "note": "Textbook unbroken 1i FR-II; 109\u03c3 core bridged N to L2 & S through jet knot to L1; -3.2\u03c3, spotless",
+      "note": "Textbook unbroken 1i FR-II; 109σ core bridged N to L2 & S through jet knot to L1; -3.2σ, spotless",
       "file": "cutout-2382092-imagecube-284710.fits",
       "unwise_gate": "PASS"
     },
@@ -344,7 +349,7 @@
       "isl": "1i",
       "survey": "EMU SB65905",
       "ref": "ADS=CLEAN,arX=0,VizieR=0",
-      "note": "1i unbroken jetted FR-II; 102.3\u03c3 core @0.8\", -4.8\u03c3; spotless dark sky",
+      "note": "1i unbroken jetted FR-II; 102.3σ core @0.8\", -4.8σ; spotless dark sky",
       "file": "cutout-2382120-imagecube-411343.fits",
       "z_src": "SDSS_GAL",
       "rms_uJy": 54.07,
@@ -361,7 +366,7 @@
       "isl": "3i",
       "survey": "EMU SB51448",
       "ref": "ADS=CLEAN,arX=0,VizieR=0",
-      "note": "3i symmetric 1:1 FR-II quasar; 1129.1\u03c3 core @1.2\", -3.3\u03c3; spotless dark sky",
+      "note": "3i symmetric 1:1 FR-II quasar; 1129.1σ core @1.2\", -3.3σ; spotless dark sky; threshold-dependent island count (2i at 3σ / 3i at 5σ in independent audit)",
       "file": "cutout-2382112-imagecube-173515.fits",
       "z_src": "MQ_SPEC:AR",
       "rms_uJy": 50.58,
@@ -378,7 +383,7 @@
       "isl": "3i",
       "survey": "EMU SB62516",
       "ref": "ADS=CLEAN,arX=0,VizieR=0",
-      "note": "3i collimated ~60\" WSW jet; 29.8\u03c3 core @0.8\", -3.3\u03c3; fast 45\" peak hygiene zoom optional",
+      "note": "3i collimated ~60\" WSW jet; 29.8σ core @0.8\", -3.3σ; fast 45\" peak hygiene zoom optional",
       "file": "cutout-2382113-imagecube-351346.fits",
       "z_src": "SDSS_GAL",
       "rms_uJy": 49.89,
@@ -391,36 +396,39 @@
     {
       "name": "J034021.6-311352",
       "batch": "Phase4_v2",
-      "z": "0.336\u00b10.027",
+      "z": "0.336±0.027",
       "z_src": "Duncan22",
       "d_mpc": "0.885-0.907",
       "isl": "1i",
       "survey": "EMU",
       "ref": "RNAAS #3",
-      "note": "X-shaped GRG (wing 159.7\")"
+      "note": "X-shaped GRG (wing 159.7\")",
+      "z_type": "z_phot"
     },
     {
       "name": "J003132.1-201021",
       "batch": "Phase4_v2",
-      "z": "0.694\u00b10.065",
-      "z_src": "SDSS",
+      "z": "0.694±0.065",
+      "z_src": "SDSS DR16 (z_phot=0.6936±0.0647)",
       "d_mpc": "0.867-1.092",
-      "isl": "2i",
+      "isl": "1i",
       "survey": "RACS/EMU",
       "ref": "RNAAS #5",
-      "note": "Cand. GRG; core peak 9.85\" off aperture center"
+      "note": "Cand. GRG; core peak 9.85\" off aperture center",
+      "z_type": "z_phot"
     },
     {
       "name": "B4_3 J043956-1122",
       "batch": "Phase5_B4",
-      "z": "0.508\u00b10.088",
+      "z": "0.508±0.088",
       "z_src": "D22(=MQ0.50)",
-      "d_mpc": "1.463-1.761 (1\u03c3 D22) / 1.613 (MQ)",
+      "d_mpc": "1.463-1.761 (1σ D22) / 1.613 (MQ)",
       "isl": "1i",
       "survey": "EMU SB75089",
-      "ref": "NED=1,arX=429",
-      "note": "#1 z_spec follow-up star! Unbroken 1i cocoon even at 5\u03c3; spotless L1/L2",
-      "file": "cutout-2382081-imagecube-511856.fits"
+      "ref": "NED=1,arX=0 (retried OK)",
+      "note": "#1 z_spec follow-up star! Unbroken 1i cocoon even at 5σ; spotless L1/L2; cutout edge-clipped (wider cutout recommended)",
+      "file": "cutout-2382081-imagecube-511856.fits",
+      "z_type": "z_phot"
     },
     {
       "name": "B4_4 J053301-0912",
@@ -430,21 +438,23 @@
       "d_mpc": "1.336-1.353",
       "isl": "2i",
       "survey": "EMU SB73185",
-      "ref": "NED=1,arX=429",
-      "note": "#2 z_spec follow-up star! Unclipped 6.5' EMU SB73185 2i FR-II; 61\u03c3 core, bright N jet, spotless L1/L2",
-      "file": "cutout-2382103-imagecube-480754.fits"
+      "ref": "NED=1,arX=0 (retried OK)",
+      "note": "#2 z_spec follow-up star! Unclipped 6.5' EMU SB73185 2i FR-II; 61σ core, bright N jet, spotless L1/L2; uses B4_4R cutout in b5",
+      "file": "cutout-2382103-imagecube-480754.fits",
+      "z_type": "z_phot"
     },
     {
       "name": "B4_5 J022133-1357",
       "batch": "Phase5_B4",
-      "z": "1.396\u00b10.289",
+      "z": "1.396±0.289",
       "z_src": "D22(=MQ1.30)",
-      "d_mpc": "1.099-1.135 (1\u03c3 D22) / 1.124 (MQ)",
+      "d_mpc": "1.099-1.135 (1σ D22) / 1.124 (MQ)",
       "isl": "1i",
       "survey": "FLASH SB45835",
-      "ref": "NED=2,arX=429",
-      "note": "1i (3\u03c3) / 2i (5\u03c3) textbook FR-II; Gaia R2 z=1.480; L1/L2 spotless",
-      "file": "cutout-2382083-imagecube-126731.fits"
+      "ref": "NED=2,arX=0 (retried OK)",
+      "note": "1i (3σ) / 2i (5σ) textbook FR-II; Gaia R2 z=1.480; L1/L2 spotless",
+      "file": "cutout-2382083-imagecube-126731.fits",
+      "z_type": "z_phot"
     },
     {
       "name": "B4_6R J015516-1448",
@@ -455,8 +465,9 @@
       "isl": "3i",
       "survey": "RACS-mid SB75519",
       "ref": "VizGRG=0",
-      "note": "RACS-mid SB75519 (replaces all-NaN FLASH SB63397); clean symmetric N-S FR-II triple, 29\u03c3 core, -3.6\u03c3, spotless L1/L2",
-      "file": "cutout-2382104-imagecube-569631.fits"
+      "note": "RACS-mid SB75519 (replaces all-NaN FLASH SB63397); clean symmetric N-S FR-II triple, 29σ core, -3.6σ, spotless L1/L2",
+      "file": "cutout-2382104-imagecube-569631.fits",
+      "z_type": "z_phot"
     },
     {
       "name": "B7A_04 J234413-1117",
@@ -467,7 +478,7 @@
       "isl": "3i",
       "survey": "FLASH_410",
       "ref": "SciX=CLEAN (2012MNRAS.420..878K RA-only), arX=0, unWISE=PASS",
-      "note": "3i inward-cupped FR-II, spotless DR10+unWISE",
+      "note": "3i inward-cupped FR-II, spotless DR10+unWISE; finite_frac=68.1%",
       "file": "cutout-2415564-imagecube-584054.fits",
       "unwise_gate": "PASS"
     },
@@ -518,8 +529,8 @@
       "d_mpc": "2.010-2.127",
       "isl": "3i",
       "survey": "EMU_2149-37",
-      "ref": "SciX=CLEAN (GCN 41608 GW list only), arX=429, unWISE=PASS",
-      "note": "3i symmetric FR-II, 360.5\u03c3 core, spotless DR10+unWISE",
+      "ref": "SciX=CLEAN (GCN 41608 GW list only), arX=0 (retried OK), unWISE=PASS",
+      "note": "3i symmetric FR-II, 360.5σ core, spotless DR10+unWISE",
       "file": "cutout-2415568-imagecube-662688.fits",
       "unwise_gate": "PASS"
     },
@@ -531,8 +542,8 @@
       "d_mpc": "1.387-1.404",
       "isl": "1i",
       "survey": "EMU_0251-09A",
-      "ref": "SciX=CLEAN (numeric collisions only), arX=429, unWISE=PASS",
-      "note": "1i unbroken FR-II, 537.2\u03c3 core, spotless DR10+unWISE",
+      "ref": "SciX=CLEAN (numeric collisions only), arX=0 (retried OK), unWISE=PASS",
+      "note": "1i unbroken FR-II, 537.2σ core, spotless DR10+unWISE",
       "file": "cutout-2415558-imagecube-658836.fits",
       "unwise_gate": "PASS"
     },
@@ -544,7 +555,7 @@
       "d_mpc": "1.281-1.306",
       "isl": "1i",
       "survey": "RACS_2133-18",
-      "ref": "SciX=CLEAN (PASA 43 e136 compact HI search, non-GRG), arX=429, unWISE=PASS",
+      "ref": "SciX=CLEAN (PASA 43 e136 compact HI search, non-GRG), arX=0 (retried OK), unWISE=PASS",
       "note": "1i unbroken FR-II, spotless DR10+unWISE",
       "file": "cutout-2415571-imagecube-249518.fits",
       "unwise_gate": "PASS"
@@ -557,7 +568,7 @@
       "d_mpc": "0.998-1.011",
       "isl": "3i",
       "survey": "RACS_0138-14",
-      "ref": "SciX=CLEAN (0 hits), arX=429, unWISE=PASS",
+      "ref": "SciX=CLEAN (0 hits), arX=0 (retried OK), unWISE=PASS",
       "note": "3i shallow RACS-mid matching NVSS double, spotless DR10+unWISE",
       "file": "cutout-2415572-imagecube-88694.fits",
       "unwise_gate": "PASS"
@@ -570,7 +581,7 @@
       "d_mpc": "1.632-1.654",
       "isl": "3i",
       "survey": "EMU_2234+00A",
-      "ref": "SciX=CLEAN (HDF-S Dec=-60.5\u00b0 collision), arX=429, unWISE=PASS",
+      "ref": "SciX=CLEAN (HDF-S Dec=-60.5° collision), arX=0 (retried OK), unWISE=PASS",
       "note": "3i inward-cupped FR-II, spotless DR10+unWISE",
       "file": "cutout-2415560-imagecube-527800.fits",
       "unwise_gate": "PASS"
@@ -583,7 +594,7 @@
       "d_mpc": "1.040-1.067",
       "isl": "1i",
       "survey": "WALLABY_0532-16A",
-      "ref": "SciX=CLEAN (LMC Dec=-69\u00b0 collisions), arX=429, unWISE=PASS",
+      "ref": "SciX=CLEAN (LMC Dec=-69° collisions), arX=0 (retried OK), unWISE=PASS",
       "note": "1i unbroken twin-plume giant (verify waist host), spotless DR10+unWISE",
       "file": "cutout-2415573-imagecube-562785.fits",
       "unwise_gate": "PASS"
@@ -604,7 +615,7 @@
       "status": "CANDIDATE_HOLD",
       "z": "0.5494",
       "d_mpc": "2.921-2.961",
-      "note": "Severe -23.6\u03c3 ripples + 2 bright optical objects inside L1 magenta contour (r<=14\"); no bridge"
+      "note": "Severe -23.6σ ripples + 2 bright optical objects inside L1 magenta contour (r<=14\"); no bridge"
     },
     {
       "batch": "Phase5_B2",
@@ -620,7 +631,7 @@
       "status": "REJECT",
       "z": "0.4085",
       "d_mpc": "2.158-2.164",
-      "note": "Chance trio (skewed peanut L2, circular L1, -7.4\u03c3 ripples)"
+      "note": "Chance trio (skewed peanut L2, circular L1, -7.4σ ripples)"
     },
     {
       "batch": "Phase5_B3",
@@ -628,7 +639,7 @@
       "status": "CANDIDATE_HOLD",
       "z": "0.5120",
       "d_mpc": "1.480-1.504",
-      "note": "45\" zoom caught compact orange-red galaxy group RIGHT across L2 peak (r=2.8\"/4\"); needs VLASS/\u03b1"
+      "note": "45\" zoom caught compact orange-red galaxy group RIGHT across L2 peak (r=2.8\"/4\"); needs VLASS/α"
     },
     {
       "batch": "Phase5_B3",
@@ -636,7 +647,7 @@
       "status": "CANDIDATE_HOLD",
       "z": "3.3930",
       "d_mpc": "0.946-0.980",
-      "note": "QSO core confirmed & L1 (7.1\u03c3) dark sky, but 19:1 asymmetry unbridged; needs unWISE/VHS + \u03b1 + z_spec verify"
+      "note": "QSO core confirmed & L1 (7.1σ) dark sky, but 19:1 asymmetry unbridged; needs unWISE/VHS + α + z_spec verify"
     },
     {
       "batch": "Phase5_B3",
@@ -644,7 +655,7 @@
       "status": "CANDIDATE_HOLD",
       "z": "0.6780",
       "d_mpc": "1.451-1.463",
-      "note": "L1 dark sky in 45\" zoom, but 2.5:1 asymmetry + unresolved L1; check ref=12 + VLASS/\u03b1"
+      "note": "L1 dark sky in 45\" zoom, but 2.5:1 asymmetry + unresolved L1; check ref=12 + VLASS/α"
     },
     {
       "batch": "Phase5_B3",
@@ -660,7 +671,7 @@
       "status": "CANDIDATE_HOLD",
       "z": "0.3210",
       "d_mpc": "1.002-1.019",
-      "note": "Unbridged circular dots (~10-15\u00b0 bend); lean REJECT"
+      "note": "Unbridged circular dots (~10-15° bend); lean REJECT"
     },
     {
       "batch": "Phase5_B3",
@@ -668,7 +679,7 @@
       "status": "CANDIDATE_HOLD",
       "z": "0.6650",
       "d_mpc": "1.299-1.323",
-      "note": "Weak C with 45\u00b0-misaligned tail; mixed lobes"
+      "note": "Weak C with 45°-misaligned tail; mixed lobes"
     },
     {
       "batch": "Phase5_B3",
@@ -716,7 +727,7 @@
       "status": "CANDIDATE_HOLD",
       "z": 0.6855,
       "d_mpc": "1.866-1.919",
-      "reason": "Weak 9\u03c3 core, unbridged circular N + double S blob; crowded field"
+      "reason": "Weak 9σ core, unbridged circular N + double S blob; crowded field"
     },
     {
       "batch": "Phase5_B5",
@@ -732,7 +743,7 @@
       "status": "CANDIDATE_HOLD",
       "z": 1.525,
       "d_mpc": "1.877-1.909",
-      "reason": "39\u03c3 core, unbridged 2:1 asymmetry (circular L1 vs skewed L2); ref=14"
+      "reason": "39σ core, unbridged 2:1 asymmetry (circular L1 vs skewed L2); ref=14"
     },
     {
       "batch": "Phase5_B5",
@@ -740,7 +751,7 @@
       "status": "CANDIDATE_HOLD",
       "z": 0.4227,
       "d_mpc": "1.408-1.428",
-      "reason": "25\u03c3 core, unbridged circular N dot + oval S lobe; borderline REJECT"
+      "reason": "25σ core, unbridged circular N dot + oval S lobe; borderline REJECT"
     },
     {
       "batch": "Phase5_B5",
@@ -756,7 +767,7 @@
       "status": "REJECT",
       "z": 0.6136,
       "d_mpc": "1.731-1.750",
-      "reason": "Weak 14\u03c3 core, non-collinear field, bright blue spiral on W dot"
+      "reason": "Weak 14σ core, non-collinear field, bright blue spiral on W dot"
     },
     {
       "batch": "Phase5_B5",
@@ -764,7 +775,7 @@
       "status": "REJECT",
       "z": 0.3831,
       "d_mpc": "1.231-1.251",
-      "reason": "Weak 5\u03c3 core, circular unbridged dots across >80\" voids"
+      "reason": "Weak 5σ core, circular unbridged dots across >80\" voids"
     },
     {
       "batch": "Phase5_B5",
@@ -772,7 +783,7 @@
       "status": "REJECT",
       "z": 0.245,
       "d_mpc": "0.830-0.838",
-      "reason": "Weak 26\u03c3 core surrounded by bright unrelated E/ENE/W sources"
+      "reason": "Weak 26σ core surrounded by bright unrelated E/ENE/W sources"
     },
     {
       "batch": "Phase5_B5",
@@ -780,7 +791,7 @@
       "status": "REJECT",
       "z": 0.5086,
       "d_mpc": "1.537-1.794",
-      "reason": "Weak 8\u03c3 core, messy unaligned field"
+      "reason": "Weak 8σ core, messy unaligned field"
     },
     {
       "batch": "Phase5_B5",
@@ -788,7 +799,7 @@
       "status": "REJECT",
       "z": 0.3746,
       "d_mpc": "1.046-1.068",
-      "reason": "Weak 8\u03c3 core, unbridged dots + bright optical galaxy on L1"
+      "reason": "Weak 8σ core, unbridged dots + bright optical galaxy on L1"
     },
     {
       "name": "B6C_30 J005448-1014",
@@ -796,7 +807,7 @@
       "z": 1.7432,
       "d_mpc": "2.279-2.310",
       "status": "REJECT",
-      "reason": "DOWNGRADED by 45\" zoom: L1 N sits dead-center on bright blue-white QSO/AGN with 12.9\u03c3 VLASS point core (C+L2 is ~0.5 Mpc only, NOT 2.28 Mpc)",
+      "reason": "DOWNGRADED by 45\" zoom: L1 N sits dead-center on bright blue-white QSO/AGN with 12.9σ VLASS point core (C+L2 is ~0.5 Mpc only, NOT 2.28 Mpc)",
       "file": "cutout-2382108-imagecube-361054.fits"
     },
     {
@@ -805,7 +816,7 @@
       "z": 0.7595,
       "d_mpc": "1.710-1.731",
       "status": "CANDIDATE_HOLD",
-      "reason": "137\u03c3 core, spotless dark sky, slightly elongated L1/broad L2, unbridged ~90-120\" voids; needs 45\" zoom + VLASS/\u03b1",
+      "reason": "137σ core, spotless dark sky, slightly elongated L1/broad L2, unbridged ~90-120\" voids; needs 45\" zoom + VLASS/α",
       "file": "cutout-2382106-imagecube-357266.fits"
     },
     {
@@ -814,7 +825,7 @@
       "z": 0.4848,
       "d_mpc": "1.474-1.559",
       "status": "REJECT",
-      "reason": "DOWNGRADED by unWISE-neo7: L1 (32.7\u03c3 EMU, 4.8\u03c3 VLASS) sits dead-center (r=0.0\") on blazing warm-orange mid-IR AGN interloper",
+      "reason": "DOWNGRADED by unWISE-neo7: L1 (32.7σ EMU, 4.8σ VLASS) sits dead-center (r=0.0\") on blazing warm-orange mid-IR AGN interloper",
       "file": "cutout-2382111-imagecube-386768.fits"
     },
     {
@@ -823,7 +834,7 @@
       "z": 0.6777,
       "d_mpc": "1.914-2.013",
       "status": "CANDIDATE_HOLD",
-      "reason": "Razor perp=0.4\", dark sky on elongated L1/L2, unbridged 19.9\u03c3 core + NNE double; needs 45\" zoom + VLASS/\u03b1",
+      "reason": "Razor perp=0.4\", dark sky on elongated L1/L2, unbridged 19.9σ core + NNE double; needs 45\" zoom + VLASS/α",
       "file": "cutout-2382110-imagecube-365174.fits"
     },
     {
@@ -832,7 +843,7 @@
       "z": 0.5365,
       "d_mpc": "1.690-1.730",
       "status": "REJECT",
-      "reason": "DOWNGRADED by unWISE-neo7: L2 (114.9\u03c3 EMU, 21.7\u03c3 VLASS) sits dead-center (r=0.0\") on blazing warm-orange mid-IR AGN interloper",
+      "reason": "DOWNGRADED by unWISE-neo7: L2 (114.9σ EMU, 21.7σ VLASS) sits dead-center (r=0.0\") on blazing warm-orange mid-IR AGN interloper",
       "file": "cutout-2382107-imagecube-365174.fits"
     },
     {
@@ -841,7 +852,7 @@
       "z": 0.5522,
       "d_mpc": "1.631-1.654",
       "status": "REJECT",
-      "reason": "Chance trio: unbridged circular 280\u03c3 core + circular L1 + bright unaligned field dots",
+      "reason": "Chance trio: unbridged circular 280σ core + circular L1 + bright unaligned field dots",
       "file": "cutout-2382115-imagecube-623483.fits"
     },
     {
@@ -859,7 +870,7 @@
       "z": 0.5282,
       "d_mpc": "1.807-1.833",
       "status": "REJECT",
-      "reason": "Weak 6.1\u03c3 core, confused 3-source L2 clump, likely optical interloper inside L1",
+      "reason": "Weak 6.1σ core, confused 3-source L2 clump, likely optical interloper inside L1",
       "file": "cutout-2382119-imagecube-637227.fits"
     },
     {
@@ -868,7 +879,7 @@
       "z": 0.9217,
       "d_mpc": "1.484-1.643",
       "status": "REJECT",
-      "reason": "Messy 5i field, weak 15\u03c3 core, unbridged compact dots amid equally bright field sources",
+      "reason": "Messy 5i field, weak 15σ core, unbridged compact dots amid equally bright field sources",
       "file": "cutout-2382121-imagecube-276918.fits"
     },
     {
@@ -886,7 +897,7 @@
       "z": 0.5421,
       "d_mpc": "1.703-1.821",
       "status": "REJECT",
-      "reason": "32.9\u03c3 core real, but unbridged 4i with compact L1/L2 (L1 touches bright galaxy/pair)",
+      "reason": "32.9σ core real, but unbridged 4i with compact L1/L2 (L1 touches bright galaxy/pair)",
       "file": "cutout-2382116-imagecube-623483.fits"
     },
     {
@@ -904,7 +915,7 @@
       "z": 0.5748,
       "d_mpc": "1.621-1.649",
       "status": "REJECT",
-      "reason": "Chaotic 5i field, weak 14\u03c3 core with adjacent WSW dot, circular unresolved L1/L2",
+      "reason": "Chaotic 5i field, weak 14σ core with adjacent WSW dot, circular unresolved L1/L2",
       "file": "cutout-2382122-imagecube-624650.fits"
     },
     {
@@ -913,7 +924,7 @@
       "z": 0.5383,
       "d_mpc": "1.733-1.758",
       "status": "REJECT",
-      "reason": "Weak 5.4\u03c3 core + circular unresolved L1/L2 dots + 5i clutter across ~120\" voids",
+      "reason": "Weak 5.4σ core + circular unresolved L1/L2 dots + 5i clutter across ~120\" voids",
       "file": "cutout-2382114-imagecube-656088.fits"
     },
     {
@@ -923,7 +934,7 @@
       "z_type": "z_spec",
       "d_mpc": "1.756-1.787",
       "status": "REJECT",
-      "reason": "SMOKING-GUN INTERLOPER on L2: PKS 0101-025 (SDSS J010417.17-021538.5), independent z_spec=2.03184 radio-loud quasar (Milliquas v8, Gaia DR3 Plx=0.177\u00b10.245 mas, M_i=-27.42, 470.9\u03c3 VLASS 14\" double) vs HOST z_spec=3.0964!",
+      "reason": "SMOKING-GUN INTERLOPER on L2: PKS 0101-025 (SDSS J010417.17-021538.5), independent z_spec=2.03184 radio-loud quasar (Milliquas v8, Gaia DR3 Plx=0.177±0.245 mas, M_i=-27.42, 470.9σ VLASS 14\" double) vs HOST z_spec=3.0964!",
       "file": "cutout-2415552-imagecube-626302.fits"
     },
     {
@@ -933,7 +944,7 @@
       "z_type": "z_spec",
       "d_mpc": "0.893-0.928",
       "status": "REJECT",
-      "reason": "Weak 6.7\u03c3 core, circular unbridged L1, bright unWISE-neo7 + LS-DR10 galaxy/IR interloper on L2",
+      "reason": "Weak 6.7σ core, circular unbridged L1, bright unWISE-neo7 + LS-DR10 galaxy/IR interloper on L2",
       "file": "cutout-2415555-imagecube-510992.fits"
     },
     {
@@ -943,7 +954,7 @@
       "z_type": "z_spec",
       "d_mpc": "1.692-1.958",
       "status": "CANDIDATE_HOLD",
-      "reason": "Confused 5i field, weak 14.3\u03c3 core, brighter unaligned dot between host & L2; lean REJECT unless \u03b1/VLASS connects",
+      "reason": "Confused 5i field, weak 14.3σ core, brighter unaligned dot between host & L2; lean REJECT unless α/VLASS connects",
       "file": "cutout-2415553-imagecube-489348.fits"
     },
     {
@@ -953,7 +964,7 @@
       "z_type": "z_spec",
       "d_mpc": "1.051-1.078",
       "status": "CANDIDATE_HOLD",
-      "reason": "1047\u03c3 core @5.1\", min=-17.4\u03c3 sidelobes, detached L1 dot with faint IR/optical dot in unWISE-neo7; needs 45\" zoom",
+      "reason": "1047σ core @5.1\", min=-17.4σ sidelobes, detached L1 dot with faint IR/optical dot in unWISE-neo7; needs 45\" zoom",
       "file": "cutout-2415563-imagecube-198501.fits"
     },
     {
@@ -963,7 +974,7 @@
       "z_type": "z_spec",
       "d_mpc": "1.588-1.603",
       "status": "CANDIDATE_HOLD",
-      "reason": "Weak 7.3\u03c3 core, circular L1, resolved L2, bright unrelated SSE dot; lean REJECT unless \u03b1/VLASS confirms",
+      "reason": "Weak 7.3σ core, circular L1, resolved L2, bright unrelated SSE dot; lean REJECT unless α/VLASS confirms",
       "file": "cutout-2415554-imagecube-284710.fits"
     },
     {
@@ -973,7 +984,7 @@
       "z_type": "z_phot",
       "d_mpc": "2.207-2.280",
       "status": "CANDIDATE_HOLD",
-      "reason": "z_phot=1.5, 545\u03c3 core, wild curved NW wing/double + min=-15.8\u03c3 artifacts; needs 45\" zooms",
+      "reason": "z_phot=1.5, 545σ core, wild curved NW wing/double + min=-15.8σ artifacts; needs 45\" zooms",
       "file": "cutout-2415566-imagecube-658252.fits"
     },
     {
@@ -983,7 +994,7 @@
       "z_type": "z_phot",
       "d_mpc": "0.903-0.938",
       "status": "CANDIDATE_HOLD",
-      "reason": "z_phot=2.0, shallow noisy 516 \u00b5Jy RACS-mid (7i, 5.6\u03c3 core); dark sky in DR10 & unWISE \u2014 pull deeper EMU",
+      "reason": "z_phot=2.0, shallow noisy 516 µJy RACS-mid (7i, 5.6σ core); dark sky in DR10 & unWISE — pull deeper EMU",
       "file": "cutout-2415569-imagecube-349606.fits"
     },
     {
@@ -1013,7 +1024,7 @@
       "z_type": "z_spec",
       "d_mpc": "1.459-1.495",
       "status": "CANDIDATE_HOLD_INTERLOPER",
-      "reason": "DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P2 (84\") SSW lobe peak sits r\u22480-1\" on small orange galaxy + clear unWISE IR peak; HOLD pending VLASS/spec-z",
+      "reason": "DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P2 (84\") SSW lobe peak sits r≈0-1\" on small orange galaxy + clear unWISE IR peak; HOLD pending VLASS/spec-z",
       "file": "cutout-2381917-imagecube-156115.fits"
     },
     {
@@ -1033,7 +1044,7 @@
       "z_type": "z_spec",
       "d_mpc": "2.254-2.281",
       "status": "CANDIDATE_HOLD_INTERLOPER",
-      "reason": "DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P2 (84\") NE (338\u03c3) lobe peak sits r=0.0\" dead-center on blazing golden-white elliptical + bright unWISE IR source; HOLD pending VLASS/spec-z",
+      "reason": "DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P2 (84\") NE (338σ) lobe peak sits r=0.0\" dead-center on blazing golden-white elliptical + bright unWISE IR source; HOLD pending VLASS/spec-z",
       "file": "cutout-2382026-imagecube-227182.fits"
     },
     {
@@ -1043,7 +1054,7 @@
       "z_type": "z_spec",
       "d_mpc": "1.934-1.958",
       "status": "CANDIDATE_HOLD_INTERLOPER",
-      "reason": "DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P1 (76\") SE (91\u03c3) lobe peak sits r=0.0\" dead-center on inclined golden elliptical + bright unWISE IR source; HOLD pending VLASS/spec-z",
+      "reason": "DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P1 (76\") SE (91σ) lobe peak sits r=0.0\" dead-center on inclined golden elliptical + bright unWISE IR source; HOLD pending VLASS/spec-z",
       "file": "cutout-2382037-imagecube-626302.fits"
     },
     {
@@ -1110,29 +1121,30 @@
     ]
   },
   "open_gates": [
-    "SIMBAD TAP (CDS 404 / CfA timeout on 2026-12-20T16:40Z)",
-    "SciX/ADS full-text verification for all Phase 5 confirmed GRGs (prioritize NED ref>=10: B3_14, B3_11, B3_4, B4_2, B4_7, #3, #11, #31)",
-    "arXiv API tail re-check after HTTP 429 cooldown (B3_12, B3_13, B3_14, B4_1..B4_7)",
-    "Missing GRG catalogs: Dabhade+2020b/c, Oei+2023, Andernach+2021, full SAGAN (1,308 rows)",
-    "Wider 6.5' cutouts for B4_4 & B4_7 (bottom-edge kiss on L1) + RACS-mid retry for B4_6 (all-NaN)"
+    "SIMBAD TAP outage (CDS HTTP 404 / CfA timeout) — retry prior to journal submission",
+    "Independent full-text ADS search (SciX manual checks done; automated full-text audit pending)",
+    "Wider cutouts recommended for edge-clipped fields: M11, M1, B4_2, B4_3",
+    "Explicit measurement masks recommended for bent/branched sources: #3, #18",
+    "Pending VLASS/spec-z follow-up for 5 HOLD_INTERLOPER systems (#11, #23, N8, M14, B5C_11)"
   ],
   "known_redetected": [
     {
       "name": "B4_7 J034208-0435",
       "batch": "Phase5_B4",
-      "z": "0.316\u00b10.096*",
+      "z": "0.316±0.096*",
       "z_src": "D22 vs MQ=0.80",
-      "d_mpc": "0.821-1.262 (1\u03c3 D22) / 1.728 (MQ)",
+      "d_mpc": "0.821-1.262 (1σ D22) / 1.728 (MQ)",
       "isl": "1i",
       "survey": "FLASH SB72143",
       "ref": "NED=11,arX=429",
-      "note": "*CONFLICT z_D22=0.316 vs MQ=0.800 (still >0.7 Mpc even at z-1\u03c3!); rms=466\u00b5Jy, bottom kiss on L1, E spur hits warm gal",
+      "note": "*CONFLICT z_D22=0.316 vs MQ=0.800 (still >0.7 Mpc even at z-1σ!); rms=466µJy, bottom kiss on L1, E spur hits warm gal",
       "file": "cutout-2382085-imagecube-473679.fits",
       "status": "PRIOR_GRG",
-      "prior_ref": "Villarreal Hern\u00e1ndez & Andernach (2018), 2018arXiv180807178V (LAS=3.28', z_phot=0.3, LLS=0.88 Mpc, 2RXS J034208.1-043539)",
+      "prior_ref": "Villarreal Hernández & Andernach (2018), 2018arXiv180807178V (LAS=3.28', z_phot=0.3, LLS=0.88 Mpc, 2RXS J034208.1-043539)",
       "retry_file": "cutout-2382105-imagecube-559153.fits",
-      "retry_note": "6.5' RACS-mid SB70902 unclipped check: 1.660-1.699 Mpc, 208\u03c3 core, -3.8\u03c3"
+      "retry_note": "6.5' RACS-mid SB70902 unclipped check: 1.660-1.699 Mpc, 208σ core, -3.8σ"
     }
   ],
-  "b7_zphot_pending_novelty": []
+  "b7_zphot_pending_novelty": [],
+  "catalog_version": "v9 (audit-remediated v1.1)"
 }

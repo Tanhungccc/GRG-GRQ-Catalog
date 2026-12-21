@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate PASA Paper #1 LaTeX manuscript, tables (from master JSON), and verified .bib."""
+"""Generate PASA Paper #1 LaTeX manuscript (Draft v1.1), tables (from master v9 JSON), and Crossref-verified .bib."""
 import json
 import os
 import zipfile
@@ -32,6 +32,7 @@ def tex_esc(s):
         ("µ", r"$\mu$"),
         ("±", r"$\pm$"),
         ("≈", r"$\approx$"),
+        ("≤", r"$\le$"),
         ("°", r"$^\circ$"),
         ("′", r"$'$"),
         ("″", r"$''$"),
@@ -49,7 +50,6 @@ t2 = cat["table2_zphot_candidates"]
 known = cat["known_redetected"]
 holds = cat["holds_rejects"]
 
-# Build Table 1 & Table 2 LaTeX
 t1_rows = []
 for i, r in enumerate(t1, 1):
     t1_rows.append(
@@ -66,13 +66,12 @@ for i, r in enumerate(t2, 1):
         f"{tex_esc(r['survey'])} \\\\"
     )
 
-# Highlighted key interlopers + known GRG for Table 3
 key_ids = ["B7A_05", "B6C_29", "B6C_14", "B6C_30", "B6C_08", "#11", "#23", "N8", "M14", "B5C_11"]
 t3_rows = []
 for r in known:
     t3_rows.append(
         f"{tex_esc(r['name'])} & {tex_esc(r['batch'])} & PRIOR\\_GRG & "
-        f"Re-detected Villarreal Hern\\'andez \\& Andernach (2018), excluded \\\\"
+        r"Re-detected \citet{VillarrealHernandez2018}, excluded \\"
     )
 for r in holds:
     if any(r["name"].startswith(k + " ") for k in key_ids):
@@ -83,10 +82,10 @@ for r in holds:
             f"{tex_esc(r['name'])} & {tex_esc(r['batch'])} & {tex_esc(r['status'])} & {tex_esc(short_note)} \\\\"
         )
 
-tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v8)
+tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v9 / v1.1)
 \begin{table*}
 \centering
-\caption{Table 1: Verified spectroscopic-redshift ($z_{\rm spec}$) giant radio galaxies and quasars ($N = 28$). All systems passed 17,925-row VizieR GRG/GRQ cross-matching ($0$ hits within $120''$), \textsc{SciX}/NASA ADS novelty searches, \textsc{arXiv} API checks, and the \textsc{LS-DR10} + \textsc{unWISE-neo7} + \textsc{Milliquas~v8}/\textsc{SDSS DR16Q}/\textsc{Gaia DR3} anti-interloper gate.}
+\caption{Table 1: Candidate giant radio galaxy and quasar systems with spectroscopic host redshifts ($z_{\rm spec}$; $N = 28$). Zero hosts coincide within $120''$ with the 17,925-row compilation from nine VizieR GRG/GRQ catalogs. Physical lobe--host association and literature completeness remain subject to follow-up (\textsc{SIMBAD} outage noted).}
 \label{tab:t1_zspec}
 \small
 \begin{tabular}{r l l r c c l}
@@ -100,7 +99,7 @@ tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v8)
 
 \begin{table*}
 \centering
-\caption{Table 2: Photometric-redshift ($z_{\rm phot}$) GRG candidates ($N = 16$). All systems have $0$ hits in the 17,925-row VizieR GRG/GRQ compilation and passed \textsc{SciX}/NASA ADS, \textsc{arXiv} API, and \textsc{LS-DR10} + \textsc{unWISE-neo7} vetting. Projected linear sizes $D_{\rm proj}$ depend on $z_{\rm phot}$ and are therefore segregated from Table~\ref{tab:t1_zspec}.}
+\caption{Table 2: Candidate giant radio systems with photometric or estimated redshifts ($z_{\rm phot}$; $N = 16$). Zero hosts coincide within $120''$ with the nine VizieR GRG/GRQ datasets searched. Projected linear sizes $D_{\rm proj}$ depend on $z_{\rm phot}$ and are therefore segregated from Table~\ref{tab:t1_zspec}.}
 \label{tab:t2_zphot}
 \small
 \begin{tabular}{r l l r c c l}
@@ -114,7 +113,7 @@ tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v8)
 
 \begin{table*}
 \centering
-\caption{Table 3: Re-detected prior GRG (excluded from new count) and key interloper rejections/downgrades identified by the multi-wavelength \textsc{LS-DR10} + \textsc{unWISE-neo7} + \textsc{VLASS} + \textsc{Milliquas/SDSS/Gaia} protocol. Full 53-row ledger is archived in the accompanying Zenodo v1.0 deposit.}
+\caption{Table 3: Re-detected prior GRG (excluded from new candidate count) and key interloper rejections/downgrades identified during multi-wavelength vetting. The full 53-entry processing ledger (25 rejections, 20 holds, 5 downgrades, 3 NaN retries) is packaged for Zenodo release v1.1.}
 \label{tab:t3_interlopers}
 \small
 \begin{tabular}{l l l p{8.5cm}}
@@ -126,7 +125,7 @@ Name & Batch & Disposition & Summary of Evidence \\
 \end{tabular}
 \end{table*}
 """
-with open(os.path.join(OUT_DIR, "tables_generated.tex"), "w", encoding="utf-8") as f:
+with open(os.path.join(OUT_DIR, "tables_generated.tex"), "w", encoding="utf-8", newline="\n") as f:
     f.write(tables_tex)
 
 b60 = tc["bins"][0]
@@ -139,53 +138,53 @@ main_tex = r"""\documentclass[10pt,a4paper,twocolumn]{article}
 \usepackage{booktabs}
 \usepackage{url}
 
-\title{A Verified Southern-Sky Catalog of 44 Giant Radio Galaxy and Quasar Candidates from Public ASKAP Archival Data}
+\title{A Southern-Sky Catalog of 44 Candidate Giant Radio Galaxy and Quasar Systems from Public ASKAP Archival Data}
 \author{Tan Hung Nguyen\thanks{ORCID: \url{https://orcid.org/0009-0005-7802-7881}. Email: \texttt{seseiu25010@student.hcmiu.edu.vn} (institutional); \texttt{nicknguyen123462@gmail.com} (permanent).}\\[4pt]
 \small Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam}
-\date{Draft v0 --- Prepared for \textit{Publications of the Astronomical Society of Australia (PASA)}}
+\date{Draft v1.1 --- Prepared for \textit{Publications of the Astronomical Society of Australia (PASA)}}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-I present a verified southern-sky catalog of 44 newly identified giant radio galaxy and quasar (GRG/GRQ) systems ($D_{\rm proj} \ge 0.7$\,Mpc under \textit{Planck} 2018 cosmology) mined from public Australian Square Kilometre Array Pathfinder (\textbf{ASKAP}) continuum images archived in the CSIRO ASKAP Science Data Archive (CASDA), spanning the EMU, RACS-mid, FLASH, and WALLABY surveys. The catalog strictly separates 28 spectroscopic-redshift ($z_{\rm spec}$) GRGs/GRQs (Table~\ref{tab:t1_zspec}) from 16 photometric-redshift ($z_{\rm phot}$) candidates (Table~\ref{tab:t2_zphot}). Every system passed cross-matching against 17,925 entries compiled from nine public VizieR GRG/GRQ catalogs (0 hits within $120''$), \textsc{SciX}/NASA ADS full-text novelty searches, \textsc{arXiv} API checks (44/44 clean), and a multi-wavelength anti-interloper gate combining DESI Legacy Imaging Surveys DR10 (LS-DR10), unWISE-neo7 mid-infrared cutouts, VLASS quick-look imagery, and optical/quasar catalogs (\textsc{Milliquas~v8}, \textsc{SDSS DR16Q}, and \textsc{Gaia DR3}). Applying this anti-interloper gate retroactively caught and removed multiple dust-obscured or projected radio-loud AGN interlopers---most notably rejecting a $z_{\rm spec} = 3.0964$ candidate whose apparent second lobe is the independent $z_{\rm spec} = 2.03184$ radio-loud quasar PKS~0101$-$025---and downgraded five prior Table~1 systems pending higher-resolution confirmation. A statistical separation test on the Track~C candidate pool confirms a significant aligned-pair excess over azimuthally randomized controls in the $60''$--$120''$ bin ($""" + f"{b60['ratio_az']:.2f}\\times" + r"""$, $p = """ + f"{b60['p_az']:.1e}" + r"""$). The full catalog and 53-system rejection/hold ledger are archived openly as a versioned Zenodo v1.0 dataset.
+I report 44 candidate giant radio galaxy and quasar (GRG/GRQ) systems ($D_{\rm proj} \ge 0.7$\,Mpc under \textit{Planck} 2018 cosmology) identified in public Australian Square Kilometre Array Pathfinder (\textbf{ASKAP}) continuum cutouts from the CSIRO ASKAP Science Data Archive (CASDA), spanning the EMU, RACS, FLASH, and WALLABY surveys. The catalog strictly separates 28 systems with spectroscopic redshifts ($z_{\rm spec}$) for the proposed hosts (Table~\ref{tab:t1_zspec}) from 16 systems with photometric or estimated redshifts ($z_{\rm phot}$; Table~\ref{tab:t2_zphot}). No proposed host coincides within $120''$ with any entry in the 17,925-row compilation from nine public VizieR GRG/GRQ datasets, and all 44 return zero matches in \textsc{arXiv} API searches; one re-detected published giant (\texttt{B4\_7 J034208$-$0435}) is excluded. Multi-wavelength interloper screening combining DESI Legacy Imaging Surveys DR10 (LS-DR10), unWISE-neo7, VLASS quick-look cutouts, and quasar/optical catalogs (\textsc{Milliquas~v8}, \textsc{SDSS DR16Q}, \textsc{Gaia DR3}) eliminated multiple projected radio-loud AGN---including a $z_{\rm spec}=3.0964$ candidate whose apparent second lobe coincides with the independent $z_{\rm spec}=2.03184$ quasar PKS~0101$-$025---and downgraded five former Table~1 candidates pending follow-up. On Track~C, the $60''$--$120''$ separation bin shows an aligned-pair excess over azimuthally randomized controls ($""" + f"{b60['ratio_az']:.2f}\\times" + r"""$; parametric Poisson tail $p_{\rm Pois} = """ + f"{b60['p_az']:.1e}" + r"""$, empirical permutation floor $p_{\rm perm} \ge 1/21 = 0.0476$ for 20 Monte Carlo draws). Physical lobe--host associations, cutout edge effects, \textsc{SIMBAD} checks, and completeness of the full-text literature search remain subject to follow-up.
 \end{abstract}
 
 \noindent\textbf{Keywords:} galaxies: active --- galaxies: jets --- radio continuum: galaxies --- catalogues --- surveys --- ASKAP
 
 \section{Introduction}
-Giant radio galaxies and quasars (GRGs/GRQs) are traditionally defined as radio-loud active galactic nuclei (AGN) whose projected linear sizes exceed $D_{\rm proj} = 0.7$\,Mpc. Because their diffuse lobes and bridges are frequently broken into disconnected islands by automated source finders, systematic archival searches in modern wide-field ASKAP continuum surveys \citep{McConnell2020,Norris2021,Allison2022,Duchesne2023,Duchesne2024} continue to uncover previously overlooked megaparsec-scale systems.
+Giant radio galaxies and quasars (GRGs/GRQs) are traditionally defined as radio-loud active galactic nuclei (AGN) whose projected linear sizes exceed $D_{\rm proj} = 0.7$\,Mpc. Because their diffuse lobes and bridges are frequently broken into disconnected islands by automated source finders, systematic archival searches in modern wide-field ASKAP continuum surveys \citep{McConnell2020,Norris2021,Allison2022,Duchesne2023,Duchesne2024} continue to uncover previously overlooked megaparsec-scale candidates.
 
-In this catalog paper, I report 44 newly verified GRG/GRQ systems mined from public CASDA/ASKAP continuum cutouts near the South Galactic Pole (SGP) and equatorial southern strips. Rather than relying solely on optical blank-sky inspection to validate lobe components, I document an explicit multi-wavelength anti-interloper vetting workflow designed to catch projected radio-loud quasars and mid-infrared-bright dust-obscured AGN before catalog admission. Throughout this work I adopt a flat $\Lambda$CDM cosmology from \citet{Planck2020}.
+In this catalog paper, I report 44 candidate GRG/GRQ systems mined from public CASDA/ASKAP continuum cutouts near the South Galactic Pole (SGP) and equatorial southern strips. Rather than relying solely on optical blank-sky inspection to validate lobe components, I document an explicit multi-wavelength anti-interloper vetting workflow designed to catch projected radio-loud quasars and mid-infrared-bright dust-obscured AGN before catalog admission. Throughout this work I adopt a flat $\Lambda$CDM cosmology from \citet{Planck2020}.
 
 \section{Data and Selection Workflow}
 \subsection{Public ASKAP Continuum Data}
-All native radio measurements were performed on public total-intensity (`taylor.0`) continuum cutouts retrieved from CASDA across four ASKAP survey programs: the Evolutionary Map of the Universe \citep[EMU;][]{Norris2021}, the Rapid ASKAP Continuum Survey \citep[RACS-mid;][]{Duchesne2023,Duchesne2024}, the First Large Absorption Survey in HI \citep[FLASH;][]{Allison2022}, and WALLABY. Quoted flux densities inherit survey-level systematic calibration uncertainties ($\approx 6\%$ for RACS-mid near field center and $\approx 10\%$ for RACS-high mosaics \citep{Duchesne2025}, increasing toward tile edges).
+All native radio measurements were performed on public total-intensity (\texttt{taylor.0}) continuum cutouts retrieved from CASDA across four ASKAP survey programs: the Evolutionary Map of the Universe \citep[EMU;][]{Norris2021}, the Rapid ASKAP Continuum Survey \citep[RACS-mid;][]{Duchesne2023,Duchesne2024}, the First Large Absorption Survey in HI \citep[FLASH;][]{Allison2022}, and WALLABY. Quoted flux densities inherit survey-level systematic calibration uncertainties ($\approx 6\%$ for RACS-mid near field center and $\approx 10\%$ for RACS-high mosaics \citep{Duchesne2025}, increasing toward tile edges).
 
 \subsection{Optical, Mid-Infrared, and Redshift Data}
 Host associations and component vetting combined optical imaging from LS-DR10, mid-infrared imaging from unWISE-neo7, high-resolution 3\,GHz quick-look cutouts from VLASS, quasar/spectroscopic catalogs \citep[\textsc{Milliquas~v8};][]{Flesch2023}, SDSS DR16Q, Gaia DR3, and photometric redshifts from \citet{Duncan2022} where spectroscopic redshifts were unavailable. To prevent inflated size claims, systems with only $z_{\rm phot}$ are isolated in Table~\ref{tab:t2_zphot}.
 
 \subsection{Separation Excess Over Null Controls}
-To verify that automated candidate-pair selection captures genuine physical radio doubles rather than chance sky alignments, Figure~\ref{fig:trackc} compares observed aligned pairs in Track~C ($""" + f"{tc['n_cores']:,}" + r"""$ cores, $""" + f"{tc['n_groups']:,}" + r"""$ groups) against perpendicular ($90^\circ$) and azimuthally randomized Monte Carlo ($20\times$, seed \texttt{""" + str(tc['seed']) + r"""}) null controls. Only the $60''$--$120''$ separation bin exhibits a strong, statistically significant excess: $""" + str(b60['real']) + r"""$ observed pairs versus $""" + f"{b60['az_mc20_mean']:.2f} \\pm {b60['az_mc20_std']:.2f}" + r"""$ azimuthal null ($""" + f"{b60['ratio_az']:.2f}\\times" + r"""$, $p = """ + f"{b60['p_az']:.1e}" + r"""$) and $""" + str(b60['perp90_fixed']) + r"""$ perpendicular pairs ($""" + f"{b60['ratio_perp90']:.2f}\\times" + r"""$, $p = """ + f"{b60['p_perp90']:.4f}" + r"""$).
+To verify that automated candidate-pair selection captures genuine physical radio doubles rather than chance sky alignments, Figure~\ref{fig:trackc} compares observed aligned pairs in Track~C ($""" + f"{tc['n_cores']:,}" + r"""$ cores, $""" + f"{tc['n_groups']:,}" + r"""$ groups) against perpendicular ($90^\circ$) and azimuthally randomized Monte Carlo ($20\times$, seed \texttt{""" + str(tc['seed']) + r"""}) null controls. Only the $60''$--$120''$ separation bin exhibits an aligned-pair excess: $""" + str(b60['real']) + r"""$ observed pairs versus $""" + f"{b60['az_mc20_mean']:.2f} \\pm {b60['az_mc20_std']:.2f}" + r"""$ azimuthal null ($""" + f"{b60['ratio_az']:.2f}\\times" + r"""$, parametric Poisson tail $p_{\rm Pois} = """ + f"{b60['p_az']:.1e}" + r"""$ assuming fixed $\lambda = 55.75$ and uncorrelated counts across 4 bins; empirical permutation minimum $p_{\rm perm} \ge 1/(20+1) = 0.0476$) and $""" + str(b60['perp90_fixed']) + r"""$ perpendicular pairs ($""" + f"{b60['ratio_perp90']:.2f}\\times" + r"""$, $p_{\rm Pois} = """ + f"{b60['p_perp90']:.4f}" + r"""$). This ensemble statistic does not establish the purity of individual systems.
 
 \section{Novelty Verification and Anti-Interloper Protocol}
-Each candidate underwent four mandatory verification gates prior to admission:
+Each candidate underwent four verification gates prior to admission:
 \begin{enumerate}
-    \item \textbf{VizieR GRG/GRQ Cross-Match:} Positional matching ($r \le 120''$) against 17,925 entries compiled from nine public VizieR GRG/GRQ catalogs. All 44 catalog systems return zero matches; one re-detected published giant (\texttt{B4\_7 J034208$-$0435}, Villarreal Hern\'andez \& Andernach 2018) is explicitly excluded (Table~\ref{tab:t3_interlopers}).
-    \item \textbf{Literature Checks (\textsc{SciX}/NASA ADS \& \textsc{arXiv}):} Full-text coordinate/designation queries on \textsc{SciX}/NASA ADS and the \textsc{arXiv} \texttt{astro-ph} API verified all 44/44 systems as clean (0 prior GRG/GRQ publications; note that all 6 Batch~7 queries previously throttled with HTTP~429 completed cleanly on retry with 0 hits).
-    \item \textbf{Multi-Wavelength Anti-Interloper Gate:} Candidate lobe peaks were inspected using matched \textsc{LS-DR10} + \textsc{unWISE-neo7} + \textsc{VLASS} cutouts together with \textsc{Milliquas~v8}, \textsc{SDSS DR16Q}, and \textsc{Gaia DR3} queries. Optical-only blank sky proved insufficient: blazing mid-IR sources in \textsc{unWISE-neo7} caught several dust-obscured or projected radio-loud AGN aligned precisely ($r \approx 0.0''$) with candidate lobe peaks (Table~\ref{tab:t3_interlopers}).
-    \item \textbf{Conservative Hold/Reject Ledger:} Rather than silently discarding rejected systems, all 53 audited holds, rejections, and all-NaN tile retries are recorded in the public Zenodo v1.0 ledger for reproducibility.
+    \item \textbf{VizieR GRG/GRQ Cross-Match:} Positional matching ($r \le 120''$) against 17,925 entries compiled from nine public VizieR GRG/GRQ catalogs. All 44 catalog systems return zero matches; one re-detected published giant \citep[\texttt{B4\_7 J034208$-$0435};][]{VillarrealHernandez2018} is explicitly excluded (Table~\ref{tab:t3_interlopers}).
+    \item \textbf{Literature Checks (\textsc{SciX}/NASA ADS \& \textsc{arXiv}):} Coordinate/designation queries via the \textsc{arXiv} \texttt{astro-ph} API returned zero matches for all 44 systems (including six Batch~7 retries previously throttled with HTTP~429). Manual \textsc{SciX}/NASA ADS checks were completed for candidate vetting, though independent automated full-text ADS audits and \textsc{SIMBAD} checks remain open; negative API hits do not prove absolute novelty.
+    \item \textbf{Multi-Wavelength Anti-Interloper Gate:} Candidate lobe peaks were inspected using matched \textsc{LS-DR10} + \textsc{unWISE-neo7} + \textsc{VLASS} cutouts together with \textsc{Milliquas~v8}, \textsc{SDSS DR16Q}, and \textsc{Gaia DR3} queries. Optical-only blank sky proved insufficient: mid-IR sources in \textsc{unWISE-neo7} and independent AllWISE cross-matches caught several projected radio-loud AGN near candidate lobe peaks (Table~\ref{tab:t3_interlopers}).
+    \item \textbf{Conservative Processing Ledger:} All 53 processing records (25 rejections, 20 holds, 5 downgrades, and 3 all-NaN tile retries; not 53 independent extra systems) are retained in the accompanying ledger for transparency.
 \end{enumerate}
 
 \section{Catalog Results}
-Figures~\ref{fig:sky} and~\ref{fig:dz} summarize the sky distribution and projected linear size versus redshift ($D_{\rm proj}$--$z$) plane of the 44 newly verified systems. The sample concentrates around the high-latitude southern sky ($b < -20^\circ$) near the SGP, minimizing Galactic foreground confusion.
+Figures~\ref{fig:sky} and~\ref{fig:dz} summarize the sky distribution and projected linear size versus redshift ($D_{\rm proj}$--$z$) plane of the 44 candidate systems. The sample concentrates around the high-latitude southern sky ($b < -20^\circ$) near the SGP, minimizing Galactic foreground confusion.
 
-Table~\ref{tab:t1_zspec} lists the 28 spectroscopic-redshift GRGs/GRQs ($z_{\rm spec} \approx 0.21$--$1.92$, $D_{\rm proj} \approx 0.84$--$2.63$\,Mpc), while Table~\ref{tab:t2_zphot} lists the 16 photometric-redshift candidates ($z_{\rm phot} \approx 0.2$--$2.3$, $D_{\rm proj} \approx 0.87$--$2.61$\,Mpc). Prominent examples of false positives eliminated by the anti-interloper gate include \texttt{B7A\_05 J010410$-$0215}, where the putative second lobe is unambiguously identified as PKS~0101$-$025 (SDSS~J010417.17$-$021538.5), an independent $z_{\rm spec} = 2.03184$ radio-loud quasar ($470.9\sigma$ VLASS $14''$ double), and five former Table~1 sources (\texttt{\#11}, \texttt{\#23}, \texttt{N8}, \texttt{M14}, \texttt{B5C\_11}) conservatively downgraded pending higher-resolution VLASS or spectroscopic follow-up.
+Table~\ref{tab:t1_zspec} lists the 28 candidate systems with spectroscopic host redshifts ($z_{\rm spec} \approx 0.21$--$1.92$, $D_{\rm proj} \approx 0.84$--$2.63$\,Mpc), including the corrected redshift of \texttt{J234258.7$-$292203} ($z_{\rm spec} = 0.8157$ from 2QZ \texttt{QUALBEST=11}; correcting a prior transcription typo of $0.964$ while preserving $D_{\rm proj} = 1.262$--$1.308$\,Mpc). Table~\ref{tab:t2_zphot} lists the 16 photometric-redshift candidates ($z_{\rm phot} \approx 0.2$--$2.3$, $D_{\rm proj} \approx 0.87$--$2.61$\,Mpc). Prominent examples of false positives eliminated by the anti-interloper gate include \texttt{B7A\_05 J010410$-$0215}, where the putative second lobe is unambiguously identified as PKS~0101$-$025 (SDSS~J010417.17$-$021538.5), an independent $z_{\rm spec} = 2.03184$ radio-loud quasar ($470.9\sigma$ VLASS $14''$ double), and five former Table~1 sources (\texttt{\#11}, \texttt{\#23}, \texttt{N8}, \texttt{M14}, \texttt{B5C\_11}) conservatively downgraded pending higher-resolution VLASS or spectroscopic follow-up.
 
 \begin{figure}
     \centering
     \includegraphics[width=\columnwidth]{figures/fig1_sky_distribution.png}
-    \caption{Equatorial sky distribution (J2000) of the 28 Table~1 $z_{\rm spec}$ GRGs (filled orange circles), 16 Table~2 $z_{\rm phot}$ candidates (open blue squares), re-detected prior GRG \texttt{B4\_7} (grey diamond), and the South Galactic Pole (gold star).}
+    \caption{Equatorial sky distribution (J2000) of the 28 Table~1 $z_{\rm spec}$ candidates (filled orange circles), 16 Table~2 $z_{\rm phot}$ candidates (open blue squares), re-detected prior GRG \texttt{B4\_7} (grey diamond), and the South Galactic Pole (gold star).}
     \label{fig:sky}
 \end{figure}
 
@@ -205,13 +204,14 @@ Table~\ref{tab:t1_zspec} lists the 28 spectroscopic-redshift GRGs/GRQs ($z_{\rm 
 
 \section{Limitations and Open Checks}
 \begin{itemize}
-    \item \textbf{External service outage:} The \textsc{SIMBAD} TAP endpoint returned service errors (CDS HTTP~404 / CfA timeout) during final auditing and will be re-queried prior to final journal submission.
-    \item \textbf{Source-specific caveats:} Individual caveats preserved in the machine-readable catalog include \texttt{M1} (FLASH \texttt{UNCERTAIN} flag; independently confirmed on RACS-mid SB72567), \texttt{M11} (faint warm galaxies near the inner north knot), \texttt{\#13} (soft galaxy at $r \approx 3.6''$ inside the inner L1 contour), and \texttt{B3\_11} (extent restricted to the inner 1i triple only).
+    \item \textbf{External service outage:} The \textsc{SIMBAD} TAP endpoint returned service errors (CDS HTTP~404 / CfA timeout) during auditing and will be re-queried prior to final journal submission.
+    \item \textbf{Cutout edge-clipping and masks:} Four fields (\texttt{M11}, \texttt{M1}, \texttt{B4\_2}, \texttt{B4\_3}) touch cutout boundaries and require wider cutouts before final angular-size publication; \texttt{\#3} and \texttt{\#18} exhibit mask-sensitive LAS values.
+    \item \textbf{Source-specific caveats:} Individual notes preserved in the machine-readable catalog include \texttt{M1} (FLASH \texttt{UNCERTAIN} flag; independently confirmed on RACS-mid SB72567), \texttt{M11} (faint warm galaxies near the inner north knot), \texttt{\#13} (soft galaxy at $r \approx 3.6''$ inside L1; flagged P2 lies $4.71''$ from SDSS QSO $z=2.54731$, detached at $5\sigma$), \texttt{\#18} (flagged P1 lies $1.45''$ from QSO $z=0.60587$ on a separate island $>80''$ from the main region), and \texttt{B3\_11} (extent restricted to the inner 1i structure only).
     \item \textbf{Photometric redshifts:} Linear sizes for Table~\ref{tab:t2_zphot} remain provisional pending spectroscopic confirmation of their host galaxies.
 \end{itemize}
 
 \section*{Data Availability}
-The machine-readable CSV tables (Tables~1--3, full 53-row hold/reject ledger, JSON master catalog, and SHA-256 checksums) are packaged as Zenodo release v1.0 (\texttt{zenodo\_v1\_catalog\_package.zip}; DOI to be inserted upon upload). Native radio cutouts are publicly accessible through CASDA.
+The machine-readable CSV tables (Tables~1--3, full 53-entry processing ledger, JSON master catalog, and LF-normalized SHA-256 checksums) are packaged for Zenodo release v1.1 (DOI to be minted upon deposit) and staged at \url{https://github.com/Tanhungccc/GRG-GRQ-Catalog}. Native radio cutouts are publicly accessible through CASDA.
 
 \section*{Acknowledgments}
 This scientific work uses data obtained from Inyarrimanha Ilgari Bundara, the CSIRO Murchison Radio-astronomy Observatory. I acknowledge the Wajarri Yamaji People as the Traditional Owners and native title holders of the Observatory site. CSIRO's ASKAP radio telescope is part of the Australia Telescope National Facility (\url{https://ror.org/05qajvd42}). Operation of ASKAP is funded by the Australian Government with support from the National Collaborative Research Infrastructure Strategy. ASKAP uses the resources of the Pawsey Supercomputing Research Centre. Establishment of ASKAP, Inyarrimanha Ilgari Bundara, the CSIRO Murchison Radio-astronomy Observatory and the Pawsey Supercomputing Research Centre are initiatives of the Australian Government, with support from the Government of Western Australia and the Science and Industry Endowment Fund.
@@ -225,7 +225,7 @@ AI assistants (Google Gemini / Antigravity and ChatGPT / OpenAI) were used as co
 \bibliography{references}
 \end{document}
 """
-with open(os.path.join(OUT_DIR, "main.tex"), "w", encoding="utf-8") as f:
+with open(os.path.join(OUT_DIR, "main.tex"), "w", encoding="utf-8", newline="\n") as f:
     f.write(main_tex)
 
 refs_bib = r"""@article{Planck2020,
@@ -270,7 +270,7 @@ refs_bib = r"""@article{Planck2020,
 
 @article{Duncan2022,
   author = {Duncan, K. J.},
-  title = {All-sky photometric redshifts in the Legacy Imaging Surveys},
+  title = {All-purpose, all-sky photometric redshifts for the Legacy Imaging Surveys Data Release 8},
   journal = {Monthly Notices of the Royal Astronomical Society},
   year = {2022},
   volume = {512},
@@ -290,7 +290,7 @@ refs_bib = r"""@article{Planck2020,
 
 @article{Flesch2023,
   author = {Flesch, E. W.},
-  title = {The Million Quasars (Milliquas) v8 Catalogue},
+  title = {The Million Quasars (Milliquas) Catalogue, v8},
   journal = {The Open Journal of Astrophysics},
   year = {2023},
   volume = {6},
@@ -305,6 +305,7 @@ refs_bib = r"""@article{Planck2020,
   year = {2024},
   volume = {41},
   pages = {e003},
+  note = {Published online 2023},
   doi = {10.1017/pasa.2023.60}
 }
 
@@ -317,11 +318,20 @@ refs_bib = r"""@article{Planck2020,
   pages = {e038},
   doi = {10.1017/pasa.2025.2}
 }
+
+@article{VillarrealHernandez2018,
+  author = {Villarreal Hern{\'a}ndez, A. C. and Andernach, H.},
+  title = {A search for very large radio galaxies in the southern sky},
+  journal = {arXiv e-prints},
+  year = {2018},
+  pages = {arXiv:1808.07178},
+  eprint = {1808.07178},
+  archivePrefix = {arXiv}
+}
 """
-with open(os.path.join(OUT_DIR, "references.bib"), "w", encoding="utf-8") as f:
+with open(os.path.join(OUT_DIR, "references.bib"), "w", encoding="utf-8", newline="\n") as f:
     f.write(refs_bib)
 
-# Build zip for Overleaf upload
 out_zip = os.path.join(ROOT, "paper", "pasa_paper1_overleaf.zip")
 if os.path.exists(out_zip):
     os.remove(out_zip)
@@ -332,6 +342,6 @@ with zipfile.ZipFile(out_zip, "w", compression=zipfile.ZIP_DEFLATED) as zf:
             rel = os.path.relpath(fp, OUT_DIR)
             zf.write(fp, arcname=rel)
 
-print(f"Built PASA Paper #1 package: {OUT_DIR}")
+print(f"Built PASA Paper #1 v1.1 package: {OUT_DIR}")
 print(f"  Table 1 rows: {len(t1)} | Table 2 rows: {len(t2)} | Table 3 rows: {len(t3_rows)}")
 print(f"  Overleaf zip: {out_zip} ({os.path.getsize(out_zip):,} bytes)")

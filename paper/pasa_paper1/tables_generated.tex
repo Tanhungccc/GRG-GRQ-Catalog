@@ -1,16 +1,16 @@
-% Auto-generated from paper1_master_grg_catalog.json (v8)
+% Auto-generated from paper1_master_grg_catalog.json (v9 / v1.1)
 \begin{table*}
 \centering
-\caption{Table 1: Verified spectroscopic-redshift ($z_{\rm spec}$) giant radio galaxies and quasars ($N = 28$). All systems passed 17,925-row VizieR GRG/GRQ cross-matching ($0$ hits within $120''$), \textsc{SciX}/NASA ADS novelty searches, \textsc{arXiv} API checks, and the \textsc{LS-DR10} + \textsc{unWISE-neo7} + \textsc{Milliquas~v8}/\textsc{SDSS DR16Q}/\textsc{Gaia DR3} anti-interloper gate.}
+\caption{Table 1: Candidate giant radio galaxy and quasar systems with spectroscopic host redshifts ($z_{\rm spec}$; $N = 28$). Zero hosts coincide within $120''$ with the 17,925-row compilation from nine VizieR GRG/GRQ catalogs. Physical lobe--host association and literature completeness remain subject to follow-up (\textsc{SIMBAD} outage noted).}
 \label{tab:t1_zspec}
 \small
 \begin{tabular}{r l l r c c l}
 \hline
 \# & Name & Batch & $z_{\rm spec}$ & $D_{\rm proj}$ (Mpc) & Islands & Survey / Tile \\
 \hline
-1 & J234258.7-292203 & Phase4\_v2 & 0.964 & 1.262-1.308 & 3i & EMU/GLEAM-X \\
-2 & J023435.8-380015 & Phase4\_v2 & 1.423 & 1.556-1.573 & 3i & EMU SB74400 \\
-3 & J000416.7-290235 & Phase4\_v2 & 0.5584 & 0.841-0.944 & 2i & EMU \\
+1 & J234258.7-292203 & Phase4\_v2 & 0.8157 & 1.262-1.308 & 1i & FLASH SB81017 / RACS / GLEAM-X \\
+2 & J023435.8-380015 & Phase4\_v2 & 1.423 & 1.556-1.573 & 2i & EMU SB74400 \\
+3 & J000416.7-290235 & Phase4\_v2 & 0.5584 & 0.841-0.944 & 2i & RACS (low2/mid/high) \\
 4 & \#1 J213644-0027 & Phase5\_B1 & 1.83 & 1.796-1.875 & 2i & EMU SB64905 \\
 5 & \#31 J034443-0155 & Phase5\_B1 & 0.942 & 1.796-1.817 & 3i & FLASH SB51441 \\
 6 & \#12 J000312-0701 & Phase5\_B1 & 0.6792 & 1.376-1.434 & 1i & EMU SB54097 \\
@@ -42,7 +42,7 @@
 
 \begin{table*}
 \centering
-\caption{Table 2: Photometric-redshift ($z_{\rm phot}$) GRG candidates ($N = 16$). All systems have $0$ hits in the 17,925-row VizieR GRG/GRQ compilation and passed \textsc{SciX}/NASA ADS, \textsc{arXiv} API, and \textsc{LS-DR10} + \textsc{unWISE-neo7} vetting. Projected linear sizes $D_{\rm proj}$ depend on $z_{\rm phot}$ and are therefore segregated from Table~\ref{tab:t1_zspec}.}
+\caption{Table 2: Candidate giant radio systems with photometric or estimated redshifts ($z_{\rm phot}$; $N = 16$). Zero hosts coincide within $120''$ with the nine VizieR GRG/GRQ datasets searched. Projected linear sizes $D_{\rm proj}$ depend on $z_{\rm phot}$ and are therefore segregated from Table~\ref{tab:t1_zspec}.}
 \label{tab:t2_zphot}
 \small
 \begin{tabular}{r l l r c c l}
@@ -50,7 +50,7 @@
 \# & Name & Batch & $z_{\rm phot}$ & $D_{\rm proj}$ (Mpc) & Islands & Survey / Tile \\
 \hline
 1 & J034021.6-311352 & Phase4\_v2 & 0.336$\pm$0.027 & 0.885-0.907 & 1i & EMU \\
-2 & J003132.1-201021 & Phase4\_v2 & 0.694$\pm$0.065 & 0.867-1.092 & 2i & RACS/EMU \\
+2 & J003132.1-201021 & Phase4\_v2 & 0.694$\pm$0.065 & 0.867-1.092 & 1i & RACS/EMU \\
 3 & B4\_3 J043956-1122 & Phase5\_B4 & 0.508$\pm$0.088 & 1.463-1.761 (1$\sigma$ D22) / 1.613 (MQ) & 1i & EMU SB75089 \\
 4 & B4\_4 J053301-0912 & Phase5\_B4 & 0.300 & 1.336-1.353 & 2i & EMU SB73185 \\
 5 & B4\_5 J022133-1357 & Phase5\_B4 & 1.396$\pm$0.289 & 1.099-1.135 (1$\sigma$ D22) / 1.124 (MQ) & 1i & FLASH SB45835 \\
@@ -71,14 +71,14 @@
 
 \begin{table*}
 \centering
-\caption{Table 3: Re-detected prior GRG (excluded from new count) and key interloper rejections/downgrades identified by the multi-wavelength \textsc{LS-DR10} + \textsc{unWISE-neo7} + \textsc{VLASS} + \textsc{Milliquas/SDSS/Gaia} protocol. Full 53-row ledger is archived in the accompanying Zenodo v1.0 deposit.}
+\caption{Table 3: Re-detected prior GRG (excluded from new candidate count) and key interloper rejections/downgrades identified during multi-wavelength vetting. The full 53-entry processing ledger (25 rejections, 20 holds, 5 downgrades, 3 NaN retries) is packaged for Zenodo release v1.1.}
 \label{tab:t3_interlopers}
 \small
 \begin{tabular}{l l l p{8.5cm}}
 \hline
 Name & Batch & Disposition & Summary of Evidence \\
 \hline
-B4\_7 J034208-0435 & Phase5\_B4 & PRIOR\_GRG & Re-detected Villarreal Hern\'andez \& Andernach (2018), excluded \\
+B4\_7 J034208-0435 & Phase5\_B4 & PRIOR\_GRG & Re-detected \citet{VillarrealHernandez2018}, excluded \\
 B6C\_30 J005448-1014 & Phase5\_B6 & REJECT & DOWNGRADED by 45" zoom: L1 N sits dead-center on bright blue-white QSO/AGN with 12.9$\sigma$ VLASS point core... \\
 B6C\_14 J013403-0455 & Phase5\_B6 & REJECT & DOWNGRADED by unWISE-neo7: L1 (32.7$\sigma$ EMU, 4.8$\sigma$ VLASS) sits dead-center (r=0.0") on blazing warm-orange... \\
 B6C\_29 J002939-0538 & Phase5\_B6 & REJECT & DOWNGRADED by unWISE-neo7: L2 (114.9$\sigma$ EMU, 21.7$\sigma$ VLASS) sits dead-center (r=0.0") on blazing warm-oran... \\

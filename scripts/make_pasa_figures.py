@@ -89,7 +89,7 @@ ax.set_xlim(92, -55)  # Astronomical RA increases to the left
 ax.set_ylim(-42, 4)
 ax.set_xlabel("Right Ascension J2000 (deg)")
 ax.set_ylabel("Declination J2000 (deg)")
-ax.set_title("Sky Distribution of the 44 New ASKAP GRG/GRQ Systems (Catalog v1.0)")
+ax.set_title("Sky Distribution of the 44 Candidate ASKAP GRG/GRQ Systems (Catalog v1.1)")
 ax.grid(True, linestyle="--", alpha=0.35)
 ax.legend(loc="lower left", fontsize=8.8, frameon=True, framealpha=0.92)
 fig.tight_layout()
@@ -152,7 +152,7 @@ ax.bar(x + w, az_m, width=w, yerr=az_s, capsize=3, color="#888888", label="Azimu
 # Annotate 60-120" excess
 r_az = tc["bins"][0]["ratio_az"]
 p_az = tc["bins"][0]["p_az"]
-ax.text(x[0] - w, real[0] + 22, f"{r_az:.2f}x\n($p={p_az:.1e}$)", ha="center", va="bottom", fontsize=7.8, color="#A63603", fontweight="bold")
+ax.text(x[0] - w, real[0] + 22, f"{r_az:.2f}x\n($p_{{\\rm Pois}}={p_az:.1e}$;\n$p_{{\\rm perm}}\\geq 0.048$)", ha="center", va="bottom", fontsize=7.2, color="#A63603", fontweight="bold")
 
 ax.set_xticks(x)
 ax.set_xticklabels(bins)
