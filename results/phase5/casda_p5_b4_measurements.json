@@ -39,24 +39,51 @@
       "z_type": "z_spec",
       "z_src": "SDSS_GAL",
       "ned_ref": "12",
-      "file": "cutout-2382080-imagecube-625854.fits",
+      "file": "cutout-2415961-imagecube-625854.fits",
       "survey": "EMU SB85722",
       "finite_pct": 100.0,
       "freq_mhz": 943.5,
-      "rms_ujy": 45.2,
+      "rms_ujy": 40.3,
       "min_sig": -3.1,
       "core_sig": 38.5,
       "s3": {
-        "las_arcsec": 268.4,
-        "d_mpc": 0.944,
+        "las_arcsec": 269.2,
+        "d_mpc": 0.947,
         "n_isl": 1,
-        "s_int_mjy": 103.22
+        "s_int_mjy": 103.36
       },
       "s5": {
-        "las_arcsec": 267.1,
-        "d_mpc": 0.94,
-        "n_isl": 2,
-        "s_int_mjy": 102.22
+        "las_arcsec": 267.6,
+        "d_mpc": 0.942,
+        "n_isl": 1,
+        "s_int_mjy": 102.55
+      },
+      "wide_cutout_replaces": {
+        "old_file": "cutout-2382080-imagecube-625854.fits",
+        "old_sha256": "b719b639e30a216621dea2d0ff5f51dbe3ce2aa647ca74adcdd4816d037a92f6",
+        "old_rms_ujy": 45.2,
+        "old_fov_arcmin": [
+          5.13,
+          5.13
+        ],
+        "old_center_offset_as": 32.94
+      },
+      "fov_arcmin": [
+        12.03,
+        12.03
+      ],
+      "center_offset_as": 1.34,
+      "edge3_anchored": false,
+      "edge5_anchored": false,
+      "uncapped_anc_3s": {
+        "span_arcsec": 291.2,
+        "hull_arcsec": 293.4,
+        "out_s_px": 223,
+        "out_w_px": 498,
+        "old_edge": true,
+        "new_edge": false,
+        "d_mpc_span": 1.025,
+        "d_mpc_hull": 1.032
       }
     },
     {
@@ -68,24 +95,51 @@
       "z_type": "z_phot",
       "z_src": "MQ_PHOT:R2",
       "ned_ref": "1",
-      "file": "cutout-2382081-imagecube-511856.fits",
+      "file": "cutout-2415962-imagecube-511856.fits",
       "survey": "EMU SB75089",
       "finite_pct": 100.0,
       "freq_mhz": 943.5,
-      "rms_ujy": 45.0,
+      "rms_ujy": 39.0,
       "min_sig": -3.0,
       "core_sig": 92.6,
       "s3": {
-        "las_arcsec": 256.5,
-        "d_mpc": 1.613,
+        "las_arcsec": 256.7,
+        "d_mpc": 1.615,
         "n_isl": 1,
-        "s_int_mjy": 296.36
+        "s_int_mjy": 296.51
       },
       "s5": {
         "las_arcsec": 256.2,
         "d_mpc": 1.612,
         "n_isl": 1,
-        "s_int_mjy": 295.67
+        "s_int_mjy": 295.91
+      },
+      "wide_cutout_replaces": {
+        "old_file": "cutout-2382081-imagecube-511856.fits",
+        "old_sha256": "07d2c3d047a5bf47aa0eba018fce97a542cd832b231f9ab27fea3c1374a07c15",
+        "old_rms_ujy": 44.96,
+        "old_fov_arcmin": [
+          4.53,
+          4.53
+        ],
+        "old_center_offset_as": 29.46
+      },
+      "fov_arcmin": [
+        12.03,
+        12.03
+      ],
+      "center_offset_as": 2.01,
+      "edge3_anchored": false,
+      "edge5_anchored": false,
+      "uncapped_anc_3s": {
+        "span_arcsec": 292.9,
+        "hull_arcsec": 293.8,
+        "out_s_px": 180,
+        "out_w_px": 129,
+        "old_edge": true,
+        "new_edge": false,
+        "d_mpc_span": 1.858,
+        "d_mpc_hull": 1.864
       }
     },
     {
@@ -204,5 +258,6 @@
         "s_int_mjy": 793.88
       }
     }
-  ]
+  ],
+  "updated_wide_v1_2_utc": "2026-12-21T10:57:01.859066+00:00"
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate PASA Paper #1 LaTeX manuscript (Draft v1.1), tables (from master v9 JSON), and Crossref-verified .bib."""
+"""Generate PASA Paper #1 LaTeX manuscript (Draft v1.2), tables (from master v9 JSON), and Crossref-verified .bib."""
 import json
 import os
 import zipfile
@@ -82,7 +82,7 @@ for r in holds:
             f"{tex_esc(r['name'])} & {tex_esc(r['batch'])} & {tex_esc(r['status'])} & {tex_esc(short_note)} \\\\"
         )
 
-tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v9 / v1.1)
+tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v10 / v1.2)
 \begin{table*}
 \centering
 \caption{Table 1: Candidate giant radio galaxy and quasar systems with spectroscopic host redshifts ($z_{\rm spec}$; $N = 28$). Zero hosts coincide within $120''$ with the 17,925-row compilation from nine VizieR GRG/GRQ catalogs. Physical lobe--host association and literature completeness remain subject to follow-up (\textsc{SIMBAD} outage noted).}
@@ -113,7 +113,7 @@ tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v9 / v1.1
 
 \begin{table*}
 \centering
-\caption{Table 3: Re-detected prior GRG (excluded from new candidate count) and key interloper rejections/downgrades identified during multi-wavelength vetting. The full 53-entry processing ledger (25 rejections, 20 holds, 5 downgrades, 3 NaN retries) is packaged for Zenodo release v1.1.}
+\caption{Table 3: Re-detected prior GRG (excluded from new candidate count) and key interloper rejections/downgrades identified during multi-wavelength vetting. The full 53-entry processing ledger (25 rejections, 20 holds, 5 downgrades, 3 NaN retries) is packaged for Zenodo release v1.2.}
 \label{tab:t3_interlopers}
 \small
 \begin{tabular}{l l l p{8.5cm}}
@@ -141,13 +141,13 @@ main_tex = r"""\documentclass[10pt,a4paper,twocolumn]{article}
 \title{A Southern-Sky Catalog of 44 Candidate Giant Radio Galaxy and Quasar Systems from Public ASKAP Archival Data}
 \author{Tan Hung Nguyen\thanks{ORCID: \url{https://orcid.org/0009-0005-7802-7881}. Email: \texttt{seseiu25010@student.hcmiu.edu.vn} (institutional); \texttt{nicknguyen123462@gmail.com} (permanent).}\\[4pt]
 \small Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam}
-\date{Draft v1.1 --- Prepared for \textit{Publications of the Astronomical Society of Australia (PASA)}}
+\date{Draft v1.2 --- Prepared for \textit{Publications of the Astronomical Society of Australia (PASA)}}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-I report 44 candidate giant radio galaxy and quasar (GRG/GRQ) systems ($D_{\rm proj} \ge 0.7$\,Mpc under \textit{Planck} 2018 cosmology) identified in public Australian Square Kilometre Array Pathfinder (\textbf{ASKAP}) continuum cutouts from the CSIRO ASKAP Science Data Archive (CASDA), spanning the EMU, RACS, FLASH, and WALLABY surveys. The catalog strictly separates 28 systems with spectroscopic redshifts ($z_{\rm spec}$) for the proposed hosts (Table~\ref{tab:t1_zspec}) from 16 systems with photometric or estimated redshifts ($z_{\rm phot}$; Table~\ref{tab:t2_zphot}). No proposed host coincides within $120''$ with any entry in the 17,925-row compilation from nine public VizieR GRG/GRQ datasets, and all 44 return zero matches in \textsc{arXiv} API searches; one re-detected published giant (\texttt{B4\_7 J034208$-$0435}) is excluded. Multi-wavelength interloper screening combining DESI Legacy Imaging Surveys DR10 (LS-DR10), unWISE-neo7, VLASS quick-look cutouts, and quasar/optical catalogs (\textsc{Milliquas~v8}, \textsc{SDSS DR16Q}, \textsc{Gaia DR3}) eliminated multiple projected radio-loud AGN---including a $z_{\rm spec}=3.0964$ candidate whose apparent second lobe coincides with the independent $z_{\rm spec}=2.03184$ quasar PKS~0101$-$025---and downgraded five former Table~1 candidates pending follow-up. On Track~C, the $60''$--$120''$ separation bin shows an aligned-pair excess over azimuthally randomized controls ($""" + f"{b60['ratio_az']:.2f}\\times" + r"""$; parametric Poisson tail $p_{\rm Pois} = """ + f"{b60['p_az']:.1e}" + r"""$, empirical permutation floor $p_{\rm perm} \ge 1/21 = 0.0476$ for 20 Monte Carlo draws). Physical lobe--host associations, cutout edge effects, \textsc{SIMBAD} checks, and completeness of the full-text literature search remain subject to follow-up.
+I report 44 candidate giant radio galaxy and quasar (GRG/GRQ) systems ($D_{\rm proj} \ge 0.7$\,Mpc under \textit{Planck} 2018 cosmology) identified in public Australian Square Kilometre Array Pathfinder (\textbf{ASKAP}) continuum cutouts from the CSIRO ASKAP Science Data Archive (CASDA), spanning the EMU, RACS, FLASH, and WALLABY surveys. The catalog strictly separates 28 systems with spectroscopic redshifts ($z_{\rm spec}$) for the proposed hosts (Table~\ref{tab:t1_zspec}) from 16 systems with photometric or estimated redshifts ($z_{\rm phot}$; Table~\ref{tab:t2_zphot}). No proposed host coincides within $120''$ with any entry in the 17,925-row compilation from nine public VizieR GRG/GRQ datasets, and all 44 return zero matches in \textsc{arXiv} API searches; one re-detected published giant (\texttt{B4\_7 J034208$-$0435}) is excluded. Multi-wavelength interloper screening combining DESI Legacy Imaging Surveys DR10 (LS-DR10), unWISE-neo7, VLASS quick-look cutouts, and quasar/optical catalogs (\textsc{Milliquas~v8}, \textsc{SDSS DR16Q}, \textsc{Gaia DR3}) eliminated multiple projected radio-loud AGN---including a $z_{\rm spec}=3.0964$ candidate whose apparent second lobe coincides with the independent $z_{\rm spec}=2.03184$ quasar PKS~0101$-$025---and downgraded five former Table~1 candidates pending follow-up. On Track~C, the $60''$--$120''$ separation bin shows an aligned-pair excess over azimuthally randomized controls ($""" + f"{b60['ratio_az']:.2f}\\times" + r"""$; parametric Poisson tail $p_{\rm Pois} = """ + f"{b60['p_az']:.1e}" + r"""$, empirical permutation floor $p_{\rm perm} \ge 1/21 = 0.0476$ for 20 Monte Carlo draws). Physical lobe--host associations, \textsc{SIMBAD} checks, and completeness of the full-text literature search remain subject to follow-up.
 \end{abstract}
 
 \noindent\textbf{Keywords:} galaxies: active --- galaxies: jets --- radio continuum: galaxies --- catalogues --- surveys --- ASKAP
@@ -205,13 +205,13 @@ Table~\ref{tab:t1_zspec} lists the 28 candidate systems with spectroscopic host 
 \section{Limitations and Open Checks}
 \begin{itemize}
     \item \textbf{External service outage:} The \textsc{SIMBAD} TAP endpoint returned service errors (CDS HTTP~404 / CfA timeout) during auditing and will be re-queried prior to final journal submission.
-    \item \textbf{Cutout edge-clipping and masks:} Four fields (\texttt{M11}, \texttt{M1}, \texttt{B4\_2}, \texttt{B4\_3}) touch cutout boundaries and require wider cutouts before final angular-size publication; \texttt{\#3} and \texttt{\#18} exhibit mask-sensitive LAS values.
+    \item \textbf{Wide-cutout verification and masks:} The four previously edge-clipped fields (\texttt{M11}, \texttt{M1} [FLASH+RACS-mid], \texttt{B4\_2}, \texttt{B4\_3}) were re-extracted as centered $12'\times12'$--$14'\times14'$ CASDA cutouts (v1.2); all five cutouts are now edge-free (\texttt{edge3}=\texttt{edge5}=\texttt{False}), with corridor $D_{\rm proj}$ changing by $\le 0.004$\,Mpc and uncapped $8$-connected anchored $3\sigma$ extents ($291.2''$--$430.1''$) logged in \texttt{edge4\_wide\_remeasure.json} (background RMS dropped $6$--$13\%$). Fields \texttt{\#3} and \texttt{\#18} still exhibit mask-sensitive LAS values.
     \item \textbf{Source-specific caveats:} Individual notes preserved in the machine-readable catalog include \texttt{M1} (FLASH \texttt{UNCERTAIN} flag; independently confirmed on RACS-mid SB72567), \texttt{M11} (faint warm galaxies near the inner north knot), \texttt{\#13} (soft galaxy at $r \approx 3.6''$ inside L1; flagged P2 lies $4.71''$ from SDSS QSO $z=2.54731$, detached at $5\sigma$), \texttt{\#18} (flagged P1 lies $1.45''$ from QSO $z=0.60587$ on a separate island $>80''$ from the main region), and \texttt{B3\_11} (extent restricted to the inner 1i structure only).
     \item \textbf{Photometric redshifts:} Linear sizes for Table~\ref{tab:t2_zphot} remain provisional pending spectroscopic confirmation of their host galaxies.
 \end{itemize}
 
 \section*{Data Availability}
-The machine-readable CSV tables (Tables~1--3, full 53-entry processing ledger, JSON master catalog, and LF-normalized SHA-256 checksums) are packaged for Zenodo release v1.1 (DOI to be minted upon deposit) and staged at \url{https://github.com/Tanhungccc/GRG-GRQ-Catalog}. Native radio cutouts are publicly accessible through CASDA.
+The machine-readable CSV tables (Tables~1--3, full 53-entry processing ledger, JSON master catalog, and LF-normalized SHA-256 checksums) are packaged for Zenodo release v1.2 (DOI to be minted upon deposit) and staged at \url{https://github.com/Tanhungccc/GRG-GRQ-Catalog}. Native radio cutouts are publicly accessible through CASDA.
 
 \section*{Acknowledgments}
 This scientific work uses data obtained from Inyarrimanha Ilgari Bundara, the CSIRO Murchison Radio-astronomy Observatory. I acknowledge the Wajarri Yamaji People as the Traditional Owners and native title holders of the Observatory site. CSIRO's ASKAP radio telescope is part of the Australia Telescope National Facility (\url{https://ror.org/05qajvd42}). Operation of ASKAP is funded by the Australian Government with support from the National Collaborative Research Infrastructure Strategy. ASKAP uses the resources of the Pawsey Supercomputing Research Centre. Establishment of ASKAP, Inyarrimanha Ilgari Bundara, the CSIRO Murchison Radio-astronomy Observatory and the Pawsey Supercomputing Research Centre are initiatives of the Australian Government, with support from the Government of Western Australia and the Science and Industry Endowment Fund.

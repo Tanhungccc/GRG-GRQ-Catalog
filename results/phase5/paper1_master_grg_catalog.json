@@ -149,12 +149,12 @@
       "batch": "Phase5_B2",
       "z": 0.7376,
       "z_type": "z_spec",
-      "d_mpc": "2.557-2.629",
+      "d_mpc": "2.557-2.632",
       "isl": "3i",
       "survey": "EMU SB83885",
       "ref": "arX=0",
-      "note": "459σ core; L1/L2 spotless; caveat: inner N knot sits on 3-4 faint warm galaxies; cutout edge-clipped (wider cutout recommended)",
-      "file": "cutout-2382025-imagecube-615949.fits",
+      "note": "459σ core; L1/L2 spotless; caveat: inner N knot sits on 3-4 faint warm galaxies; wide 12' cutout edge-free (rms=50.8uJy; uncapped anc 3s=374.5\"/2.811 Mpc)",
+      "file": "cutout-2415958-imagecube-615949.fits",
       "unwise_gate": "PASS"
     },
     {
@@ -179,8 +179,8 @@
       "isl": "1i",
       "survey": "FLASH SB63446",
       "ref": "arX=0",
-      "note": "1i unbroken (FLASH UNCERTAIN flag; RACS-mid SB72567 confirms 1.91 Mpc 2i); 45\" zoom clears L1/L2; FLASH cutout edge-clipped",
-      "file": "cutout-2382028-imagecube-382484.fits",
+      "note": "1i unbroken (FLASH UNCERTAIN flag; RACS-mid SB72567 wide 14' confirms 1.906 Mpc 2i, edge-free); 45\" zoom clears L1/L2; wide 14' cutout edge-free (rms=77.8uJy; uncapped anc 3s=430.1\"/2.196 Mpc)",
+      "file": "cutout-2415959-imagecube-382484.fits",
       "unwise_gate": "PASS"
     },
     {
@@ -293,12 +293,12 @@
       "batch": "Phase5_B4",
       "z": 0.2084,
       "z_type": "z_spec",
-      "d_mpc": "0.940-0.944",
+      "d_mpc": "0.942-0.947",
       "isl": "1i",
       "survey": "EMU SB85722",
-      "ref": "NED=12,arX=429",
-      "note": "NEDz=0.2084(SLS); 1i (3σ) / 2i (5σ) textbook FR-II, L1/L2 spotless; check ref=12 & arXiv; cutout edge-clipped",
-      "file": "cutout-2382080-imagecube-625854.fits",
+      "ref": "NED=12,arX=0 (astro-ph FP cleared)",
+      "note": "NEDz=0.2084(SLS); 1i at both 3σ/5σ textbook FR-II, L1/L2 spotless; wide 12' cutout re-centered (32.9\"->1.3\") & edge-free (rms=40.3uJy; uncapped anc 3s=291.2\"/1.025 Mpc)",
+      "file": "cutout-2415961-imagecube-625854.fits",
       "unwise_gate": "PASS"
     },
     {
@@ -422,12 +422,12 @@
       "batch": "Phase5_B4",
       "z": "0.508±0.088",
       "z_src": "D22(=MQ0.50)",
-      "d_mpc": "1.463-1.761 (1σ D22) / 1.613 (MQ)",
+      "d_mpc": "1.462-1.762 (1σ D22) / 1.615 (MQ)",
       "isl": "1i",
       "survey": "EMU SB75089",
       "ref": "NED=1,arX=0 (retried OK)",
-      "note": "#1 z_spec follow-up star! Unbroken 1i cocoon even at 5σ; spotless L1/L2; cutout edge-clipped (wider cutout recommended)",
-      "file": "cutout-2382081-imagecube-511856.fits",
+      "note": "#1 z_spec follow-up star! Unbroken 1i cocoon even at 5σ; spotless L1/L2; wide 12' cutout re-centered (29.5\"->2.0\") & edge-free (rms=39.0uJy; uncapped anc 3s=292.9\"/1.858 Mpc D22)",
+      "file": "cutout-2415962-imagecube-511856.fits",
       "z_type": "z_phot"
     },
     {
@@ -1146,5 +1146,17 @@
     }
   ],
   "b7_zphot_pending_novelty": [],
-  "catalog_version": "v9 (audit-remediated v1.1)"
+  "catalog_version": "v1.2",
+  "wide_cutout_verification": {
+    "release": "v1.2",
+    "date_utc": "2026-12-21T10:57:01.859066+00:00",
+    "sources": [
+      "M11",
+      "M1 (FLASH + RACS-mid)",
+      "B4_2",
+      "B4_3"
+    ],
+    "all_edge_free": true,
+    "summary_file": "results/phase5/edge4_wide_remeasure.json"
+  }
 }

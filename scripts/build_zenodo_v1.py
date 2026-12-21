@@ -93,8 +93,8 @@ now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
 citation_cff = f"""cff-version: 1.2.0
 message: "If you use this catalog or dataset, please cite it as below."
-title: "A Southern-Sky Catalog of 44 Candidate Giant Radio Galaxy and Quasar Systems from Public ASKAP Archival Data (v1.1)"
-version: "1.1.0"
+title: "A Southern-Sky Catalog of 44 Candidate Giant Radio Galaxy and Quasar Systems from Public ASKAP Archival Data (v1.2)"
+version: "1.2.0"
 date-released: "{now_utc}"
 license: "CC-BY-4.0"
 authors:
@@ -115,7 +115,7 @@ keywords:
 with open(os.path.join(OUT_DIR, "CITATION.cff"), "w", encoding="utf-8", newline="\n") as f:
     f.write(citation_cff)
 
-readme = f"""# Southern-Sky Catalog of 44 Candidate Giant Radio Galaxy / Quasar Systems from Public ASKAP Archival Data (v1.1)
+readme = f"""# Southern-Sky Catalog of 44 Candidate Giant Radio Galaxy / Quasar Systems from Public ASKAP Archival Data (v1.2)
 
 - **Author:** Tan Hung Nguyen (ORCID: [0009-0005-7802-7881](https://orcid.org/0009-0005-7802-7881))
 - **Affiliation:** Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam

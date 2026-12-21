@@ -1,8 +1,9 @@
-# Paper #1 Master GRG/GRQ Catalog (v9 — Audit-Remediated v1.1)
+# Paper #1 Master GRG/GRQ Catalog (v10 — Wide-Cutout Verified v1.2)
 
 - **Updated (UTC):** `2026-12-21T10:43:46.505210+00:00`
 - **Total Paper #1 candidate systems:** **`44`** (**`28` with host `z_spec` [Table 1]** + **`16` with `z_phot` [Table 2]**)
-- **Key v9/v1.1 fix:** Corrected `J234258.7-292203` redshift typo `0.964 -> 0.8157` (`2QZ Z_BEST=0.8157`, `QUALBEST=11`; `FLASH SB81017` `1i`), updated `J023435` (`2i`), `J000416` (`RACS`), `J003132` (`1i`), filled `z_type` for all Table 2 rows, cleared stale B7 `arX=429` flags (`0` hits verified on retry), and documented edge-clipping (`M11, M1, B4_2, B4_3`), mask sensitivity (`#3, #18`), and JSON interloper flags (`#13, #18`).
+- **Key v10/v1.2 update:** Re-extracted wider native CASDA cutouts (`12'×12'` / `14'×14'`) for all 4 previously edge-clipped sources (`M11`, `M1` FLASH+RACS-mid, `B4_2`, `B4_3`); all `5/5` are now `edge3=edge5=False` with `B4_2`/`B4_3` re-centered (`32.9"→1.3"`, `29.5"→2.0"`), corridor `ΔD ≤ 0.004 Mpc`, and uncapped anchored `3σ` extents documented in `results/phase5/edge4_wide_remeasure.json`.
+- **Key v9/v1.1 fix:** Corrected `J234258.7-292203` redshift typo `0.964 -> 0.8157` (`2QZ Z_BEST=0.8157`, `QUALBEST=11`; `FLASH SB81017` `1i`), updated `J023435` (`2i`), `J000416` (`RACS`), `J003132` (`1i`), filled `z_type` for all Table 2 rows, cleared stale B7 `arX=429` flags (`0` hits verified on retry), and documented mask sensitivity (`#3, #18`) and JSON interloper flags (`#13, #18`).
 - **Novelty caveat:** `0` hits within `120"` in 9 VizieR GRG/GRQ catalogs (`17,925` rows) + `arXiv API` `44/44` `0` hits + manual `SciX` checks, **but `SIMBAD TAP` remains down (`CDS 404 / CfA timeout`)** and independent full-text ADS search is still open.
 - **Known GRGs re-detected (excluded):** **`1`** (`B4_7 J034208-0435`, `2018arXiv180807178V`).
 
@@ -20,9 +21,9 @@
 | 8 | `#3 J021152-2922` | `Phase5_B1` | `1.0539` | `1.102-1.132` | `1i` | `EMU SB50423` | 1i unbroken, min=-3.0σ; mask-sensitive LAS (133.0" core-only at 5σ vs 157.1" w/ branch) |
 | 9 | `#29 J215915-0211` | `Phase5_B1` | `0.3057` | `1.050-1.068` | `2i` | `EMU SB51562` | 2i |
 | 10 | `#13 J023749-0314` | `Phase5_B1` | `0.3713` | `0.922-0.935` | `1i` | `EMU SB55326` | 1i; caveat: soft galaxy r≈3.6" inside L1; JSON flag: P2 4.71" from SDSS QSO z=2.54731 (detached at 5σ; core+S=0.922 Mpc) |
-| 11 | `M11 J215947-0048` | `Phase5_B2` | `0.7376` | `2.557-2.629` | `3i` | `EMU SB83885` | 459σ core; L1/L2 spotless; caveat: inner N knot sits on 3-4 faint warm galaxies; cutout edge-clipped (wider cutout recommended) |
+| 11 | `M11 J215947-0048` | `Phase5_B2` | `0.7376` | `2.557-2.632` | `3i` | `EMU SB83885` | 459σ core; L1/L2 spotless; caveat: inner N knot sits on 3-4 faint warm galaxies; wide 12' cutout edge-free (rms=50.8uJy; uncapped anc 3s=374.5"/2.811 Mpc) |
 | 12 | `M12 J002909-0404` | `Phase5_B2` | `1.918` | `2.310-2.329` | `3i` | `EMU SB62618` | 12.2σ core; blazing L1 + inward-tailed teardrop L2; spotless |
-| 13 | `M1 J004059-0651` | `Phase5_B2` | `0.351` | `1.929-1.929` | `1i` | `FLASH SB63446` | 1i unbroken (FLASH UNCERTAIN flag; RACS-mid SB72567 confirms 1.91 Mpc 2i); 45" zoom clears L1/L2; FLASH cutout edge-clipped |
+| 13 | `M1 J004059-0651` | `Phase5_B2` | `0.351` | `1.929-1.929` | `1i` | `FLASH SB63446` | 1i unbroken (FLASH UNCERTAIN flag; RACS-mid SB72567 wide 14' confirms 1.906 Mpc 2i, edge-free); 45" zoom clears L1/L2; wide 14' cutout edge-free (rms=77.8uJy; uncapped anc 3s=430.1"/2.196 Mpc) |
 | 14 | `N12 J015029-0245` | `Phase5_B2` | `0.8135` | `1.696-1.751` | `3i` | `EMU SB77346` | 9.8σ core; aligned teardrop L1/L2; spotless |
 | 15 | `#18 J39.76-8.28` | `Phase5_B2` | `0.4841` | `1.214-1.264` | `1i` | `EMU SB74272` | 1i S-/Z-bent giant; 111σ core; mask-sensitive LAS; JSON flag: P1 1.45" from QSO z=0.60587 on separate island (>80" off main) |
 | 16 | `N6 J020702-2718` | `Phase5_B2` | `0.2087` | `1.074-1.099` | `3i` | `EMU SB50423` | 111σ core; mushroom N & crescent S lobes; spotless |
@@ -31,7 +32,7 @@
 | 19 | `B3_14 J010200-0921` | `Phase5_B3` | `1.2739` | `0.987-1.033` | `1i` | `EMU SB62584` | 1i (3σ) museum-grade FR-II, spotless L1/L2; check ref=35 lit. & arXiv |
 | 20 | `B3_11 J024505-0842` | `Phase5_B3` | `1.2384` | `0.746-1.130` | `1i` | `EMU SB90028` | INNER 1i triple ONLY (detached E edge dot excluded: 5σ=87.2", 3σ=132.1", 1097 px); check ref=34 lit. |
 | 21 | `B4_1 J021240-0839` | `Phase5_B4` | `0.8858` | `1.005-1.038` | `2i` | `EMU SB59253` | NEDz=0.8858(SLS); textbook FR-II, L1/L2 spotless; check arXiv |
-| 22 | `B4_2 J011012-0310` | `Phase5_B4` | `0.2084` | `0.940-0.944` | `1i` | `EMU SB85722` | NEDz=0.2084(SLS); 1i (3σ) / 2i (5σ) textbook FR-II, L1/L2 spotless; check ref=12 & arXiv; cutout edge-clipped |
+| 22 | `B4_2 J011012-0310` | `Phase5_B4` | `0.2084` | `0.942-0.947` | `1i` | `EMU SB85722` | NEDz=0.2084(SLS); 1i at both 3σ/5σ textbook FR-II, L1/L2 spotless; wide 12' cutout re-centered (32.9"→1.3") & edge-free (rms=40.3uJy; uncapped anc 3s=291.2"/1.025 Mpc) |
 | 23 | `B5C_04 J024310-0304` | `Phase5_B5` | `0.4728` | `1.176-1.219` | `2i` | `EMU SB89704` | Museum-grade 2i FR-II; 186σ core bridged NW via jet to resolved L1 + SE teardrop L2; -3.6σ, spotless |
 | 24 | `B5C_02 J210806-0016` | `Phase5_B5` | `0.4923` | `1.047-1.078` | `2i` | `EMU SB51448` | Textbook 2i FR-II; 132σ core bridged SE into resolved lobe + elongated NW L1; -3.3σ, spotless |
 | 25 | `B5C_01 J021823-0819` | `Phase5_B5` | `0.5867` | `0.901-0.928` | `1i` | `EMU SB59253` | Textbook unbroken 1i FR-II; 109σ core bridged N to L2 & S through jet knot to L1; -3.2σ, spotless |
@@ -45,7 +46,7 @@
 |---:|---|---|---:|---|---|---|---|---|
 | 1 | `J034021.6-311352` | `Phase4_v2` | `0.336±0.027` | `0.885-0.907` | `1i` | `EMU` | `RNAAS #3` | X-shaped GRG (wing 159.7") |
 | 2 | `J003132.1-201021` | `Phase4_v2` | `0.694±0.065` | `0.867-1.092` | `1i` | `RACS/EMU` | `RNAAS #5` | Cand. GRG; core peak 9.85" off aperture center |
-| 3 | `B4_3 J043956-1122` | `Phase5_B4` | `0.508±0.088` | `1.463-1.761 (1σ D22) / 1.613 (MQ)` | `1i` | `EMU SB75089` | `NED=1,arX=0 (retried OK)` | #1 z_spec follow-up star! Unbroken 1i cocoon even at 5σ; spotless L1/L2; cutout edge-clipped (wider cutout recommended) |
+| 3 | `B4_3 J043956-1122` | `Phase5_B4` | `0.508±0.088` | `1.462-1.762 (1σ D22) / 1.615 (MQ)` | `1i` | `EMU SB75089` | `NED=1,arX=0 (retried OK)` | #1 z_spec follow-up star! Unbroken 1i cocoon even at 5σ; spotless L1/L2; wide 12' cutout re-centered (29.5"→2.0") & edge-free (rms=39.0uJy; uncapped anc 3s=292.9"/1.858 Mpc D22) |
 | 4 | `B4_4 J053301-0912` | `Phase5_B4` | `0.300` | `1.336-1.353` | `2i` | `EMU SB73185` | `NED=1,arX=0 (retried OK)` | #2 z_spec follow-up star! Unclipped 6.5' EMU SB73185 2i FR-II; 61σ core, bright N jet, spotless L1/L2; uses B4_4R cutout in b5 |
 | 5 | `B4_5 J022133-1357` | `Phase5_B4` | `1.396±0.289` | `1.099-1.135 (1σ D22) / 1.124 (MQ)` | `1i` | `FLASH SB45835` | `NED=2,arX=0 (retried OK)` | 1i (3σ) / 2i (5σ) textbook FR-II; Gaia R2 z=1.480; L1/L2 spotless |
 | 6 | `B4_6R J015516-1448` | `Phase5_B5` | `1.800` | `0.997-1.012` | `3i` | `RACS-mid SB75519` | `VizGRG=0` | RACS-mid SB75519 (replaces all-NaN FLASH SB63397); clean symmetric N-S FR-II triple, 29σ core, -3.6σ, spotless L1/L2 |

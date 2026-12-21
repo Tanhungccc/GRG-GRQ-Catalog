@@ -1,0 +1,282 @@
+{
+  "version": "1.2",
+  "timestamp_utc": "2026-12-21T10:57:01.859066+00:00",
+  "note": "Wider native CASDA cutouts (12'x12' / 14'x14', POL=I, T0) replacing the 4 edge-clipped fields (5 files incl. M1 FLASH+RACS-mid). All 5/5 are now edge-free (edge3=edge5=False). Corridor-capped 3s/5s measurements stay strictly consistent across the 44-system catalog; uncapped 8-connected anchored 3s extents are also recorded.",
+  "items": [
+    {
+      "label": "M11",
+      "jname": "J215947-0048",
+      "batch": "b2",
+      "survey": "EMU SB83885",
+      "z_ref": 0.7376192808151245,
+      "old_file": "cutout-2382025-imagecube-615949.fits",
+      "old_sha256": "6b135d822042287d9f1fd150540ae40a55d6375f8065a2294f539ed6bc234347",
+      "old_fov_arcmin": [
+        6.83,
+        6.83
+      ],
+      "old_center_offset_as": 1.85,
+      "old_rms_ujy": 54.39,
+      "new_file": "cutout-2415958-imagecube-615949.fits",
+      "new_sha256": "ceb6db67b5b47e39aff1e75f9b88f7df748f7a6cf757165e0fbfb529fdc821c6",
+      "new_fov_arcmin": [
+        12.03,
+        12.03
+      ],
+      "new_center_offset_as": 1.85,
+      "new_rms_ujy": 50.8,
+      "new_repo_3s": {
+        "las_arcsec": 350.64,
+        "d_mpc": 2.632,
+        "n_isl": 3,
+        "s_int_mjy": 105.49,
+        "edge_kept": false,
+        "edge_corr": false,
+        "hull_arcsec": 351.3,
+        "hull_d_mpc": 2.637
+      },
+      "new_repo_5s": {
+        "las_arcsec": 340.76,
+        "d_mpc": 2.557,
+        "n_isl": 3,
+        "s_int_mjy": 104.66,
+        "edge_kept": false,
+        "edge_corr": false,
+        "hull_arcsec": 340.87,
+        "hull_d_mpc": 2.558
+      },
+      "new_edge3_anchored": false,
+      "new_edge5_anchored": false,
+      "uncapped_anc_3s": {
+        "span_arcsec": 374.5,
+        "hull_arcsec": 374.5,
+        "out_s_px": 116,
+        "out_w_px": 0,
+        "old_edge": true,
+        "new_edge": false,
+        "d_mpc_span": 2.811,
+        "d_mpc_hull": 2.811
+      }
+    },
+    {
+      "label": "M1_FLASH",
+      "jname": "J004059-0651",
+      "batch": "b2",
+      "survey": "FLASH SB63446 (UNCERTAIN)",
+      "z_ref": 0.351,
+      "old_file": "cutout-2382028-imagecube-382484.fits",
+      "old_sha256": "143e278bbadd81efe769570deb3a5475d97905778ca504666ec8eb745e56e6b4",
+      "old_fov_arcmin": [
+        7.27,
+        7.27
+      ],
+      "old_center_offset_as": 0.58,
+      "old_rms_ujy": 82.42,
+      "new_file": "cutout-2415959-imagecube-382484.fits",
+      "new_sha256": "fd9dee2d901777a34d2941db8e38c9f2d39dc2efed9d10e6ac9720f3808a6c76",
+      "new_fov_arcmin": [
+        14.03,
+        14.03
+      ],
+      "new_center_offset_as": 1.33,
+      "new_rms_ujy": 77.83,
+      "new_repo_3s": {
+        "las_arcsec": 377.78,
+        "d_mpc": 1.929,
+        "n_isl": 1,
+        "s_int_mjy": 153.35,
+        "edge_kept": false,
+        "edge_corr": false,
+        "hull_arcsec": 380.9,
+        "hull_d_mpc": 1.945
+      },
+      "new_repo_5s": {
+        "las_arcsec": 377.78,
+        "d_mpc": 1.929,
+        "n_isl": 1,
+        "s_int_mjy": 149.95,
+        "edge_kept": false,
+        "edge_corr": false,
+        "hull_arcsec": 380.53,
+        "hull_d_mpc": 1.943
+      },
+      "new_edge3_anchored": false,
+      "new_edge5_anchored": false,
+      "uncapped_anc_3s": {
+        "span_arcsec": 430.1,
+        "hull_arcsec": 431.2,
+        "out_s_px": 334,
+        "out_w_px": 667,
+        "old_edge": true,
+        "new_edge": false,
+        "d_mpc_span": 2.196,
+        "d_mpc_hull": 2.202
+      }
+    },
+    {
+      "label": "M1_RACSMID",
+      "jname": "J004059-0651",
+      "batch": "b2",
+      "survey": "RACS-mid SB72567",
+      "z_ref": 0.351,
+      "old_file": "cutout-2382029-imagecube-562652.fits",
+      "old_sha256": "cdc4d5335ee1471df45e24b4a2992785dd5347a4d4fb9cbaf181963a1b3c4cb8",
+      "old_fov_arcmin": [
+        7.27,
+        7.27
+      ],
+      "old_center_offset_as": 0.38,
+      "old_rms_ujy": 211.81,
+      "new_file": "cutout-2415960-imagecube-562652.fits",
+      "new_sha256": "2c68dfb8fe5f1a5f4f0f1f342ef7990072017687349c05fb40c63d43e3c17615",
+      "new_fov_arcmin": [
+        14.03,
+        14.03
+      ],
+      "new_center_offset_as": 1.48,
+      "new_rms_ujy": 205.96,
+      "new_repo_3s": {
+        "las_arcsec": 373.3,
+        "d_mpc": 1.906,
+        "n_isl": 2,
+        "s_int_mjy": 75.12,
+        "edge_kept": false,
+        "edge_corr": false,
+        "hull_arcsec": 373.58,
+        "hull_d_mpc": 1.907
+      },
+      "new_repo_5s": {
+        "las_arcsec": 369.2,
+        "d_mpc": 1.885,
+        "n_isl": 3,
+        "s_int_mjy": 52.82,
+        "edge_kept": false,
+        "edge_corr": false,
+        "hull_arcsec": 369.41,
+        "hull_d_mpc": 1.886
+      },
+      "new_edge3_anchored": false,
+      "new_edge5_anchored": false,
+      "uncapped_anc_3s": {
+        "span_arcsec": 392.4,
+        "hull_arcsec": 392.4,
+        "out_s_px": 96,
+        "out_w_px": 0,
+        "old_edge": false,
+        "new_edge": false,
+        "d_mpc_span": 2.003,
+        "d_mpc_hull": 2.003
+      }
+    },
+    {
+      "label": "B4_2",
+      "jname": "J011012-0310",
+      "batch": "b4",
+      "survey": "EMU SB85722",
+      "z_ref": 0.20835644,
+      "old_file": "cutout-2382080-imagecube-625854.fits",
+      "old_sha256": "b719b639e30a216621dea2d0ff5f51dbe3ce2aa647ca74adcdd4816d037a92f6",
+      "old_fov_arcmin": [
+        5.13,
+        5.13
+      ],
+      "old_center_offset_as": 32.94,
+      "old_rms_ujy": 45.2,
+      "new_file": "cutout-2415961-imagecube-625854.fits",
+      "new_sha256": "a269f7fbe21f1ef945e3457c3c8ffb53c65349aa7dc6fafe6845d4ff2075e924",
+      "new_fov_arcmin": [
+        12.03,
+        12.03
+      ],
+      "new_center_offset_as": 1.34,
+      "new_rms_ujy": 40.29,
+      "new_repo_3s": {
+        "las_arcsec": 269.24,
+        "d_mpc": 0.947,
+        "n_isl": 1,
+        "s_int_mjy": 103.36,
+        "edge_kept": false,
+        "edge_corr": false,
+        "hull_arcsec": 272.24,
+        "hull_d_mpc": 0.958
+      },
+      "new_repo_5s": {
+        "las_arcsec": 267.62,
+        "d_mpc": 0.942,
+        "n_isl": 1,
+        "s_int_mjy": 102.55,
+        "edge_kept": false,
+        "edge_corr": false,
+        "hull_arcsec": 270.25,
+        "hull_d_mpc": 0.951
+      },
+      "new_edge3_anchored": false,
+      "new_edge5_anchored": false,
+      "uncapped_anc_3s": {
+        "span_arcsec": 291.2,
+        "hull_arcsec": 293.4,
+        "out_s_px": 223,
+        "out_w_px": 498,
+        "old_edge": true,
+        "new_edge": false,
+        "d_mpc_span": 1.025,
+        "d_mpc_hull": 1.032
+      }
+    },
+    {
+      "label": "B4_3",
+      "jname": "J043956-1122",
+      "batch": "b4",
+      "survey": "EMU SB75089",
+      "z_ref": 0.508,
+      "old_file": "cutout-2382081-imagecube-511856.fits",
+      "old_sha256": "07d2c3d047a5bf47aa0eba018fce97a542cd832b231f9ab27fea3c1374a07c15",
+      "old_fov_arcmin": [
+        4.53,
+        4.53
+      ],
+      "old_center_offset_as": 29.46,
+      "old_rms_ujy": 44.96,
+      "new_file": "cutout-2415962-imagecube-511856.fits",
+      "new_sha256": "194b6e1b88eb183034926dac09d9cddb5627c22ee3772cb4676705bf3d6d2513",
+      "new_fov_arcmin": [
+        12.03,
+        12.03
+      ],
+      "new_center_offset_as": 2.01,
+      "new_rms_ujy": 39.01,
+      "new_repo_3s": {
+        "las_arcsec": 256.74,
+        "d_mpc": 1.615,
+        "n_isl": 1,
+        "s_int_mjy": 296.51,
+        "edge_kept": false,
+        "edge_corr": false,
+        "hull_arcsec": 258.03,
+        "hull_d_mpc": 1.623
+      },
+      "new_repo_5s": {
+        "las_arcsec": 256.23,
+        "d_mpc": 1.612,
+        "n_isl": 1,
+        "s_int_mjy": 295.91,
+        "edge_kept": false,
+        "edge_corr": false,
+        "hull_arcsec": 256.92,
+        "hull_d_mpc": 1.616
+      },
+      "new_edge3_anchored": false,
+      "new_edge5_anchored": false,
+      "uncapped_anc_3s": {
+        "span_arcsec": 292.9,
+        "hull_arcsec": 293.8,
+        "out_s_px": 180,
+        "out_w_px": 129,
+        "old_edge": true,
+        "new_edge": false,
+        "d_mpc_span": 1.858,
+        "d_mpc_hull": 1.864
+      }
+    }
+  ]
+}
