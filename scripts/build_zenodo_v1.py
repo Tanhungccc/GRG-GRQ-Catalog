@@ -103,6 +103,7 @@ authors:
     orcid: "https://orcid.org/0009-0005-7802-7881"
     affiliation: "Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam"
     email: "seseiu25010@student.hcmiu.edu.vn"
+    # Permanent contact: nicknguyen123462@gmail.com
 keywords:
   - "ASKAP"
   - "giant radio galaxies"
@@ -118,7 +119,7 @@ readme = f"""# Southern-Sky Catalog of 44 New Giant Radio Galaxy / Quasar Candid
 
 - **Author:** Tan Hung Nguyen (ORCID: [0009-0005-7802-7881](https://orcid.org/0009-0005-7802-7881))
 - **Affiliation:** Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam
-- **Contact:** `seseiu25010@student.hcmiu.edu.vn`
+- **Contact:** `seseiu25010@student.hcmiu.edu.vn` (institutional) / `nicknguyen123462@gmail.com` (permanent)
 - **Release date (UTC):** `{now_utc}`
 - **Catalog version:** `v1.0` (synced from master catalog `v8`)
 - **License:** Creative Commons Attribution 4.0 International (`CC-BY-4.0`)

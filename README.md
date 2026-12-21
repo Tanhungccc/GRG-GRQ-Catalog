@@ -4,7 +4,7 @@
 
 - **Author:** Tan Hung Nguyen (ORCID: [0009-0005-7802-7881](https://orcid.org/0009-0005-7802-7881))
 - **Affiliation:** Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam
-- **Contact:** `seseiu25010@student.hcmiu.edu.vn`
+- **Contact:** `seseiu25010@student.hcmiu.edu.vn` (institutional) / `nicknguyen123462@gmail.com` (permanent)
 - **Target Journal:** *Publications of the Astronomical Society of Australia (PASA)* (Draft v0 included)
 - **License:** `CC-BY-4.0`
 
