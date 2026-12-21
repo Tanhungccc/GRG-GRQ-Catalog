@@ -1,0 +1,475 @@
+[
+  {
+    "id": 1,
+    "jname": "J213644-0027",
+    "ra": 324.18558,
+    "dec": -0.4644,
+    "sep": 159.9,
+    "z": 1.83,
+    "z_src": "MQ_SPEC:QR",
+    "d_mpc": 1.383,
+    "ned": {
+      "prefname": "SDSS J213644.52-002752.1",
+      "type": "*",
+      "n_ref": 3,
+      "z": "3.430593",
+      "zflag": "SLS",
+      "z_bib": "2016SDSSD.C...0000:"
+    },
+    "wise_core": {},
+    "wise_l1": {
+      "id": "J213647.00-002814.5",
+      "sep": 0.66,
+      "W1": 17.42,
+      "W1_W2": 1.06,
+      "W2_W3": 3.87
+    },
+    "wise_l2": {
+      "id": "J213638.08-002651.6",
+      "sep": 2.59,
+      "W1": 17.62,
+      "W1_W2": 1.43,
+      "W2_W3": 4.13
+    },
+    "arxiv_hits": [],
+    "casda_cubes": [
+      "FLASH:ASKAP-62514(cube-351436,UNCERTAIN)",
+      "EMU:ASKAP-64905(cube-397325,GOOD)",
+      "EMU:ASKAP-86261(cube-636224,UNCERTAIN)"
+    ],
+    "flags": [
+      "L1_WISE_AGN(W1-W2=1.06,r=0.66\")",
+      "L2_WISE_AGN(W1-W2=1.43,r=2.59\")"
+    ]
+  },
+  {
+    "id": 3,
+    "jname": "J021152-2922",
+    "ra": 32.96838,
+    "dec": -29.37569,
+    "sep": 85.0,
+    "z": 1.0539000034332275,
+    "z_src": "2QZ",
+    "d_mpc": 0.708,
+    "ned": {
+      "prefname": "WISEA J021152.18-292232.3",
+      "type": "QSO",
+      "n_ref": 15,
+      "z": "1.0539",
+      "zflag": "UUN",
+      "z_bib": "2004MNRAS.349.1397C"
+    },
+    "wise_core": {
+      "id": "J021152.18-292232.3",
+      "sep": 3.02,
+      "W1": 14.38,
+      "W1_W2": 0.89,
+      "W2_W3": 2.61
+    },
+    "wise_l1": {},
+    "wise_l2": {},
+    "arxiv_hits": [],
+    "casda_cubes": [
+      "EMU:ASKAP-50423(cube-156128,GOOD)",
+      "FLASH:ASKAP-81422(cube-589377,GOOD)"
+    ],
+    "flags": []
+  },
+  {
+    "id": 7,
+    "jname": "J000338-0211",
+    "ra": 0.9111,
+    "dec": -2.19629,
+    "sep": 111.9,
+    "z": 0.7930260896682739,
+    "z_src": "SDSS_GAL",
+    "d_mpc": 0.862,
+    "ned": {
+      "prefname": "WISEA J000338.71-021147.3",
+      "type": "G",
+      "n_ref": 2,
+      "z": "0.7931219",
+      "zflag": "SLS",
+      "z_bib": "2016SDSSD.C...0000:"
+    },
+    "wise_core": {
+      "id": "J000338.71-021147.3",
+      "sep": 1.0,
+      "W1": 14.88,
+      "W1_W2": 0.12,
+      "W2_W3": 2.74
+    },
+    "wise_l1": {},
+    "wise_l2": {},
+    "arxiv_hits": [],
+    "casda_cubes": [
+      "FLASH:ASKAP-51449(cube-174139,UNCERTAIN)",
+      "EMU:ASKAP-54097(cube-227195,GOOD)",
+      "EMU:ASKAP-62516(cube-351353,GOOD)"
+    ],
+    "flags": []
+  },
+  {
+    "id": 11,
+    "jname": "J020809-2803",
+    "ra": 32.03743,
+    "dec": -28.05663,
+    "sep": 132.5,
+    "z": 1.1638000011444092,
+    "z_src": "2QZ",
+    "d_mpc": 1.123,
+    "ned": {
+      "prefname": "WISEA J020808.97-280322.7",
+      "type": "QSO",
+      "n_ref": 11,
+      "z": "1.1638",
+      "zflag": "UUN",
+      "z_bib": "2004MNRAS.349.1397C"
+    },
+    "wise_core": {
+      "id": "J020808.97-280322.7",
+      "sep": 1.14,
+      "W1": 15.83,
+      "W1_W2": 1.03,
+      "W2_W3": 2.83
+    },
+    "wise_l1": {
+      "id": "J020810.88-280446.5",
+      "sep": 2.32,
+      "W1": 16.42,
+      "W1_W2": 0.17,
+      "W2_W3": 3.94
+    },
+    "wise_l2": {},
+    "arxiv_hits": [],
+    "casda_cubes": [
+      "EMU:ASKAP-50423(cube-156128,GOOD)",
+      "FLASH:ASKAP-81367(cube-588930,GOOD)",
+      "FLASH:ASKAP-81422(cube-589383,GOOD)"
+    ],
+    "flags": []
+  },
+  {
+    "id": 12,
+    "jname": "J000312-0701",
+    "ra": 0.80016,
+    "dec": -7.02893,
+    "sep": 134.4,
+    "z": 0.6791682839393616,
+    "z_src": "SDSS_QSO",
+    "d_mpc": 0.977,
+    "ned": {
+      "prefname": "WISEA J000311.94-070144.3",
+      "type": "QSO",
+      "n_ref": 4,
+      "z": "0.6792479",
+      "zflag": "SLS",
+      "z_bib": "2016SDSSD.C...0000:"
+    },
+    "wise_core": {
+      "id": "J000311.94-070144.3",
+      "sep": 1.45,
+      "W1": 14.81,
+      "W1_W2": 0.61,
+      "W2_W3": 1.98
+    },
+    "wise_l1": {},
+    "wise_l2": {},
+    "arxiv_hits": [],
+    "casda_cubes": [
+      "EMU:ASKAP-54097(cube-227195,GOOD)",
+      "EMU:ASKAP-62516(cube-351359,GOOD)",
+      "FLASH:ASKAP-63020(cube-373506,UNCERTAIN)"
+    ],
+    "flags": []
+  },
+  {
+    "id": 13,
+    "jname": "J023749-0314",
+    "ra": 39.45635,
+    "dec": -3.24641,
+    "sep": 136.1,
+    "z": 0.37125909328460693,
+    "z_src": "SDSS_GAL",
+    "d_mpc": 0.72,
+    "ned": {
+      "prefname": "WISEA J023749.57-031446.6",
+      "type": "G",
+      "n_ref": 3,
+      "z": "0.3712817",
+      "zflag": "SLS",
+      "z_bib": "2016SDSSD.C...0000:"
+    },
+    "wise_core": {
+      "id": "J023749.57-031446.6",
+      "sep": 0.82,
+      "W1": 14.36,
+      "W1_W2": 0.45,
+      "W2_W3": 3.02
+    },
+    "wise_l1": {
+      "id": "J023748.12-031551.8",
+      "sep": 4.11,
+      "W1": 17.65,
+      "W1_W2": 0.88,
+      "W2_W3": 3.97
+    },
+    "wise_l2": {},
+    "arxiv_hits": [],
+    "casda_cubes": [
+      "FLASH:ASKAP-45762(cube-123283,GOOD)",
+      "FLASH:ASKAP-51946(cube-192451,UNCERTAIN)",
+      "EMU:ASKAP-55326(cube-277059,GOOD)"
+    ],
+    "flags": [
+      "L1_WISE_AGN(W1-W2=0.88,r=4.11\")"
+    ]
+  },
+  {
+    "id": 24,
+    "jname": "J000534-0653",
+    "ra": 1.39326,
+    "dec": -6.89827,
+    "sep": 153.1,
+    "z": 0.5143728256225586,
+    "z_src": "SDSS_GAL",
+    "d_mpc": 0.978,
+    "ned": {
+      "prefname": "NVSS J000534-065352",
+      "type": "",
+      "n_ref": 2,
+      "z": "",
+      "zflag": "",
+      "z_bib": ""
+    },
+    "wise_core": {
+      "id": "J000534.29-065353.9",
+      "sep": 1.39,
+      "W1": 15.41,
+      "W1_W2": 0.31,
+      "W2_W3": 2.84
+    },
+    "wise_l1": {
+      "id": "J000529.33-065244.5",
+      "sep": 0.64,
+      "W1": 15.32,
+      "W1_W2": 0.22,
+      "W2_W3": 2.68
+    },
+    "wise_l2": {
+      "id": "J000537.23-065421.4",
+      "sep": 0.39,
+      "W1": 16.54,
+      "W1_W2": 0.47,
+      "W2_W3": 3.6
+    },
+    "arxiv_hits": [],
+    "casda_cubes": [
+      "EMU:ASKAP-53313(cube-226154,GOOD)",
+      "EMU:ASKAP-54097(cube-227195,GOOD)",
+      "EMU:ASKAP-62465(cube-343717,GOOD)"
+    ],
+    "flags": []
+  },
+  {
+    "id": 29,
+    "jname": "J215915-0211",
+    "ra": 329.81545,
+    "dec": -2.19004,
+    "sep": 174.3,
+    "z": 0.3056893050670624,
+    "z_src": "SDSS_GAL",
+    "d_mpc": 0.812,
+    "ned": {
+      "prefname": "WISEA J215915.63-021125.4",
+      "type": "G",
+      "n_ref": 5,
+      "z": "0.30568248",
+      "zflag": "SLS",
+      "z_bib": "2016SDSSD.C...0000:"
+    },
+    "wise_core": {
+      "id": "J215915.63-021125.4",
+      "sep": 1.65,
+      "W1": 14.14,
+      "W1_W2": 0.27,
+      "W2_W3": 1.38
+    },
+    "wise_l1": {
+      "id": "J215917.06-020919.6",
+      "sep": 5.67,
+      "W1": 14.99,
+      "W1_W2": 0.26,
+      "W2_W3": 2.09
+    },
+    "wise_l2": {},
+    "arxiv_hits": [],
+    "casda_cubes": [
+      "EMU:ASKAP-51562(cube-175060,GOOD)",
+      "EMU:ASKAP-51852(cube-179646,GOOD)",
+      "EMU:ASKAP-53214(cube-212962,GOOD)"
+    ],
+    "flags": []
+  },
+  {
+    "id": 31,
+    "jname": "J034443-0155",
+    "ra": 56.18174,
+    "dec": -1.92355,
+    "sep": 179.4,
+    "z": 0.942,
+    "z_src": "MQ_SPEC:QR",
+    "d_mpc": 1.455,
+    "ned": {
+      "prefname": "WISEA J034443.62-015524.9",
+      "type": "G",
+      "n_ref": 10,
+      "z": "0.942302",
+      "zflag": "SLS",
+      "z_bib": "20096dF...C...0000J"
+    },
+    "wise_core": {
+      "id": "J034443.62-015524.9",
+      "sep": 0.21,
+      "W1": 13.52,
+      "W1_W2": 1.28,
+      "W2_W3": 2.79
+    },
+    "wise_l1": {},
+    "wise_l2": {},
+    "arxiv_hits": [],
+    "casda_cubes": [
+      "FLASH:ASKAP-51441(cube-173381,GOOD)",
+      "FLASH:ASKAP-80400(cube-578302,GOOD)"
+    ],
+    "flags": []
+  },
+  {
+    "id": 16,
+    "jname": "J223547-0138",
+    "ra": 338.94638,
+    "dec": -1.63746,
+    "sep": 144.7,
+    "z": 2.621999979019165,
+    "z_src": "MQ_SPEC:Q",
+    "d_mpc": 1.183,
+    "ned": {
+      "prefname": "WISEA J223547.05-013814.5",
+      "type": "QSO",
+      "n_ref": 2,
+      "z": "2.621999",
+      "zflag": "SUN",
+      "z_bib": "2019ApJS..240....6Y"
+    },
+    "wise_core": {
+      "id": "J223547.05-013814.5",
+      "sep": 1.2,
+      "W1": 15.95,
+      "W1_W2": 0.6,
+      "W2_W3": 3.45
+    },
+    "wise_l1": {
+      "id": "J223545.62-013858.0",
+      "sep": 4.41,
+      "W1": 15.42,
+      "W1_W2": 0.21,
+      "W2_W3": 3.26
+    },
+    "wise_l2": {
+      "id": "J223549.12-013650.8",
+      "sep": 3.89,
+      "W1": 17.58,
+      "W1_W2": 0.81,
+      "W2_W3": 4.79
+    },
+    "arxiv_hits": [],
+    "casda_cubes": [
+      "EMU:ASKAP-51958(cube-195808,GOOD)",
+      "EMU:ASKAP-51964(cube-198514,GOOD)",
+      "FLASH:ASKAP-69851(cube-451199,GOOD)"
+    ],
+    "flags": [
+      "L2_WISE_AGN(W1-W2=0.81,r=3.89\")"
+    ]
+  },
+  {
+    "id": 18,
+    "jname": "J023901-0816",
+    "ra": 39.75503,
+    "dec": -8.27738,
+    "sep": 146.0,
+    "z": 0.4840717911720276,
+    "z_src": "SDSS_GAL",
+    "d_mpc": 0.903,
+    "ned": {
+      "prefname": "WISEA J023901.28-081636.6",
+      "type": "G",
+      "n_ref": 6,
+      "z": "0.48418006",
+      "zflag": "SLS",
+      "z_bib": "2016SDSSD.C...0000:"
+    },
+    "wise_core": {
+      "id": "J023901.28-081636.6",
+      "sep": 2.23,
+      "W1": 14.54,
+      "W1_W2": 0.18,
+      "W2_W3": 1.44
+    },
+    "wise_l1": {},
+    "wise_l2": {},
+    "arxiv_hits": [],
+    "casda_cubes": [
+      "FLASH:ASKAP-45762(cube-123283,GOOD)",
+      "FLASH:ASKAP-45835(cube-126743,GOOD)",
+      "EMU:ASKAP-55326(cube-277059,GOOD)"
+    ],
+    "flags": []
+  },
+  {
+    "id": 23,
+    "jname": "J024810-0352",
+    "ra": 42.04169,
+    "dec": -3.87928,
+    "sep": 152.6,
+    "z": 0.6119483709335327,
+    "z_src": "SDSS_GAL",
+    "d_mpc": 1.06,
+    "ned": {
+      "prefname": "NVSS J024809-035245",
+      "type": "",
+      "n_ref": 4,
+      "z": "",
+      "zflag": "",
+      "z_bib": ""
+    },
+    "wise_core": {
+      "id": "J024810.03-035245.7",
+      "sep": 0.53,
+      "W1": 14.8,
+      "W1_W2": 0.12,
+      "W2_W3": 1.69
+    },
+    "wise_l1": {
+      "id": "J024808.30-035208.1",
+      "sep": 2.28,
+      "W1": 15.74,
+      "W1_W2": 0.19,
+      "W2_W3": 2.76
+    },
+    "wise_l2": {
+      "id": "J024814.73-035401.1",
+      "sep": 3.83,
+      "W1": 15.23,
+      "W1_W2": 0.03,
+      "W2_W3": 2.31
+    },
+    "arxiv_hits": [],
+    "casda_cubes": [
+      "FLASH:ASKAP-45762(cube-123283,GOOD)",
+      "FLASH:ASKAP-51946(cube-192451,UNCERTAIN)",
+      "EMU:ASKAP-89704(cube-656100,GOOD)"
+    ],
+    "flags": []
+  }
+]

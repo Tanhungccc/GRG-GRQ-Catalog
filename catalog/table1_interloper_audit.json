@@ -1,0 +1,1008 @@
+{
+  "total": 30,
+  "flagged_count": 2,
+  "flagged": [
+    [
+      "#13 J023749-0314",
+      "1i",
+      0.3713,
+      "P2",
+      "MILLIQUAS:SDSS J023746.27-031500.8 Type=Q z=2.547"
+    ],
+    [
+      "#18 J39.76-8.28",
+      "1i",
+      0.4841,
+      "P1",
+      "MILLIQUAS:SDSS J023909.89-081810.3 Type=QR z=0.606"
+    ]
+  ],
+  "systems": [
+    {
+      "name": "J234258.7-292203",
+      "batch": "Phase4_v2",
+      "isl": "3i",
+      "z": 0.964,
+      "d_mpc": "1.262-1.308",
+      "fits": null,
+      "peaks": []
+    },
+    {
+      "name": "J023435.8-380015",
+      "batch": "Phase4_v2",
+      "isl": "3i",
+      "z": 1.423,
+      "d_mpc": "1.556-1.573",
+      "fits": "J023435_EMU_SB74400.fits",
+      "peaks": [
+        {
+          "ra": 38.681573,
+          "dec": -37.954832,
+          "snr": 568.2,
+          "r_host_arcsec": 200.0,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 38.638741,
+          "dec": -38.019065,
+          "snr": 464.1,
+          "r_host_arcsec": 61.2,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "J000416.7-290235",
+      "batch": "Phase4_v2",
+      "isl": "2i",
+      "z": 0.5584,
+      "d_mpc": "0.841-0.944",
+      "fits": null,
+      "peaks": []
+    },
+    {
+      "name": "#1 J213644-0027",
+      "batch": "Phase5_B1",
+      "isl": "2i",
+      "z": 1.83,
+      "d_mpc": "1.796-1.875",
+      "fits": "cutout-2381914-imagecube-397312.fits",
+      "peaks": [
+        {
+          "ra": 324.196193,
+          "dec": -0.471115,
+          "snr": 380.1,
+          "r_host_arcsec": 45.2,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 324.158946,
+          "dec": -0.448337,
+          "snr": 277.8,
+          "r_host_arcsec": 112.0,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "#31 J034443-0155",
+      "batch": "Phase5_B1",
+      "isl": "3i",
+      "z": 0.942,
+      "d_mpc": "1.796-1.817",
+      "fits": "cutout-2381926-imagecube-173369.fits",
+      "peaks": [
+        {
+          "ra": 56.178176,
+          "dec": -1.950929,
+          "snr": 199.5,
+          "r_host_arcsec": 99.2,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 56.188658,
+          "dec": -1.902012,
+          "snr": 55.4,
+          "r_host_arcsec": 81.6,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "#11 J020809-2803",
+      "batch": "Phase5_B1",
+      "isl": "3i",
+      "z": 1.1638,
+      "d_mpc": "1.459-1.495",
+      "fits": "cutout-2381917-imagecube-156115.fits",
+      "peaks": [
+        {
+          "ra": 32.031839,
+          "dec": -28.043893,
+          "snr": 1075.9,
+          "r_host_arcsec": 49.0,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 32.045377,
+          "dec": -28.078989,
+          "snr": 96.0,
+          "r_host_arcsec": 84.5,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "#23 J024810-0352",
+      "batch": "Phase5_B1",
+      "isl": "3i",
+      "z": 0.6119,
+      "d_mpc": "1.424-1.474",
+      "fits": "cutout-2381929-imagecube-656088.fits",
+      "peaks": [
+        {
+          "ra": 42.061226,
+          "dec": -3.901267,
+          "snr": 35.0,
+          "r_host_arcsec": 105.7,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 42.03453,
+          "dec": -3.869006,
+          "snr": 29.3,
+          "r_host_arcsec": 45.1,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "#12 J000312-0701",
+      "batch": "Phase5_B1",
+      "isl": "1i",
+      "z": 0.6792,
+      "d_mpc": "1.376-1.434",
+      "fits": "cutout-2381918-imagecube-227182.fits",
+      "peaks": [
+        {
+          "ra": 0.792662,
+          "dec": -7.037673,
+          "snr": 404.1,
+          "r_host_arcsec": 41.5,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 0.774713,
+          "dec": -7.01712,
+          "snr": 158.1,
+          "r_host_arcsec": 100.5,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "#7 J000338-0211",
+      "batch": "Phase5_B1",
+      "isl": "1i",
+      "z": 0.793,
+      "d_mpc": "1.217-1.246",
+      "fits": "cutout-2381916-imagecube-227182.fits",
+      "peaks": [
+        {
+          "ra": 0.92016,
+          "dec": -2.19942,
+          "snr": 87.5,
+          "r_host_arcsec": 34.5,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 0.890683,
+          "dec": -2.188337,
+          "snr": 39.0,
+          "r_host_arcsec": 78.8,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "#3 J021152-2922",
+      "batch": "Phase5_B1",
+      "isl": "1i",
+      "z": 1.0539,
+      "d_mpc": "1.102-1.132",
+      "fits": "cutout-2381915-imagecube-156115.fits",
+      "peaks": [
+        {
+          "ra": 32.957923,
+          "dec": -29.375751,
+          "snr": 1452.1,
+          "r_host_arcsec": 32.9,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 32.985337,
+          "dec": -29.375201,
+          "snr": 751.6,
+          "r_host_arcsec": 53.2,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "#29 J215915-0211",
+      "batch": "Phase5_B1",
+      "isl": "2i",
+      "z": 0.3057,
+      "d_mpc": "1.050-1.068",
+      "fits": "cutout-2381925-imagecube-175047.fits",
+      "peaks": [
+        {
+          "ra": 329.82087,
+          "dec": -2.155854,
+          "snr": 584.8,
+          "r_host_arcsec": 124.5,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 329.815919,
+          "dec": -2.197019,
+          "snr": 244.7,
+          "r_host_arcsec": 25.3,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "#13 J023749-0314",
+      "batch": "Phase5_B1",
+      "isl": "1i",
+      "z": 0.3713,
+      "d_mpc": "0.922-0.935",
+      "fits": "cutout-2381919-imagecube-277052.fits",
+      "peaks": [
+        {
+          "ra": 39.414586,
+          "dec": -3.249996,
+          "snr": 313.7,
+          "r_host_arcsec": 150.8,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 39.444093,
+          "dec": -3.249919,
+          "snr": 84.5,
+          "r_host_arcsec": 46.0,
+          "label": "P2",
+          "mq": [
+            {
+              "Name": "",
+              "Type": "",
+              "z": "",
+              "Rmag": "mag"
+            },
+            {
+              "Name": "SDSS J023746.27-031500.8",
+              "Type": "Q",
+              "z": "2.547",
+              "Rmag": "19.88"
+            }
+          ],
+          "sdq": [
+            {
+              "SDSS": "",
+              "z": "",
+              "iMAG": "mag"
+            },
+            {
+              "SDSS": "023746.27-031500.8",
+              "z": "2.547309",
+              "iMAG": "-26.8085"
+            }
+          ],
+          "gaia": [
+            {
+              "Plx": "-0.1960",
+              "e_Plx": "0.5846",
+              "pmRA": "-0.076",
+              "pmDE": "-0.337",
+              "Gmag": "20.111607"
+            }
+          ],
+          "flag": "MILLIQUAS:SDSS J023746.27-031500.8 Type=Q z=2.547"
+        }
+      ]
+    },
+    {
+      "name": "M11 J215947-0048",
+      "batch": "Phase5_B2",
+      "isl": "3i",
+      "z": 0.7376,
+      "d_mpc": "2.557-2.629",
+      "fits": "cutout-2382025-imagecube-615949.fits",
+      "peaks": [
+        {
+          "ra": 329.941411,
+          "dec": -0.849478,
+          "snr": 808.6,
+          "r_host_arcsec": 125.0,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 329.953602,
+          "dec": -0.773359,
+          "snr": 140.3,
+          "r_host_arcsec": 152.6,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "M12 J002909-0404",
+      "batch": "Phase5_B2",
+      "isl": "3i",
+      "z": 1.918,
+      "d_mpc": "2.310-2.329",
+      "fits": "cutout-2382027-imagecube-365174.fits",
+      "peaks": [
+        {
+          "ra": 7.30665,
+          "dec": -4.043676,
+          "snr": 2026.4,
+          "r_host_arcsec": 137.6,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 7.281693,
+          "dec": -4.093747,
+          "snr": 135.0,
+          "r_host_arcsec": 63.9,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "N8 J235240-0435",
+      "batch": "Phase5_B2",
+      "isl": "3i",
+      "z": 1.899,
+      "d_mpc": "2.254-2.281",
+      "fits": "cutout-2382026-imagecube-227182.fits",
+      "peaks": [
+        {
+          "ra": 358.132554,
+          "dec": -4.597759,
+          "snr": 1083.6,
+          "r_host_arcsec": 137.3,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 358.190599,
+          "dec": -4.57791,
+          "snr": 322.6,
+          "r_host_arcsec": 83.5,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "M14 J011416-0327",
+      "batch": "Phase5_B2",
+      "isl": "3i",
+      "z": 1.21,
+      "d_mpc": "1.934-1.958",
+      "fits": "cutout-2382037-imagecube-626302.fits",
+      "peaks": [
+        {
+          "ra": 18.581923,
+          "dec": -3.477503,
+          "snr": 85.4,
+          "r_host_arcsec": 76.2,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 18.548947,
+          "dec": -3.435385,
+          "snr": 71.6,
+          "r_host_arcsec": 116.3,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "M1 J004059-0651",
+      "batch": "Phase5_B2",
+      "isl": "1i",
+      "z": 0.351,
+      "d_mpc": "1.929-1.929",
+      "fits": "cutout-2382028-imagecube-382484.fits",
+      "peaks": [
+        {
+          "ra": 10.293523,
+          "dec": -6.852145,
+          "snr": 139.1,
+          "r_host_arcsec": 162.5,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 10.194472,
+          "dec": -6.853432,
+          "snr": 97.7,
+          "r_host_arcsec": 192.0,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "N12 J015029-0245",
+      "batch": "Phase5_B2",
+      "isl": "3i",
+      "z": 0.8135,
+      "d_mpc": "1.696-1.751",
+      "fits": "cutout-2382030-imagecube-529845.fits",
+      "peaks": [
+        {
+          "ra": 27.641022,
+          "dec": -2.732761,
+          "snr": 138.2,
+          "r_host_arcsec": 123.8,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 27.617689,
+          "dec": -2.778368,
+          "snr": 74.3,
+          "r_host_arcsec": 60.6,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "#18 J39.76-8.28",
+      "batch": "Phase5_B2",
+      "isl": "1i",
+      "z": 0.4841,
+      "d_mpc": "1.214-1.264",
+      "fits": "cutout-2382039-imagecube-488820.fits",
+      "peaks": [
+        {
+          "ra": 39.790849,
+          "dec": -8.302785,
+          "snr": 331.9,
+          "r_host_arcsec": 157.0,
+          "label": "P1",
+          "mq": [
+            {
+              "Name": "",
+              "Type": "",
+              "z": "",
+              "Rmag": "mag"
+            },
+            {
+              "Name": "SDSS J023909.89-081810.3",
+              "Type": "QR",
+              "z": "0.606",
+              "Rmag": "19.53"
+            }
+          ],
+          "sdq": [
+            {
+              "SDSS": "",
+              "z": "",
+              "iMAG": "mag"
+            },
+            {
+              "SDSS": "023909.89-081810.3",
+              "z": "0.605873",
+              "iMAG": "-23.8284"
+            }
+          ],
+          "gaia": [
+            {
+              "Plx": "0.1132",
+              "e_Plx": "0.4430",
+              "pmRA": "-0.308",
+              "pmDE": "-0.094",
+              "Gmag": "19.473759"
+            }
+          ],
+          "flag": "MILLIQUAS:SDSS J023909.89-081810.3 Type=QR z=0.606"
+        },
+        {
+          "ra": 39.751458,
+          "dec": -8.291355,
+          "snr": 33.3,
+          "r_host_arcsec": 51.8,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "N6 J020702-2718",
+      "batch": "Phase5_B2",
+      "isl": "3i",
+      "z": 0.2087,
+      "d_mpc": "1.074-1.099",
+      "fits": "cutout-2382034-imagecube-156115.fits",
+      "peaks": [
+        {
+          "ra": 31.723497,
+          "dec": -27.278555,
+          "snr": 467.6,
+          "r_host_arcsec": 158.7,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 31.813049,
+          "dec": -27.264912,
+          "snr": 64.9,
+          "r_host_arcsec": 222.7,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [
+            {
+              "Plx": "",
+              "e_Plx": "",
+              "pmRA": "",
+              "pmDE": "",
+              "Gmag": "21.219687"
+            }
+          ],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "M5R J050416-3428",
+      "batch": "Phase5_B3",
+      "isl": "2i",
+      "z": 0.3096,
+      "d_mpc": "1.576-1.604",
+      "fits": "cutout-2382058-imagecube-511256.fits",
+      "peaks": [
+        {
+          "ra": 76.118647,
+          "dec": -34.529752,
+          "snr": 124.1,
+          "r_host_arcsec": 237.9,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 76.043704,
+          "dec": -34.42381,
+          "snr": 85.8,
+          "r_host_arcsec": 210.7,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "B3_4 J021813-2829",
+      "batch": "Phase5_B3",
+      "isl": "3i",
+      "z": 0.894,
+      "d_mpc": "2.038-2.088",
+      "fits": "cutout-2382061-imagecube-156115.fits",
+      "peaks": [
+        {
+          "ra": 34.553521,
+          "dec": -28.506942,
+          "snr": 722.7,
+          "r_host_arcsec": 27.9,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 34.572019,
+          "dec": -28.475063,
+          "snr": 273.0,
+          "r_host_arcsec": 102.7,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "B3_14 J010200-0921",
+      "batch": "Phase5_B3",
+      "isl": "1i",
+      "z": 1.2739,
+      "d_mpc": "0.987-1.033",
+      "fits": "cutout-2382071-imagecube-361054.fits",
+      "peaks": [
+        {
+          "ra": 15.465758,
+          "dec": -9.321121,
+          "snr": 116.7,
+          "r_host_arcsec": 170.5,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 15.50681,
+          "dec": -9.348972,
+          "snr": 29.8,
+          "r_host_arcsec": 26.4,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "B3_11 J024505-0842",
+      "batch": "Phase5_B3",
+      "isl": "1i",
+      "z": 1.2384,
+      "d_mpc": "0.746-1.130",
+      "fits": "cutout-2382068-imagecube-658836.fits",
+      "peaks": [
+        {
+          "ra": 41.262721,
+          "dec": -8.713664,
+          "snr": 97.6,
+          "r_host_arcsec": 44.2,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 41.308303,
+          "dec": -8.705547,
+          "snr": 62.8,
+          "r_host_arcsec": 121.5,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "B4_1 J021240-0839",
+      "batch": "Phase5_B4",
+      "isl": "2i",
+      "z": 0.8858,
+      "d_mpc": "1.005-1.038",
+      "fits": "cutout-2382079-imagecube-284710.fits",
+      "peaks": [
+        {
+          "ra": 33.158729,
+          "dec": -8.641628,
+          "snr": 75.2,
+          "r_host_arcsec": 54.4,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 33.178445,
+          "dec": -8.659912,
+          "snr": 58.5,
+          "r_host_arcsec": 42.3,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "B4_2 J011012-0310",
+      "batch": "Phase5_B4",
+      "isl": "1i",
+      "z": 0.2084,
+      "d_mpc": "0.940-0.944",
+      "fits": "cutout-2382080-imagecube-625854.fits",
+      "peaks": [
+        {
+          "ra": 17.575122,
+          "dec": -3.167993,
+          "snr": 138.4,
+          "r_host_arcsec": 92.4,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 17.513919,
+          "dec": -3.183678,
+          "snr": 80.6,
+          "r_host_arcsec": 135.2,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "B5C_04 J024310-0304",
+      "batch": "Phase5_B5",
+      "isl": "2i",
+      "z": 0.4728,
+      "d_mpc": "1.176-1.219",
+      "fits": "cutout-2382096-imagecube-656088.fits",
+      "peaks": [
+        {
+          "ra": 40.795836,
+          "dec": -3.07217,
+          "snr": 165.6,
+          "r_host_arcsec": 24.7,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 40.78639,
+          "dec": -3.063248,
+          "snr": 35.9,
+          "r_host_arcsec": 22.8,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "B5C_11 J222758-3537",
+      "batch": "Phase5_B5",
+      "isl": "3i",
+      "z": 0.2342,
+      "d_mpc": "1.112-1.145",
+      "fits": "cutout-2382098-imagecube-616228.fits",
+      "peaks": [
+        {
+          "ra": 337.032007,
+          "dec": -35.655082,
+          "snr": 1533.8,
+          "r_host_arcsec": 181.7,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 336.971402,
+          "dec": -35.611697,
+          "snr": 106.0,
+          "r_host_arcsec": 62.1,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "B5C_02 J210806-0016",
+      "batch": "Phase5_B5",
+      "isl": "2i",
+      "z": 0.4923,
+      "d_mpc": "1.047-1.078",
+      "fits": "cutout-2382093-imagecube-173515.fits",
+      "peaks": [
+        {
+          "ra": 317.029925,
+          "dec": -0.282778,
+          "snr": 291.1,
+          "r_host_arcsec": 60.5,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 317.004925,
+          "dec": -0.256111,
+          "snr": 33.7,
+          "r_host_arcsec": 81.7,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    },
+    {
+      "name": "B5C_01 J021823-0819",
+      "batch": "Phase5_B5",
+      "isl": "1i",
+      "z": 0.5867,
+      "d_mpc": "0.901-0.928",
+      "fits": "cutout-2382092-imagecube-284710.fits",
+      "peaks": [
+        {
+          "ra": 34.598777,
+          "dec": -8.326082,
+          "snr": 99.7,
+          "r_host_arcsec": 35.4,
+          "label": "P1",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        },
+        {
+          "ra": 34.594379,
+          "dec": -8.342225,
+          "snr": 41.0,
+          "r_host_arcsec": 92.0,
+          "label": "P2",
+          "mq": [],
+          "sdq": [],
+          "gaia": [],
+          "flag": null
+        }
+      ]
+    }
+  ]
+}

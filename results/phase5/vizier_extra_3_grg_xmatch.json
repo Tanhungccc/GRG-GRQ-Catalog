@@ -1,0 +1,23 @@
+{
+  "J/other/Galax/9.99": {
+    "title": "Giant Radio Galaxies in RACS (Andernach+, 2021)",
+    "bib": "bibcode:2021Galax...9...99A",
+    "n_rows": 181,
+    "matches_120as": [],
+    "error": ""
+  },
+  "J/A+A/686/A21": {
+    "title": "Giant radio galaxies in the LOFAR deep fields (Simonte+, 2024)",
+    "bib": "bibcode:2024A&A...686A..21S",
+    "n_rows": 1609,
+    "matches_120as": [],
+    "error": ""
+  },
+  "J/A+A/691/A185": {
+    "title": "GRG constraints from ML and Bayesian inf. (Mostert+, 2024)",
+    "bib": "bibcode:2024A&A...691A.185M",
+    "n_rows": 11585,
+    "matches_120as": [],
+    "error": ""
+  }
+}

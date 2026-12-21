@@ -1,0 +1,208 @@
+{
+  "timestamp_utc": "2026-12-20T16:49:42.324323+00:00",
+  "items": [
+    {
+      "tag": "B4_1",
+      "jname": "J021240-0839",
+      "ra": 33.16891,
+      "dec": -8.65294,
+      "z": 0.8858,
+      "z_type": "z_spec",
+      "z_src": "MQ_SPEC:QR",
+      "ned_ref": "7",
+      "file": "cutout-2382079-imagecube-284710.fits",
+      "survey": "EMU SB59253",
+      "finite_pct": 100.0,
+      "freq_mhz": 943.5,
+      "rms_ujy": 41.7,
+      "min_sig": -4.5,
+      "core_sig": 58.1,
+      "s3": {
+        "las_arcsec": 130.2,
+        "d_mpc": 1.038,
+        "n_isl": 2,
+        "s_int_mjy": 10.25
+      },
+      "s5": {
+        "las_arcsec": 126.0,
+        "d_mpc": 1.005,
+        "n_isl": 2,
+        "s_int_mjy": 9.79
+      }
+    },
+    {
+      "tag": "B4_2",
+      "jname": "J011012-0310",
+      "ra": 17.55084,
+      "dec": -3.17628,
+      "z": 0.2084,
+      "z_type": "z_spec",
+      "z_src": "SDSS_GAL",
+      "ned_ref": "12",
+      "file": "cutout-2382080-imagecube-625854.fits",
+      "survey": "EMU SB85722",
+      "finite_pct": 100.0,
+      "freq_mhz": 943.5,
+      "rms_ujy": 45.2,
+      "min_sig": -3.1,
+      "core_sig": 38.5,
+      "s3": {
+        "las_arcsec": 268.4,
+        "d_mpc": 0.944,
+        "n_isl": 1,
+        "s_int_mjy": 103.22
+      },
+      "s5": {
+        "las_arcsec": 267.1,
+        "d_mpc": 0.94,
+        "n_isl": 2,
+        "s_int_mjy": 102.22
+      }
+    },
+    {
+      "tag": "B4_3",
+      "jname": "J043956-1122",
+      "ra": 69.98427,
+      "dec": -11.36771,
+      "z": 0.5,
+      "z_type": "z_phot",
+      "z_src": "MQ_PHOT:R2",
+      "ned_ref": "1",
+      "file": "cutout-2382081-imagecube-511856.fits",
+      "survey": "EMU SB75089",
+      "finite_pct": 100.0,
+      "freq_mhz": 943.5,
+      "rms_ujy": 45.0,
+      "min_sig": -3.0,
+      "core_sig": 92.6,
+      "s3": {
+        "las_arcsec": 256.5,
+        "d_mpc": 1.613,
+        "n_isl": 1,
+        "s_int_mjy": 296.36
+      },
+      "s5": {
+        "las_arcsec": 256.2,
+        "d_mpc": 1.612,
+        "n_isl": 1,
+        "s_int_mjy": 295.67
+      }
+    },
+    {
+      "tag": "B4_4",
+      "jname": "J053301-0912",
+      "ra": 83.25509,
+      "dec": -9.21337,
+      "z": 0.3,
+      "z_type": "z_phot",
+      "z_src": "MQ_PHOT:qR",
+      "ned_ref": "1",
+      "file": "cutout-2382082-imagecube-480754.fits",
+      "survey": "EMU SB73185",
+      "finite_pct": 100.0,
+      "freq_mhz": 943.5,
+      "rms_ujy": 51.4,
+      "min_sig": -3.8,
+      "core_sig": 59.5,
+      "s3": {
+        "las_arcsec": 294.3,
+        "d_mpc": 1.353,
+        "n_isl": 2,
+        "s_int_mjy": 96.01
+      },
+      "s5": {
+        "las_arcsec": 290.7,
+        "d_mpc": 1.336,
+        "n_isl": 2,
+        "s_int_mjy": 94.61
+      }
+    },
+    {
+      "tag": "B4_5",
+      "jname": "J022133-1357",
+      "ra": 35.38905,
+      "dec": -13.95778,
+      "z": 1.3,
+      "z_type": "z_phot",
+      "z_src": "MQ_PHOT:qR",
+      "ned_ref": "2",
+      "file": "cutout-2382083-imagecube-126731.fits",
+      "survey": "FLASH SB45835",
+      "finite_pct": 100.0,
+      "freq_mhz": 855.5,
+      "rms_ujy": 91.9,
+      "min_sig": -3.7,
+      "core_sig": 242.8,
+      "s3": {
+        "las_arcsec": 130.7,
+        "d_mpc": 1.124,
+        "n_isl": 1,
+        "s_int_mjy": 115.52
+      },
+      "s5": {
+        "las_arcsec": 127.7,
+        "d_mpc": 1.098,
+        "n_isl": 2,
+        "s_int_mjy": 114.93
+      }
+    },
+    {
+      "tag": "B4_6",
+      "jname": "J015516-1448",
+      "ra": 28.81747,
+      "dec": -14.802,
+      "z": 1.8,
+      "z_type": "z_phot",
+      "z_src": "MQ_PHOT:qR",
+      "ned_ref": "3",
+      "file": "cutout-2382084-imagecube-381730.fits",
+      "survey": "FLASH SB63397",
+      "finite_pct": 0.0,
+      "freq_mhz": 855.5,
+      "rms_ujy": null,
+      "min_sig": null,
+      "core_sig": null,
+      "s3": {
+        "las_arcsec": 0.0,
+        "d_mpc": 0.0,
+        "n_isl": 0,
+        "s_int_mjy": null
+      },
+      "s5": {
+        "las_arcsec": 0.0,
+        "d_mpc": 0.0,
+        "n_isl": 0,
+        "s_int_mjy": null
+      }
+    },
+    {
+      "tag": "B4_7",
+      "jname": "J034208-0435",
+      "ra": 55.53552,
+      "dec": -4.59492,
+      "z": 0.8,
+      "z_type": "z_phot",
+      "z_src": "MQ_PHOT:qR",
+      "ned_ref": "11",
+      "file": "cutout-2382085-imagecube-473679.fits",
+      "survey": "FLASH SB72143",
+      "finite_pct": 100.0,
+      "freq_mhz": 855.5,
+      "rms_ujy": 465.7,
+      "min_sig": -7.0,
+      "core_sig": 108.1,
+      "s3": {
+        "las_arcsec": 223.8,
+        "d_mpc": 1.728,
+        "n_isl": 1,
+        "s_int_mjy": 801.03
+      },
+      "s5": {
+        "las_arcsec": 221.8,
+        "d_mpc": 1.713,
+        "n_isl": 1,
+        "s_int_mjy": 793.88
+      }
+    }
+  ]
+}

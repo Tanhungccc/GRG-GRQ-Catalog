@@ -1,0 +1,70 @@
+[
+  {
+    "jname": "J235240-0435",
+    "ra": 358.168012,
+    "dec": -4.58336,
+    "z": 1.8990000486373901,
+    "d_mpc": 1.912,
+    "sep": 221.7,
+    "ned": {
+      "prefname": "WISEA J235240.29-043500.1",
+      "n_ref": 1
+    },
+    "arxiv": [],
+    "casda_cubes": [
+      "EMU:ASKAP-54097(cube-227195,GOOD)",
+      "EMU:ASKAP-62516(cube-351356,GOOD)"
+    ]
+  },
+  {
+    "jname": "J015029-0245",
+    "ra": 27.624652,
+    "dec": -2.762978,
+    "z": 0.8134996294975281,
+    "d_mpc": 1.425,
+    "sep": 183.4,
+    "ned": {
+      "prefname": "WISEA J015029.96-024547.2",
+      "n_ref": 1
+    },
+    "arxiv": [],
+    "casda_cubes": [
+      "FLASH:ASKAP-45828(cube-125179,GOOD)",
+      "FLASH:ASKAP-51450(cube-174243,GOOD)"
+    ]
+  },
+  {
+    "jname": "J212718-0138",
+    "ra": 321.824795,
+    "dec": -1.638004,
+    "z": 0.5493959784507751,
+    "d_mpc": 2.513,
+    "sep": 380.7,
+    "ned": {
+      "prefname": "WISEA J212717.99-013814.5",
+      "n_ref": 2
+    },
+    "arxiv": [],
+    "casda_cubes": [
+      "FLASH:ASKAP-62514(cube-351436,UNCERTAIN)",
+      "EMU:ASKAP-64905(cube-397322,GOOD)"
+    ]
+  },
+  {
+    "jname": "J020702-2718",
+    "ra": 31.761715,
+    "dec": -27.306709,
+    "z": 0.2087000012397766,
+    "d_mpc": 0.857,
+    "sep": 243.2,
+    "ned": {
+      "prefname": "WISEA J020702.84-271825.2",
+      "n_ref": 7
+    },
+    "arxiv": [],
+    "casda_cubes": [
+      "EMU:ASKAP-50423(cube-156128,GOOD)",
+      "FLASH:ASKAP-81421(cube-589350,GOOD)"
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "B3_12": {
+    "name": "J022556-0443",
+    "query": "all:\"022556\" OR all:\"0225-0443\"",
+    "n": 0,
+    "hits": []
+  },
+  "B3_13": {
+    "name": "J005505-0245",
+    "query": "all:\"005505\" OR all:\"0055-0245\"",
+    "n": 0,
+    "hits": []
+  },
+  "B3_14": {
+    "name": "J010200-0921",
+    "query": "all:\"010200\" OR all:\"0102-0921\"",
+    "n": 0,
+    "hits": []
+  },
+  "": {
+    "name": "J034208-0435",
+    "query": "all:\"034208\" OR all:\"0342-0435\"",
+    "n": 3,
+    "hits": [
+      {
+        "id": "2505.09573v2",
+        "title": "Experimental study of the distributions of off-diagonal scattering-matrix elements of quantum graphs with symplectic symmetry"
+      },
+      {
+        "id": "2203.15027v1",
+        "title": "Nonequilibrium thermodynamic characterization of chimeras in a continuum chemical oscillator system"
+      },
+      {
+        "id": "2603.02033v1",
+        "title": "Photometric Modulations on Intermediate Timescales in the Symbiotic Binaries"
+      }
+    ]
+  }
+}

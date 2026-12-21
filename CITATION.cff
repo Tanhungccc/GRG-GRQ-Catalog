@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this catalog or dataset, please cite it as below."
+title: "A Verified Southern-Sky Catalog of 44 Giant Radio Galaxy and Quasar Candidates from Public ASKAP Archival Data (v1.0)"
+version: "1.0.0"
+date-released: "2026-12-21"
+license: "CC-BY-4.0"
+authors:
+  - family-names: "Nguyen"
+    given-names: "Tan Hung"
+    orcid: "https://orcid.org/0009-0005-7802-7881"
+    affiliation: "Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+    email: "seseiu25010@student.hcmiu.edu.vn"
+keywords:
+  - "ASKAP"
+  - "giant radio galaxies"
+  - "radio astronomy"
+  - "astronomical catalogs"
+  - "active galactic nuclei"
+  - "CASDA"

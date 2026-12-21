@@ -1,0 +1,232 @@
+{
+  "B3_12": {
+    "jname": "J022556-0443",
+    "queries": [
+      "J022556",
+      "022556-0443"
+    ],
+    "hits": [
+      [
+        "J022556",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ],
+      [
+        "022556-0443",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ]
+    ]
+  },
+  "B3_13": {
+    "jname": "J005505-0245",
+    "queries": [
+      "J005505",
+      "005505-0245"
+    ],
+    "hits": [
+      [
+        "J005505",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ],
+      [
+        "005505-0245",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ]
+    ]
+  },
+  "B3_14": {
+    "jname": "J010200-0921",
+    "queries": [
+      "J010200",
+      "010200-0921"
+    ],
+    "hits": [
+      [
+        "J010200",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ],
+      [
+        "010200-0921",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ]
+    ]
+  },
+  "B4_1": {
+    "jname": "J021240-0839",
+    "queries": [
+      "J021240",
+      "021240-0839"
+    ],
+    "hits": [
+      [
+        "J021240",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ],
+      [
+        "021240-0839",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ]
+    ]
+  },
+  "B4_2": {
+    "jname": "J011012-0310",
+    "queries": [
+      "J011012",
+      "011012-0310"
+    ],
+    "hits": [
+      [
+        "J011012",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ],
+      [
+        "011012-0310",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ]
+    ]
+  },
+  "B4_3": {
+    "jname": "J043956-1122",
+    "queries": [
+      "J043956",
+      "043956-1122"
+    ],
+    "hits": [
+      [
+        "J043956",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ],
+      [
+        "043956-1122",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ]
+    ]
+  },
+  "B4_4": {
+    "jname": "J053301-0912",
+    "queries": [
+      "J053301",
+      "053301-0912"
+    ],
+    "hits": [
+      [
+        "J053301",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ],
+      [
+        "053301-0912",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ]
+    ]
+  },
+  "B4_5": {
+    "jname": "J022133-1357",
+    "queries": [
+      "J022133",
+      "022133-1357"
+    ],
+    "hits": [
+      [
+        "J022133",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ],
+      [
+        "022133-1357",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ]
+    ]
+  },
+  "B4_6": {
+    "jname": "J015516-1448",
+    "queries": [
+      "J015516",
+      "015516-1448"
+    ],
+    "hits": [
+      [
+        "J015516",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ],
+      [
+        "015516-1448",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ]
+    ]
+  },
+  "B4_7": {
+    "jname": "J034208-0435",
+    "queries": [
+      "J034208",
+      "034208-0435"
+    ],
+    "hits": [
+      [
+        "J034208",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ],
+      [
+        "034208-0435",
+        -1,
+        [
+          "HTTP Error 429: Unknown Error"
+        ]
+      ]
+    ]
+  }
+}

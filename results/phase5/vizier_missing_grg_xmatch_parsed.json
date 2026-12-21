@@ -1,0 +1,92 @@
+{
+  "total_matches_120as": 0,
+  "catalogs": [
+    {
+      "file": "andernach2025_grg_3mpc.tsv",
+      "title": "Properties of giant radio galaxies >3 Mpc (Andernach+ 2025)",
+      "bib": "bibcode:2025A&A...699A.257A",
+      "tables": [
+        "J/A+A/699/A257",
+        "J/A+A/699/A257/tablea1"
+      ],
+      "n_rows": 142,
+      "matches_120as": []
+    },
+    {
+      "file": "dabhade2020a_lotss_grg.tsv",
+      "title": "LoTSS giant radio galaxies. I. (Dabhade+, 2020)",
+      "bib": "bibcode:2020A&A...635A...5D",
+      "tables": [
+        "J/A+A/635/A5",
+        "J/A+A/635/A5/tablea1",
+        "J/A+A/635/A5/tablea2"
+      ],
+      "n_rows": 259,
+      "matches_120as": []
+    },
+    {
+      "file": "dabhade2020b_sagan_i_all.tsv",
+      "title": "SAGAN. I. New sample & multi-wavelength studies (Dabhade+, 2020)",
+      "bib": "bibcode:2020A&A...642A.153D",
+      "tables": [
+        "J/A+A/642/A153",
+        "J/A+A/642/A153/tablea1",
+        "J/A+A/642/A153/tablea2",
+        "J/A+A/642/A153/tablea3",
+        "J/A+A/642/A153/tablea4",
+        "J/A+A/642/A153/grs",
+        "J/A+A/642/A153/rs",
+        "J/A+A/642/A153/refs"
+      ],
+      "n_rows": 1199,
+      "matches_120as": []
+    },
+    {
+      "file": "dabhade2020b_sagan_i_cand.tsv",
+      "error": "Table 'table3' does not exist in catalog: J/A+A/642/A153"
+    },
+    {
+      "file": "dabhade2020b_sagan_i_grg.tsv",
+      "error": "Table 'table2' does not exist in catalog: J/A+A/642/A153"
+    },
+    {
+      "file": "kuzmicz2018_grg_comp.tsv",
+      "title": "Catalog of giant radio sources known to date (Kuzmicz+, 2018)",
+      "bib": "bibcode:2018ApJS..238....9K",
+      "tables": [
+        "J/ApJS/238/9",
+        "J/ApJS/238/9/table1",
+        "J/ApJS/238/9/refs"
+      ],
+      "n_rows": 349,
+      "matches_120as": []
+    },
+    {
+      "file": "kuzmicz2021_grq.tsv",
+      "title": "Giant radio quasars from SDSS, FIRST & NVSS (Kuzmicz+, 2021)",
+      "bib": "bibcode:2021ApJS..253...25K",
+      "tables": [
+        "J/ApJS/253/25",
+        "J/ApJS/253/25/table1",
+        "J/ApJS/253/25/table2"
+      ],
+      "n_rows": 541,
+      "matches_120as": []
+    },
+    {
+      "file": "oei2023_lotss_grg.tsv",
+      "title": "Properties of the 2060 giant radio galaxies (Oei+, 2023)",
+      "bib": "bibcode:2023A&A...672A.163O",
+      "tables": [
+        "J/A+A/672/A163",
+        "J/A+A/672/A163/tablef1"
+      ],
+      "n_rows": 2060,
+      "matches_120as": []
+    },
+    {
+      "file": "tang2020_or_simonte.tsv",
+      "error": "Table or Catalog not found: J/MNRAS/506/4428"
+    }
+  ]
+}
