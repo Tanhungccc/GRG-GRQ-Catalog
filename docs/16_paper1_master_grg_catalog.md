@@ -1,10 +1,10 @@
-# Paper #1 Master GRG/GRQ Catalog (v1.5 — Integrity & Provenance Synced)
+# Paper #1 Master GRG/GRQ Catalog (v1.6 — Integrity & Provenance Synced)
 
 - **Updated (UTC):** `2026-12-21T11:06:36.754605+00:00`
-- **Catalog version:** `v1.5` (replaces earlier v1.0–v1.2 drafts; synced from `results/phase5/paper1_master_grg_catalog.json`)
+- **Catalog version:** `v1.6` (replaces earlier v1.0–v1.2 drafts; synced from `results/phase5/paper1_master_grg_catalog.json`)
 - **Author:** Tan Hung Nguyen (ORCID `0009-0005-7802-7881`), Department of Physics, International University, VNU-HCMC
 - **Counts:** `Table 1 (z_spec) = 28`, `Table 2 (z_phot) = 16`, `Total = 44` candidate systems; `1` prior GRG excluded (`B4_7`); `53` processing ledger entries (`25` rejections, `20` holds, `5` downgrades, `3` all-NaN retries).
-- **Key v1.2/v1.5 updates:**
+- **Key v1.2/v1.6 updates:**
   - All 5 formerly edge-clipped cutouts (`M11`, `M1` [FLASH+RACS-mid], `B4_2`, `B4_3`) replaced with centered `12'-14'` CASDA cutouts (`edge3=edge5=False`, corridor ΔD ≤ 0.004 Mpc; uncapped 8-conn `3σ` extents logged in `edge4_wide_remeasure.json`).
   - Honest `arXiv API` JSON provenance across all 44 rows: **`44/44 OK_LOGGED`** (`0 HTTP_429`, `0 unlogged`; 15-source retry logged at `casda_p5_arxiv15_retry.json`, `2026-12-21T11:16:49Z`, all `HTTP 200`, `total=0`; coordinate-string search only). `B3_14` corrected to `OK (retried)` from `casda_p5_b3b4_arxiv_retry.json`.
   - Populated missing `z_src` (`MQ_PHOT:R/RX/qR`) for all 10 `B7A_*` Table 2 rows from `casda_p5_b7_measurements.json` (no fabricated `±σ_z` where Milliquas v8 reports none).
@@ -12,6 +12,7 @@
   - Retained prior `v1.1` fix: `J234258.7-292203` `z_spec = 0.8157` (`2QZ QUALBEST=11`, correcting earlier `0.964` typo).
 
 - **Live `NED TAP` (`120"` cone, `TOP 50`):** **`44/44 OK`, `0` errors** (`casda_p5_ned_tap_44.json`, `2026-12-21T11:37:52Z`): `|z_NED - z_cat| > 0.02`: **`0`**; `0` `PKS/3C/4C/MRC/GRG` named objects; `2` `PMN` radio-catalog entries (`PMN J0344-0154` at `65.1"` near `#31`, `PMN J2135-1822` at `38.7"` near `B7A_13`); `12` fields contain an object with `n_crosref >= 8` (highest: `B3_14` `ref=35`, `B3_11` `ref=34`).
+- **Offline `SIMBAD` snapshot audit (`SNAPSHOT_ONLY`, `44/44`, `220/220` check PASS):** `phanerozoic/SIMBAD` Parquet (`22,163,492` rows, collected from CfA `2026-10-28`, CDS data through `2026-10-14`, SHA-256 `320f22bd...`). Nearby-object counts: `21/44` (`2"`), `23/44` (`5"`), `24/44` (`10"`), `27/44` (`30"`), `38/44` (`120"`). **Key findings:** (a) **`J034021.6-311352`** matches **`[BPM2022] J0340-3113`** at `2.087"` (Bhukta, Pal & Mondal 2022, `MNRAS 512, 4308`, `DOI:10.1093/mnras/stac447`, Table 1 row 10a; X-shaped candidate, `z`/`D` blank — keep in Table 2 with citation!); (b) **`B4_1 J021240-0839`** has a **`Z_CONFLICT`**: catalog `z=0.8858` (SDSS DR16Q `0.880` / pipeline `0.885701`) vs SIMBAD snapshot `z=3.316317` (DR12Q `2017A&A...597A..79P`, `qual=C`); (c) `J234258.7-292203` snapshot `z=0.817` corroborates corrected 2QZ `z=0.8157`; (d) `B4_5` (`1.4847`) & `B7A_19` (`1.2845`) match `Gaia DR3` QSO redshifts (`qual=D, s`); (e) `#29` is near redMaPPer cluster `[RRB2014] RM J215915.6-021125.4` (`ClG`, `z_phot=0.3404`; retain host `z_spec=0.3057`). Status: `SIMBAD LIVE TAP: SERVICE_ERROR`, `SIMBAD OFFLINE: SNAPSHOT_ONLY`, `NOVELTY: PARTIAL (final live recheck required)`.
 - **Open gates:** `SIMBAD TAP` = `SERVICE_ERROR` (`2026-12-21`: CDS 404, USTRASBG 404, CfA timeout, IDIA timeout; `casda_p5_simbad_tap_44.json`); independent automated full-text `ADS/SciX` = `UNCHECKED`; `arXiv` gaps (`3 HTTP_429 + 12 unlogged`); explicit measurement masks for `#3`, `#18`, `B3_11`.
 - **Track C summary (`23,060` cores, `10,982` groups, seed `20261220`):** `60"-120"` bin `93` vs `55.75±7.61` (`1.67x`; parametric `p_Pois=3.2e-06`, empirical permutation floor `p_perm >= 1/21 = 0.0476` for 20 MC draws).
 

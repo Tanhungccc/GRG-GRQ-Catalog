@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate PASA Paper #1 LaTeX manuscript (Draft v1.5), tables (from master v1.5 JSON), and Crossref-verified .bib."""
+"""Generate PASA Paper #1 LaTeX manuscript (Draft v1.6), tables (from master v1.6 JSON), and Crossref-verified .bib."""
 import json
 import os
 import zipfile
@@ -82,7 +82,7 @@ for r in holds:
             f"{tex_esc(r['name'])} & {tex_esc(r['batch'])} & {tex_esc(r['status'])} & {tex_esc(short_note)} \\\\"
         )
 
-tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v1.5)
+tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v1.6)
 \begin{table*}
 \centering
 \caption{Table 1: Candidate giant radio galaxy and quasar systems with spectroscopic host redshifts ($z_{\rm spec}$; $N = 28$). Zero hosts coincide within $120''$ with the 17,925-row compilation from nine VizieR GRG/GRQ catalogs. Physical lobe--host association and literature completeness remain subject to follow-up (\textsc{SIMBAD} outage and incomplete \textsc{arXiv} JSON logs noted).}
@@ -113,7 +113,7 @@ tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v1.5)
 
 \begin{table*}
 \centering
-\caption{Table 3: Re-detected prior GRG (excluded from new candidate count) and key interloper rejections/downgrades identified during multi-wavelength vetting. The full 53-entry processing ledger (25 rejections, 20 holds, 5 downgrades, 3 NaN retries) is packaged for Zenodo release v1.5.}
+\caption{Table 3: Re-detected prior GRG (excluded from new candidate count) and key interloper rejections/downgrades identified during multi-wavelength vetting. The full 53-entry processing ledger (25 rejections, 20 holds, 5 downgrades, 3 NaN retries) is packaged for Zenodo release v1.6.}
 \label{tab:t3_interlopers}
 \small
 \begin{tabular}{l l l p{8.5cm}}
@@ -141,7 +141,7 @@ main_tex = r"""\documentclass[10pt,a4paper,twocolumn]{article}
 \title{A Southern-Sky Catalog of 44 Candidate Giant Radio Galaxy and Quasar Systems from Public ASKAP Archival Data}
 \author{Tan Hung Nguyen\thanks{ORCID: \url{https://orcid.org/0009-0005-7802-7881}. Email: \texttt{seseiu25010@student.hcmiu.edu.vn} (institutional); \texttt{nicknguyen123462@gmail.com} (permanent).}\\[4pt]
 \small Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam}
-\date{Draft v1.5 --- Prepared for \textit{Publications of the Astronomical Society of Australia (PASA)}}
+\date{Draft v1.6 --- Prepared for \textit{Publications of the Astronomical Society of Australia (PASA)}}
 
 \begin{document}
 \maketitle
@@ -211,7 +211,7 @@ Table~\ref{tab:t1_zspec} lists the 28 candidate systems with spectroscopic host 
 \end{itemize}
 
 \section*{Data Availability}
-The machine-readable CSV tables (Tables~1--3, full 53-entry processing ledger, JSON master catalog, wide-cutout re-measurement JSON, and LF-normalized SHA-256 checksums) are packaged for Zenodo release v1.5 (DOI to be minted upon deposit) and staged at \url{https://github.com/Tanhungccc/GRG-GRQ-Catalog}. Native radio cutouts are publicly accessible through CASDA.
+The machine-readable CSV tables (Tables~1--3, full 53-entry processing ledger, JSON master catalog, wide-cutout re-measurement JSON, and LF-normalized SHA-256 checksums) are packaged for Zenodo release v1.6 (DOI to be minted upon deposit) and staged at \url{https://github.com/Tanhungccc/GRG-GRQ-Catalog}. Native radio cutouts are publicly accessible through CASDA.
 
 \section*{Acknowledgments}
 This scientific work uses data obtained from Inyarrimanha Ilgari Bundara, the CSIRO Murchison Radio-astronomy Observatory. I acknowledge the Wajarri Yamaji People as the Traditional Owners and native title holders of the Observatory site. CSIRO's ASKAP radio telescope is part of the Australia Telescope National Facility (\url{https://ror.org/05qajvd42}). Operation of ASKAP is funded by the Australian Government with support from the National Collaborative Research Infrastructure Strategy. ASKAP uses the resources of the Pawsey Supercomputing Research Centre. Establishment of ASKAP, Inyarrimanha Ilgari Bundara, the CSIRO Murchison Radio-astronomy Observatory and the Pawsey Supercomputing Research Centre are initiatives of the Australian Government, with support from the Government of Western Australia and the Science and Industry Endowment Fund.
@@ -319,6 +319,17 @@ refs_bib = r"""@article{Planck2020,
   doi = {10.1017/pasa.2025.2}
 }
 
+@article{Bhukta2022,
+  author = {Bhukta, Netai and Pal, Sabyasachi and Mondal, Sushanta K.},
+  title = {Search for X/Z-shaped radio sources from TGSS ADR 1},
+  journal = {Monthly Notices of the Royal Astronomical Society},
+  year = {2022},
+  volume = {512},
+  number = {3},
+  pages = {4308--4323},
+  doi = {10.1093/mnras/stac447}
+}
+
 @article{VillarrealHernandez2018,
   author = {Villarreal Hern{\'a}ndez, A. C. and Andernach, H.},
   title = {A search for very large radio galaxies in the southern sky},
@@ -342,6 +353,6 @@ with zipfile.ZipFile(out_zip, "w", compression=zipfile.ZIP_DEFLATED) as zf:
             rel = os.path.relpath(fp, OUT_DIR)
             zf.write(fp, arcname=rel)
 
-print(f"Built PASA Paper #1 v1.5 package: {OUT_DIR}")
+print(f"Built PASA Paper #1 v1.6 package: {OUT_DIR}")
 print(f"  Table 1 rows: {len(t1)} | Table 2 rows: {len(t2)} | Table 3 rows: {len(t3_rows)}")
 print(f"  Overleaf zip: {out_zip} ({os.path.getsize(out_zip):,} bytes)")

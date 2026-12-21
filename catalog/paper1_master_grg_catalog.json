@@ -26,7 +26,8 @@
       "unwise_gate": "PASS",
       "z_src": "2QZ (QUALBEST=11; VII/241 r=0.44\", VII/294 z=0.816)",
       "arxiv_json_status": "OK_LOGGED",
-      "arxiv_retry_utc": "2026-12-21T11:15:52Z"
+      "arxiv_retry_utc": "2026-12-21T11:15:52Z",
+      "simbad_offline_z_note": "SIMBAD snapshot [VV2006] z=0.817 (2001MNRAS.322L..29C), consistent with corrected 2QZ z=0.8157."
     },
     {
       "name": "J023435.8-380015",
@@ -147,7 +148,8 @@
       "file": "cutout-2381925-imagecube-175047.fits",
       "unwise_gate": "PASS",
       "arxiv_json_status": "OK_LOGGED",
-      "arxiv_retry_utc": "2026-12-21T11:16:25Z"
+      "arxiv_retry_utc": "2026-12-21T11:16:25Z",
+      "cluster_z_note": "Nearby [RRB2014] RM J215915.6-021125.4 (ClG, 1.81\") has cluster z_phot=0.3404; retain host z_spec=0.3057."
     },
     {
       "name": "#13 J023749-0314",
@@ -319,7 +321,8 @@
       "unwise_gate": "PASS",
       "z_src": "SDSS DR16Q (z=0.880; zPipe=0.885701)",
       "arxiv_json_status": "OK_LOGGED",
-      "arxiv_retry_utc": "2026-12-21T11:16:37Z"
+      "arxiv_retry_utc": "2026-12-21T11:16:37Z",
+      "z_conflict_flag": "Z_CONFLICT: catalog z=0.8858 (SDSS DR16Q 0.880 / pipeline 0.885701) vs SIMBAD snapshot z=3.316317 (DR12Q 2017A&A...597A..79P, qual=C); spectrum check required."
     },
     {
       "name": "B4_2 J011012-0310",
@@ -445,7 +448,8 @@
       "note": "X-shaped GRG (wing 159.7\")",
       "z_type": "z_phot",
       "arxiv_json_status": "OK_LOGGED",
-      "arxiv_retry_utc": "2026-12-21T11:16:41Z"
+      "arxiv_retry_utc": "2026-12-21T11:16:41Z",
+      "prior_morphology_ref": "Bhukta, Pal & Mondal (2022), MNRAS 512, 4308, DOI:10.1093/mnras/stac447, arXiv:2006.07219, Table 1 row 10a ([BPM2022] J0340-3113 at 2.087\"; X-shaped candidate 188.2\"/126.5\", z and D blank)."
     },
     {
       "name": "J003132.1-201021",
@@ -503,7 +507,8 @@
       "note": "1i (3σ) / 2i (5σ) well-resolved FR-II; Gaia R2 z=1.480; no apparent opt/IR counterpart on L1/L2",
       "file": "cutout-2382083-imagecube-126731.fits",
       "z_type": "z_phot",
-      "arxiv_json_status": "OK_LOGGED"
+      "arxiv_json_status": "OK_LOGGED",
+      "simbad_offline_z_note": "Gaia DR3 5146964047316916224 (0.64\") lists z=1.4847 (2022yCat.1356....0G, qual=D, s) vs z_phot=1.396±0.289."
     },
     {
       "name": "B4_6R J015516-1448",
@@ -598,7 +603,8 @@
       "unwise_gate": "PASS",
       "arxiv_json_status": "OK_LOGGED",
       "z_src": "MQ_PHOT:qR",
-      "z_err_note": "No individual sigma_z reported in Milliquas v8"
+      "z_err_note": "No individual sigma_z reported in Milliquas v8",
+      "simbad_offline_z_note": "Gaia DR3 6586145744973336064 (0.77\") lists z=1.2845 (2022yCat.1356....0G, qual=D, s) vs z_phot=1.3."
     },
     {
       "name": "B7A_09 J025323-1200",
@@ -1227,7 +1233,7 @@
     }
   ],
   "b7_zphot_pending_novelty": [],
-  "catalog_version": "v1.5",
+  "catalog_version": "v1.6",
   "wide_cutout_verification": {
     "release": "v1.2",
     "date_utc": "2026-12-21T10:57:01.859066+00:00",
@@ -1266,6 +1272,36 @@
       "pks_3c_4c_mrc_grg_named_hits_120arcsec": 0,
       "highref_sources_count_n_crosref_ge_8": 12,
       "note": "TOP 50 nearest NEDTAP.objdir entries per 120\" cone; coordinate-truncated catalog labels (Dec seconds=00) explain ~7-14\" offsets for several Phase 5 hosts."
+    },
+    "simbad_offline_snapshot": {
+      "status": "SNAPSHOT_ONLY",
+      "source": "https://huggingface.co/datasets/phanerozoic/SIMBAD (collected from CfA 2026-10-28; CDS data through 2026-10-14)",
+      "parquet_sha256": "320f22bdd5cb30e28549be28236617e94d1d439e00e2bdfb6c2adb617a575eba",
+      "rows_basic": 22163492,
+      "targets_processed": "44/44",
+      "algorithm_crosscheck": "PASS (220/220 counts match between unit-vector KD-tree and dec+angsep filter)",
+      "counts_with_nearby_object": {
+        "2arcsec": 21,
+        "5arcsec": 23,
+        "10arcsec": 24,
+        "30arcsec": 27,
+        "120arcsec": 38
+      },
+      "total_rows_120arcsec": 133,
+      "prior_morphology_hits": [
+        "J034021.6-311352 -> [BPM2022] J0340-3113 at 2.087\" (Bhukta, Pal & Mondal 2022, MNRAS 512, 4308, DOI:10.1093/mnras/stac447, arXiv:2006.07219, Table 1 row 10a; X-shaped candidate 188.2\"/126.5\", z and D blank)"
+      ],
+      "redshift_conflicts_gt_0p05": [
+        "B4_1 J021240-0839 -> SDSS J021240.60-083911.2 (1.209\"): catalog z=0.8858 (SDSS DR16Q 0.880, pipeline 0.885701) vs SIMBAD snapshot z=3.316317 (2017A&A...597A..79P, DR12Q, qual=C); ratio (1+3.316)/(1+0.886)=2.289 ~ MgII/Lya=2.301. Spectrum inspection required."
+      ],
+      "corroborating_notes": [
+        "J234258.7-292203 -> [VV2006] J234258.7-292203 z=0.817 (2001MNRAS.322L..29C), supporting corrected 2QZ z=0.8157",
+        "B4_5 J022133-1357 -> Gaia DR3 5146964047316916224 (0.639\") z=1.4847 (2022yCat.1356....0G, qual=D, s) vs Table 2 z_phot=1.396±0.289",
+        "B7A_19 J214848-3715 -> Gaia DR3 6586145744973336064 (0.769\") z=1.2845 (2022yCat.1356....0G, qual=D, s) vs Table 2 z_phot=1.3",
+        "#29 J215915-0211 -> [RRB2014] RM J215915.6-021125.4 (ClG, 1.810\") cluster z_phot=0.3404; retain host z_spec=0.3057"
+      ],
+      "novelty_verification_status": "PARTIAL (FINAL LIVE RECHECK REQUIRED when CDS/CfA TAP recovers)",
+      "log_dir": "results/phase5/simbad_offline/"
     }
   }
 }

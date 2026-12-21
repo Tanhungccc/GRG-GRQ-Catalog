@@ -1,0 +1,48 @@
+{
+  "source": "https://huggingface.co/datasets/phanerozoic/SIMBAD/tree/6dcc4f415bc96034a41125031f4460316570a91f",
+  "sha256": "320f22bdd5cb30e28549be28236617e94d1d439e00e2bdfb6c2adb617a575eba",
+  "rows": 22163492,
+  "invalid_coords": 72910,
+  "utc": "2026-12-21T11:27:22.954605+00:00",
+  "live_tap": "SERVICE_ERROR",
+  "offline": "SNAPSHOT_ONLY",
+  "frame": "ICRS",
+  "targets": 44,
+  "counts": {
+    "2": {
+      "rows": 21,
+      "targets": 21,
+      "multiple": 0,
+      "T1": 18,
+      "T2": 3
+    },
+    "5": {
+      "rows": 24,
+      "targets": 23,
+      "multiple": 1,
+      "T1": 19,
+      "T2": 4
+    },
+    "10": {
+      "rows": 25,
+      "targets": 24,
+      "multiple": 1,
+      "T1": 19,
+      "T2": 5
+    },
+    "30": {
+      "rows": 34,
+      "targets": 27,
+      "multiple": 5,
+      "T1": 19,
+      "T2": 8
+    },
+    "120": {
+      "rows": 133,
+      "targets": 38,
+      "multiple": 26,
+      "T1": 24,
+      "T2": 14
+    }
+  }
+}
