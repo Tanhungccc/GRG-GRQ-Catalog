@@ -1,7 +1,7 @@
-% Auto-generated from paper1_master_grg_catalog.json (v10 / v1.2)
+% Auto-generated from paper1_master_grg_catalog.json (v1.3)
 \begin{table*}
 \centering
-\caption{Table 1: Candidate giant radio galaxy and quasar systems with spectroscopic host redshifts ($z_{\rm spec}$; $N = 28$). Zero hosts coincide within $120''$ with the 17,925-row compilation from nine VizieR GRG/GRQ catalogs. Physical lobe--host association and literature completeness remain subject to follow-up (\textsc{SIMBAD} outage noted).}
+\caption{Table 1: Candidate giant radio galaxy and quasar systems with spectroscopic host redshifts ($z_{\rm spec}$; $N = 28$). Zero hosts coincide within $120''$ with the 17,925-row compilation from nine VizieR GRG/GRQ catalogs. Physical lobe--host association and literature completeness remain subject to follow-up (\textsc{SIMBAD} outage and incomplete \textsc{arXiv} JSON logs noted).}
 \label{tab:t1_zspec}
 \small
 \begin{tabular}{r l l r c c l}
@@ -42,7 +42,7 @@
 
 \begin{table*}
 \centering
-\caption{Table 2: Candidate giant radio systems with photometric or estimated redshifts ($z_{\rm phot}$; $N = 16$). Zero hosts coincide within $120''$ with the nine VizieR GRG/GRQ datasets searched. Projected linear sizes $D_{\rm proj}$ depend on $z_{\rm phot}$ and are therefore segregated from Table~\ref{tab:t1_zspec}.}
+\caption{Table 2: Candidate giant radio systems with photometric or estimated redshifts ($z_{\rm phot}$; $N = 16$). Zero hosts coincide within $120''$ with the nine VizieR GRG/GRQ datasets searched. Projected linear sizes $D_{\rm proj}$ depend on $z_{\rm phot}$ and are therefore segregated from Table~\ref{tab:t1_zspec}. The 12 entries without $\pm\sigma_z$ come from \textsc{Milliquas~v8} photometric estimates (\texttt{MQ\_PHOT:R/RX/qR}), which do not report individual redshift uncertainties.}
 \label{tab:t2_zphot}
 \small
 \begin{tabular}{r l l r c c l}
@@ -71,7 +71,7 @@
 
 \begin{table*}
 \centering
-\caption{Table 3: Re-detected prior GRG (excluded from new candidate count) and key interloper rejections/downgrades identified during multi-wavelength vetting. The full 53-entry processing ledger (25 rejections, 20 holds, 5 downgrades, 3 NaN retries) is packaged for Zenodo release v1.2.}
+\caption{Table 3: Re-detected prior GRG (excluded from new candidate count) and key interloper rejections/downgrades identified during multi-wavelength vetting. The full 53-entry processing ledger (25 rejections, 20 holds, 5 downgrades, 3 NaN retries) is packaged for Zenodo release v1.3.}
 \label{tab:t3_interlopers}
 \small
 \begin{tabular}{l l l p{8.5cm}}
@@ -79,16 +79,16 @@
 Name & Batch & Disposition & Summary of Evidence \\
 \hline
 B4\_7 J034208-0435 & Phase5\_B4 & PRIOR\_GRG & Re-detected \citet{VillarrealHernandez2018}, excluded \\
-B6C\_30 J005448-1014 & Phase5\_B6 & REJECT & DOWNGRADED by 45" zoom: L1 N sits dead-center on bright blue-white QSO/AGN with 12.9$\sigma$ VLASS point core... \\
-B6C\_14 J013403-0455 & Phase5\_B6 & REJECT & DOWNGRADED by unWISE-neo7: L1 (32.7$\sigma$ EMU, 4.8$\sigma$ VLASS) sits dead-center (r=0.0") on blazing warm-orange... \\
-B6C\_29 J002939-0538 & Phase5\_B6 & REJECT & DOWNGRADED by unWISE-neo7: L2 (114.9$\sigma$ EMU, 21.7$\sigma$ VLASS) sits dead-center (r=0.0") on blazing warm-oran... \\
-B7A\_05 J010410-0215 & Phase5\_B7 & REJECT & SMOKING-GUN INTERLOPER on L2: PKS 0101-025 (SDSS J010417.17-021538.5), independent z\_spec=2.03184 radi... \\
+B6C\_30 J005448-1014 & Phase5\_B6 & REJECT & DOWNGRADED by 45" zoom: L1 N sits coincident on bright blue-white QSO/AGN with 12.9$\sigma$ VLASS point core ... \\
+B6C\_14 J013403-0455 & Phase5\_B6 & REJECT & DOWNGRADED by unWISE-neo7: L1 (32.7$\sigma$ EMU, 4.8$\sigma$ VLASS) sits coincident (r=0.0") on bright warm-orange m... \\
+B6C\_29 J002939-0538 & Phase5\_B6 & REJECT & DOWNGRADED by unWISE-neo7: L2 (114.9$\sigma$ EMU, 21.7$\sigma$ VLASS) sits coincident (r=0.0") on bright warm-orange... \\
+B7A\_05 J010410-0215 & Phase5\_B7 & REJECT & Strong evidence for projected interloper on L2: PKS 0101-025 (SDSS J010417.17-021538.5), independent z... \\
 B6C\_08 J213151-0030 & Phase5\_B7 & REJECT & Weak 6.7$\sigma$ core, circular unbridged L1, bright unWISE-neo7 + LS-DR10 galaxy/IR interloper on L2 \\
 \#11 J020809-2803 & Phase5\_B1 & CANDIDATE\_HOLD\_INTERLOPER & DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P2 (84") SSW lobe peak sits r$\approx$0-1" on small or... \\
-\#23 J024810-0352 & Phase5\_B1 & CANDIDATE\_HOLD\_INTERLOPER & DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P2 (45") NW lobe peak sits r=0.0" dead-center ... \\
-N8 J235240-0435 & Phase5\_B2 & CANDIDATE\_HOLD\_INTERLOPER & DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P2 (84") NE (338$\sigma$) lobe peak sits r=0.0" dead-... \\
-M14 J011416-0327 & Phase5\_B2 & CANDIDATE\_HOLD\_INTERLOPER & DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P1 (76") SE (91$\sigma$) lobe peak sits r=0.0" dead-c... \\
-B5C\_11 J222758-3537 & Phase5\_B5 & CANDIDATE\_HOLD\_INTERLOPER & DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P2 (62") NW lobe peak sits r=0.0" dead-center ... \\
+\#23 J024810-0352 & Phase5\_B1 & CANDIDATE\_HOLD\_INTERLOPER & DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P2 (45") NW lobe peak sits r=0.0" coincident o... \\
+N8 J235240-0435 & Phase5\_B2 & CANDIDATE\_HOLD\_INTERLOPER & DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P2 (84") NE (338$\sigma$) lobe peak sits r=0.0" coinc... \\
+M14 J011416-0327 & Phase5\_B2 & CANDIDATE\_HOLD\_INTERLOPER & DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P1 (76") SE (91$\sigma$) lobe peak sits r=0.0" coinci... \\
+B5C\_11 J222758-3537 & Phase5\_B5 & CANDIDATE\_HOLD\_INTERLOPER & DOWNGRADED from Table 1 (unWISE-neo7 retroactive gate): P2 (62") NW lobe peak sits r=0.0" coincident o... \\
 \hline
 \end{tabular}
 \end{table*}
