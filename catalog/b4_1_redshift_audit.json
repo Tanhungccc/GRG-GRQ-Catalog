@@ -1,0 +1,59 @@
+{
+  "target": "B4_1 J021240-0839",
+  "sdss_name": "SDSS J021240.60-083911.2",
+  "ra_deg": 33.169185,
+  "dec_deg": -8.653137,
+  "spectrum_id": "4395-55828-0500 (Plate=4395, MJD=55828, Fiber=500)",
+  "generated_utc": "2026-12-21T11:52:17Z",
+  "raw_1d_fits_download": "SERVICE_ERROR (SDSS SAS DR12-DR17 WinError 10054/timeout; DR16 PNG HTTP 403; SPARCL HTTP 404/closed)",
+  "catalog_redshifts": {
+    "DR12Q_Paris2017_VII_279": {
+      "z": 3.316317,
+      "z_err": 0.000692,
+      "note": "Source of SIMBAD snapshot 2017A&A...597A..79P entry (older DR12 pipeline)"
+    },
+    "SDSS_DR12_V_147": {
+      "z": 3.31632,
+      "note": "Older DR12 pipeline"
+    },
+    "SDSS_DR16_V_154": {
+      "z": 0.8857,
+      "z_err": 0.00028,
+      "f_zsp": 4,
+      "note": "Newer DR16 pipeline"
+    },
+    "SDSS_DR16Q_Lyke2020_VII_289": {
+      "z": 0.88,
+      "r_z": "VI",
+      "QSO": 1,
+      "note": "Human visual inspection redshift in DR16Q"
+    },
+    "Milliquas_v7_v8": {
+      "z": 0.88,
+      "Qpct": 99,
+      "Type": "QR",
+      "RName": "VLAJ021240.60-083910.8"
+    },
+    "Duncan2022_VII_292": {
+      "z_phot": 1.619,
+      "e_zphot": 0.393,
+      "note": "Inconsistent with z=3.32 at >4.3 sigma"
+    }
+  },
+  "line_aliasing_check": {
+    "ratio_1plusz": 2.289,
+    "mgii_over_lya": 2.301,
+    "interpretation": "0.5% match: classic Ly-alpha vs Mg II broad-line aliasing in DR12"
+  },
+  "uv_optical_physics_check": {
+    "galex_ais_name": "GALEX J021240.6-083910 (~0.9\" offset, Fafl=0, Nafl=0)",
+    "galex_fuv_mag": "22.87 +/- 0.49",
+    "galex_nuv_mag": "21.52 +/- 0.23 (~4.7 sigma detection)",
+    "sdss_dered_u_minus_g": 0.63,
+    "sdss_dered_g_minus_r": -0.046,
+    "lyman_limit_obs_at_z3p316_A": 3936.5,
+    "verdict": "Strong NUV=21.52 (4.7s) + FUV=22.87 + u0-g0=+0.63 disfavors z=3.3163 (Lyman limit at 3936 A makes GALEX FUV/NUV and SDSS u opaque), supporting DR16Q VI z=0.880 / DR16 pipe z=0.88570."
+  },
+  "resolution_status": "SUPPORTED_LOW_Z (z=0.880-0.886; DR12 z=3.3163 superseded by DR16Q VI and UV photometry; raw 1D spectrum visual check still recommended)",
+  "caveat": "Raw 1D FITS spectrum could not be retrieved from this network; a ~0.9\" foreground UV interloper cannot be ruled out solely from broadband GALEX photometry."
+}

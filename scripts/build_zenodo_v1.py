@@ -15,6 +15,7 @@ SRC_ARX_15 = os.path.join(ROOT, "results", "phase5", "casda_p5_arxiv15_retry.jso
 SRC_SIMBAD = os.path.join(ROOT, "results", "phase5", "casda_p5_simbad_tap_44.json")
 SRC_NED = os.path.join(ROOT, "results", "phase5", "casda_p5_ned_tap_44.json")
 SRC_SIM_OFF = os.path.join(ROOT, "results", "phase5", "simbad_offline")
+SRC_B41 = os.path.join(ROOT, "results", "phase5", "b4_1_redshift_audit.json")
 SRC_AUDIT = os.path.join(ROOT, "results", "phase5", "table1_interloper_audit.json")
 SRC_TRACKC = os.path.join(ROOT, "results", "phase5", "track_c_null_fixed.json")
 SRC_EDGE4 = os.path.join(ROOT, "results", "phase5", "edge4_wide_remeasure.json")
@@ -98,6 +99,7 @@ shutil.copy2(SRC_ARX_B7, os.path.join(OUT_DIR, "casda_p5_b7_arxiv.json"))
 shutil.copy2(SRC_ARX_15, os.path.join(OUT_DIR, "casda_p5_arxiv15_retry.json"))
 shutil.copy2(SRC_SIMBAD, os.path.join(OUT_DIR, "casda_p5_simbad_tap_44.json"))
 shutil.copy2(SRC_NED, os.path.join(OUT_DIR, "casda_p5_ned_tap_44.json"))
+shutil.copy2(SRC_B41, os.path.join(OUT_DIR, "b4_1_redshift_audit.json"))
 for _fn in ("offline_log.json", "offline_summary.csv", "offline_candidates.csv"):
     shutil.copy2(os.path.join(SRC_SIM_OFF, _fn), os.path.join(OUT_DIR, f"simbad_{_fn}"))
 if os.path.exists(SRC_AUDIT):
@@ -177,6 +179,7 @@ This dataset packages the candidate catalog and audit ledger accompanying a draf
 | `simbad_offline_log.json` | Offline `SIMBAD` Parquet snapshot metadata (`SNAPSHOT_ONLY`, `22,163,492` rows, `220/220` check) |
 | `simbad_offline_summary.csv` | Nearest `SIMBAD` offline match per target (`44` rows; `J034021=[BPM2022]`, `B4_1` z-conflict) |
 | `simbad_offline_candidates.csv` | Full `133` `SIMBAD` offline rows within `120"` |
+| `b4_1_redshift_audit.json` | `B4_1` `DR12 (3.3163)` vs `DR16Q VI (0.880)` + `GALEX AIS` UV-dropout audit |
 | `track_c_null_fixed.json` | `Track C` separation vs azimuthally shuffled null comparison (`M=20`) |
 | `CITATION.cff` | Citation metadata (CFF 1.2.0, `v1.6.0`) |
 | `SHA256SUMS.txt` | LF-normalized SHA-256 checksums for all files in this deposit |
