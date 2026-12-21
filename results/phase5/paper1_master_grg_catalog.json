@@ -1227,7 +1227,7 @@
     }
   ],
   "b7_zphot_pending_novelty": [],
-  "catalog_version": "v1.4",
+  "catalog_version": "v1.5",
   "wide_cutout_verification": {
     "release": "v1.2",
     "date_utc": "2026-12-21T10:57:01.859066+00:00",
@@ -1251,7 +1251,21 @@
     "arxiv_unlogged": [],
     "arxiv_retry_log": "casda_p5_arxiv15_retry.json (15/15 HTTP 200, total=0, 2026-12-21T11:16:49Z)",
     "arxiv_coverage_note": "Exact coordinate-string search (all:\"Jhhmmss\" OR all:\"hhmmss±ddmm\" OR all:\"hhmm±ddmm\"); does not catch sources listed only in VizieR/FITS/PDF supplements or shifted centroids.",
-    "simbad_tap": "SERVICE_ERROR (2026-12-21T11:15:11Z probe: CDS HTTP 404, USTRASBG HTTP 404, CfA TimeoutError, IDIA URLError timeout; casda_p5_simbad_tap_44.json)",
-    "automated_fulltext_ads": "UNCHECKED"
+    "simbad_tap": "SERVICE_ERROR (2026-12-21: CDS Strasbourg primary server offline / HTTP 404 after cybersecurity incident; CfA and IDIA TAP mirrors timed out; CfA Sesame worked only for cached names such as M31 and [VV2006] J000416.7-290235, timing out on uncached WISEA lookups; simbad.nao.ac.jp/inasan.ru DNS failed. Log: casda_p5_simbad_tap_44.json)",
+    "automated_fulltext_ads": "UNCHECKED",
+    "ned_tap_120arcsec": {
+      "status": "OK_44_OF_44",
+      "log_file": "casda_p5_ned_tap_44.json",
+      "generated_utc": "2026-12-21T11:37:52Z",
+      "radius_arcsec": 120.0,
+      "z_diff_gt_0p02": 0,
+      "pmn_radio_hits_120arcsec": [
+        "#31 J034443-0155 -> PMN J0344-0154 (65.1\", n_crosref=3)",
+        "B7A_13 J213535-1822 -> PMN J2135-1822 (38.7\", n_crosref=8)"
+      ],
+      "pks_3c_4c_mrc_grg_named_hits_120arcsec": 0,
+      "highref_sources_count_n_crosref_ge_8": 12,
+      "note": "TOP 50 nearest NEDTAP.objdir entries per 120\" cone; coordinate-truncated catalog labels (Dec seconds=00) explain ~7-14\" offsets for several Phase 5 hosts."
+    }
   }
 }

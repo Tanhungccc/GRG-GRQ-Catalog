@@ -1,16 +1,17 @@
-# Paper #1 Master GRG/GRQ Catalog (v1.4 — Integrity & Provenance Synced)
+# Paper #1 Master GRG/GRQ Catalog (v1.5 — Integrity & Provenance Synced)
 
 - **Updated (UTC):** `2026-12-21T11:06:36.754605+00:00`
-- **Catalog version:** `v1.4` (replaces earlier v1.0–v1.2 drafts; synced from `results/phase5/paper1_master_grg_catalog.json`)
+- **Catalog version:** `v1.5` (replaces earlier v1.0–v1.2 drafts; synced from `results/phase5/paper1_master_grg_catalog.json`)
 - **Author:** Tan Hung Nguyen (ORCID `0009-0005-7802-7881`), Department of Physics, International University, VNU-HCMC
 - **Counts:** `Table 1 (z_spec) = 28`, `Table 2 (z_phot) = 16`, `Total = 44` candidate systems; `1` prior GRG excluded (`B4_7`); `53` processing ledger entries (`25` rejections, `20` holds, `5` downgrades, `3` all-NaN retries).
-- **Key v1.2/v1.4 updates:**
+- **Key v1.2/v1.5 updates:**
   - All 5 formerly edge-clipped cutouts (`M11`, `M1` [FLASH+RACS-mid], `B4_2`, `B4_3`) replaced with centered `12'-14'` CASDA cutouts (`edge3=edge5=False`, corridor ΔD ≤ 0.004 Mpc; uncapped 8-conn `3σ` extents logged in `edge4_wide_remeasure.json`).
   - Honest `arXiv API` JSON provenance across all 44 rows: **`44/44 OK_LOGGED`** (`0 HTTP_429`, `0 unlogged`; 15-source retry logged at `casda_p5_arxiv15_retry.json`, `2026-12-21T11:16:49Z`, all `HTTP 200`, `total=0`; coordinate-string search only). `B3_14` corrected to `OK (retried)` from `casda_p5_b3b4_arxiv_retry.json`.
   - Populated missing `z_src` (`MQ_PHOT:R/RX/qR`) for all 10 `B7A_*` Table 2 rows from `casda_p5_b7_measurements.json` (no fabricated `±σ_z` where Milliquas v8 reports none).
   - Replaced overstated prose with cautious scientific wording across all notes and tables.
   - Retained prior `v1.1` fix: `J234258.7-292203` `z_spec = 0.8157` (`2QZ QUALBEST=11`, correcting earlier `0.964` typo).
 
+- **Live `NED TAP` (`120"` cone, `TOP 50`):** **`44/44 OK`, `0` errors** (`casda_p5_ned_tap_44.json`, `2026-12-21T11:37:52Z`): `|z_NED - z_cat| > 0.02`: **`0`**; `0` `PKS/3C/4C/MRC/GRG` named objects; `2` `PMN` radio-catalog entries (`PMN J0344-0154` at `65.1"` near `#31`, `PMN J2135-1822` at `38.7"` near `B7A_13`); `12` fields contain an object with `n_crosref >= 8` (highest: `B3_14` `ref=35`, `B3_11` `ref=34`).
 - **Open gates:** `SIMBAD TAP` = `SERVICE_ERROR` (`2026-12-21`: CDS 404, USTRASBG 404, CfA timeout, IDIA timeout; `casda_p5_simbad_tap_44.json`); independent automated full-text `ADS/SciX` = `UNCHECKED`; `arXiv` gaps (`3 HTTP_429 + 12 unlogged`); explicit measurement masks for `#3`, `#18`, `B3_11`.
 - **Track C summary (`23,060` cores, `10,982` groups, seed `20261220`):** `60"-120"` bin `93` vs `55.75±7.61` (`1.67x`; parametric `p_Pois=3.2e-06`, empirical permutation floor `p_perm >= 1/21 = 0.0476` for 20 MC draws).
 

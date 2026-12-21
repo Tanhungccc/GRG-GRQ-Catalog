@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate PASA Paper #1 LaTeX manuscript (Draft v1.4), tables (from master v1.4 JSON), and Crossref-verified .bib."""
+"""Generate PASA Paper #1 LaTeX manuscript (Draft v1.5), tables (from master v1.5 JSON), and Crossref-verified .bib."""
 import json
 import os
 import zipfile
@@ -82,7 +82,7 @@ for r in holds:
             f"{tex_esc(r['name'])} & {tex_esc(r['batch'])} & {tex_esc(r['status'])} & {tex_esc(short_note)} \\\\"
         )
 
-tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v1.4)
+tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v1.5)
 \begin{table*}
 \centering
 \caption{Table 1: Candidate giant radio galaxy and quasar systems with spectroscopic host redshifts ($z_{\rm spec}$; $N = 28$). Zero hosts coincide within $120''$ with the 17,925-row compilation from nine VizieR GRG/GRQ catalogs. Physical lobe--host association and literature completeness remain subject to follow-up (\textsc{SIMBAD} outage and incomplete \textsc{arXiv} JSON logs noted).}
@@ -113,7 +113,7 @@ tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v1.4)
 
 \begin{table*}
 \centering
-\caption{Table 3: Re-detected prior GRG (excluded from new candidate count) and key interloper rejections/downgrades identified during multi-wavelength vetting. The full 53-entry processing ledger (25 rejections, 20 holds, 5 downgrades, 3 NaN retries) is packaged for Zenodo release v1.4.}
+\caption{Table 3: Re-detected prior GRG (excluded from new candidate count) and key interloper rejections/downgrades identified during multi-wavelength vetting. The full 53-entry processing ledger (25 rejections, 20 holds, 5 downgrades, 3 NaN retries) is packaged for Zenodo release v1.5.}
 \label{tab:t3_interlopers}
 \small
 \begin{tabular}{l l l p{8.5cm}}
@@ -141,7 +141,7 @@ main_tex = r"""\documentclass[10pt,a4paper,twocolumn]{article}
 \title{A Southern-Sky Catalog of 44 Candidate Giant Radio Galaxy and Quasar Systems from Public ASKAP Archival Data}
 \author{Tan Hung Nguyen\thanks{ORCID: \url{https://orcid.org/0009-0005-7802-7881}. Email: \texttt{seseiu25010@student.hcmiu.edu.vn} (institutional); \texttt{nicknguyen123462@gmail.com} (permanent).}\\[4pt]
 \small Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam}
-\date{Draft v1.4 --- Prepared for \textit{Publications of the Astronomical Society of Australia (PASA)}}
+\date{Draft v1.5 --- Prepared for \textit{Publications of the Astronomical Society of Australia (PASA)}}
 
 \begin{document}
 \maketitle
@@ -204,14 +204,14 @@ Table~\ref{tab:t1_zspec} lists the 28 candidate systems with spectroscopic host 
 
 \section{Limitations and Open Checks}
 \begin{itemize}
-    \item \textbf{External service outage:} All four official \textsc{SIMBAD} TAP mirrors returned service errors on 2026-12-21 (CDS HTTP~404, USTRASBG HTTP~404, CfA timeout, IDIA timeout; logged in \texttt{casda\_p5\_simbad\_tap\_44.json}) and will be re-queried prior to final journal submission.
+    \item \textbf{External service outage:} All four official \textsc{SIMBAD} TAP mirrors returned service errors on 2026-12-21 (CDS Strasbourg primary offline / HTTP~404 following a cybersecurity incident; CfA and IDIA TAP timed out; logged in \texttt{casda\_p5\_simbad\_tap\_44.json}). As an independent cross-check, a live \textsc{NED} TAP $120''$ cone search (\texttt{TOP~50}) succeeded for all 44/44 systems (\texttt{casda\_p5\_ned\_tap\_44.json}): zero spectroscopic redshift discrepancies ($|z_{\rm NED}-z_{\rm cat}|>0.02$), zero PKS/3C/4C/MRC/GRG named hits, and two PMN radio-catalog entries (\texttt{PMN~J0344$-$0154} at $65.1''$ near \texttt{\#31}; \texttt{PMN~J2135$-$1822} at $38.7''$ near \texttt{B7A\_13}) and will be re-queried prior to final journal submission.
     \item \textbf{Wide-cutout verification and masks:} The four previously edge-clipped fields (\texttt{M11}, \texttt{M1} [FLASH+RACS-mid], \texttt{B4\_2}, \texttt{B4\_3}) were re-extracted as centered $12'\times12'$--$14'\times14'$ CASDA cutouts (v1.2); all five cutouts are now edge-free (\texttt{edge3}=\texttt{edge5}=\texttt{False}), with corridor $D_{\rm proj}$ changing by $\le 0.004$\,Mpc and uncapped $8$-connected anchored $3\sigma$ extents ($291.2''$--$430.1''$) logged in \texttt{edge4\_wide\_remeasure.json} (background RMS dropped $6$--$13\%$). Fields \texttt{\#3} and \texttt{\#18} still exhibit mask-sensitive LAS values.
     \item \textbf{Proximity to $0.7$\,Mpc and source-specific caveats:} In Table~\ref{tab:t1_zspec}, \texttt{B3\_11} ($0.746$--$1.130$\,Mpc; inner 1i structure only) lies only $0.046$\,Mpc above $0.7$\,Mpc at $5\sigma$; \texttt{J000416.7$-$290235} ($0.841$--$0.944$\,Mpc), \texttt{J034021.6$-$311352} ($0.885$--$0.907$\,Mpc), and \texttt{J003132.1$-$201021} ($0.867$--$1.092$\,Mpc) also lie below $0.90$\,Mpc at their lower bounds. Additional caveats preserved in the catalog include \texttt{M1} (FLASH \texttt{UNCERTAIN} flag; RACS-mid SB72567 independently shows 1i), \texttt{M11} (faint warm galaxies near the inner north knot), \texttt{\#13} (soft galaxy at $r \approx 3.6''$ inside L1; flagged P2 lies $4.71''$ from SDSS QSO $z=2.54731$, detached at $5\sigma$), and \texttt{\#18} (flagged P1 lies $1.45''$ from QSO $z=0.60587$ on a separate island $>80''$ from the main region).
     \item \textbf{Photometric redshifts:} Linear sizes for Table~\ref{tab:t2_zphot} remain provisional pending spectroscopic confirmation. Twelve of the 16 entries (\texttt{B4\_4}, \texttt{B4\_6R}, and all ten \texttt{B7A\_*} sources) rely on \textsc{Milliquas~v8} photometric estimates (\texttt{MQ\_PHOT:R/RX/qR}), which do not report individual $\pm\sigma_z$ uncertainties; their classification relative to the $0.7$\,Mpc threshold therefore carries unquantified redshift uncertainty.
 \end{itemize}
 
 \section*{Data Availability}
-The machine-readable CSV tables (Tables~1--3, full 53-entry processing ledger, JSON master catalog, wide-cutout re-measurement JSON, and LF-normalized SHA-256 checksums) are packaged for Zenodo release v1.4 (DOI to be minted upon deposit) and staged at \url{https://github.com/Tanhungccc/GRG-GRQ-Catalog}. Native radio cutouts are publicly accessible through CASDA.
+The machine-readable CSV tables (Tables~1--3, full 53-entry processing ledger, JSON master catalog, wide-cutout re-measurement JSON, and LF-normalized SHA-256 checksums) are packaged for Zenodo release v1.5 (DOI to be minted upon deposit) and staged at \url{https://github.com/Tanhungccc/GRG-GRQ-Catalog}. Native radio cutouts are publicly accessible through CASDA.
 
 \section*{Acknowledgments}
 This scientific work uses data obtained from Inyarrimanha Ilgari Bundara, the CSIRO Murchison Radio-astronomy Observatory. I acknowledge the Wajarri Yamaji People as the Traditional Owners and native title holders of the Observatory site. CSIRO's ASKAP radio telescope is part of the Australia Telescope National Facility (\url{https://ror.org/05qajvd42}). Operation of ASKAP is funded by the Australian Government with support from the National Collaborative Research Infrastructure Strategy. ASKAP uses the resources of the Pawsey Supercomputing Research Centre. Establishment of ASKAP, Inyarrimanha Ilgari Bundara, the CSIRO Murchison Radio-astronomy Observatory and the Pawsey Supercomputing Research Centre are initiatives of the Australian Government, with support from the Government of Western Australia and the Science and Industry Endowment Fund.
@@ -342,6 +342,6 @@ with zipfile.ZipFile(out_zip, "w", compression=zipfile.ZIP_DEFLATED) as zf:
             rel = os.path.relpath(fp, OUT_DIR)
             zf.write(fp, arcname=rel)
 
-print(f"Built PASA Paper #1 v1.4 package: {OUT_DIR}")
+print(f"Built PASA Paper #1 v1.5 package: {OUT_DIR}")
 print(f"  Table 1 rows: {len(t1)} | Table 2 rows: {len(t2)} | Table 3 rows: {len(t3_rows)}")
 print(f"  Overleaf zip: {out_zip} ({os.path.getsize(out_zip):,} bytes)")

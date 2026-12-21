@@ -89,7 +89,7 @@ ax.set_xlim(92, -55)  # Astronomical RA increases to the left
 ax.set_ylim(-42, 4)
 ax.set_xlabel("Right Ascension J2000 (deg)")
 ax.set_ylabel("Declination J2000 (deg)")
-ax.set_title("Sky Distribution of the 44 Candidate ASKAP GRG/GRQ Systems (Catalog v1.4)")
+ax.set_title("Sky Distribution of the 44 Candidate ASKAP GRG/GRQ Systems (Catalog v1.5)")
 ax.grid(True, linestyle="--", alpha=0.35)
 ax.legend(loc="lower left", fontsize=8.8, frameon=True, framealpha=0.92)
 fig.tight_layout()
