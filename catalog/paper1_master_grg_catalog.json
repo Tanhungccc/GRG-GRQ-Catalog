@@ -21,11 +21,12 @@
       "d_mpc": "1.262-1.308",
       "isl": "1i",
       "survey": "FLASH SB81017 / RACS / GLEAM-X",
-      "ref": "RNAAS #1",
+      "ref": "RNAAS #1; arX=0 (2026-12-21 HTTP 200)",
       "note": "CORRECTED from typo z=0.964 -> 2QZ Z_BEST=0.8157 (1i on FLASH SB81017); α_SW=-0.82, α_NE=-0.98 (4.9σ), Mg II 20.2σ",
       "unwise_gate": "PASS",
       "z_src": "2QZ (QUALBEST=11; VII/241 r=0.44\", VII/294 z=0.816)",
-      "arxiv_json_status": "NO_ARXIV_JSON_LOG"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:15:52Z"
     },
     {
       "name": "J023435.8-380015",
@@ -35,11 +36,12 @@
       "d_mpc": "1.556-1.573",
       "isl": "2i",
       "survey": "EMU SB74400",
-      "ref": "RNAAS #2",
+      "ref": "RNAAS #2; arX=0 (2026-12-21 HTTP 200)",
       "note": "C III] 9.0σ, Mg II 10.3σ; 2i inside r≤96\" aperture (PA 22°); blind re-detected in Track C",
       "unwise_gate": "PASS",
       "z_src": "6dFGS (Q=3; Mg II/C III] fit z≈1.411-1.413)",
-      "arxiv_json_status": "NO_ARXIV_JSON_LOG"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:15:57Z"
     },
     {
       "name": "J000416.7-290235",
@@ -49,11 +51,12 @@
       "d_mpc": "0.841-0.944",
       "isl": "2i",
       "survey": "RACS (low2/mid/high)",
-      "ref": "RNAAS #4",
+      "ref": "RNAAS #4; arX=0 (2026-12-21 HTTP 200)",
       "note": "6dFGS QSO q=4 (Milliquas z=0.553); multi-band RACS 0.841-0.944 Mpc; do not claim definitive backflow bridge",
       "unwise_gate": "PASS",
       "z_src": "6dFGS (Q=4, cz=167392 km/s)",
-      "arxiv_json_status": "NO_ARXIV_JSON_LOG"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:16:01Z"
     },
     {
       "name": "#1 J213644-0027",
@@ -68,7 +71,8 @@
       "file": "cutout-2381914-imagecube-397312.fits",
       "unwise_gate": "PASS",
       "z_src": "SDSS DR16Q (z=1.830; zPipe=3.433 noted)",
-      "arxiv_json_status": "NO_ARXIV_JSON_LOG"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:16:05Z"
     },
     {
       "name": "#31 J034443-0155",
@@ -82,7 +86,8 @@
       "note": "N peak cleared in 45\" zoom",
       "file": "cutout-2381926-imagecube-173369.fits",
       "unwise_gate": "PASS",
-      "arxiv_json_status": "NO_ARXIV_JSON_LOG"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:16:09Z"
     },
     {
       "name": "#12 J000312-0701",
@@ -96,7 +101,8 @@
       "note": "1i winged/L-shaped S-W/SW",
       "file": "cutout-2381918-imagecube-227182.fits",
       "unwise_gate": "PASS",
-      "arxiv_json_status": "NO_ARXIV_JSON_LOG"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:16:13Z"
     },
     {
       "name": "#7 J000338-0211",
@@ -110,7 +116,8 @@
       "note": "1i unbroken",
       "file": "cutout-2381916-imagecube-227182.fits",
       "unwise_gate": "PASS",
-      "arxiv_json_status": "NO_ARXIV_JSON_LOG"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:16:17Z"
     },
     {
       "name": "#3 J021152-2922",
@@ -124,7 +131,8 @@
       "note": "1i unbroken, min=-3.0σ; mask-sensitive LAS (133.0\" core-only at 5σ vs 157.1\" w/ branch)",
       "file": "cutout-2381915-imagecube-156115.fits",
       "unwise_gate": "PASS",
-      "arxiv_json_status": "NO_ARXIV_JSON_LOG"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:16:21Z"
     },
     {
       "name": "#29 J215915-0211",
@@ -138,7 +146,8 @@
       "note": "2i",
       "file": "cutout-2381925-imagecube-175047.fits",
       "unwise_gate": "PASS",
-      "arxiv_json_status": "NO_ARXIV_JSON_LOG"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:16:25Z"
     },
     {
       "name": "#13 J023749-0314",
@@ -152,7 +161,8 @@
       "note": "1i; caveat: soft galaxy r≈3.6\" inside L1; JSON flag: P2 4.71\" from SDSS QSO z=2.54731 (detached at 5σ; core+S=0.922 Mpc)",
       "file": "cutout-2381919-imagecube-277052.fits",
       "unwise_gate": "PASS",
-      "arxiv_json_status": "NO_ARXIV_JSON_LOG"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:16:29Z"
     },
     {
       "name": "M11 J215947-0048",
@@ -218,11 +228,12 @@
       "d_mpc": "1.214-1.264",
       "isl": "1i",
       "survey": "EMU SB74272",
-      "ref": "arX=HTTP_429 (unretried in JSON)",
+      "ref": "arX=0 (retried 2026-12-21 HTTP 200)",
       "note": "1i S-/Z-bent giant; 111σ core; mask-sensitive LAS; JSON flag: P1 1.45\" from QSO z=0.60587 on separate island (>80\" off main)",
       "file": "cutout-2382039-imagecube-488820.fits",
       "unwise_gate": "PASS",
-      "arxiv_json_status": "HTTP_429_UNRETRIED"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:16:33Z"
     },
     {
       "name": "N6 J020702-2718",
@@ -302,12 +313,13 @@
       "d_mpc": "1.005-1.038",
       "isl": "2i",
       "survey": "EMU SB59253",
-      "ref": "NED=7,arX=HTTP_429 (unretried in JSON)",
+      "ref": "NED=7,arX=0 (retried 2026-12-21 HTTP 200)",
       "note": "NEDz=0.8858(SLS); well-resolved FR-II, no apparent opt/IR counterpart on L1/L2; check arXiv",
       "file": "cutout-2382079-imagecube-284710.fits",
       "unwise_gate": "PASS",
       "z_src": "SDSS DR16Q (z=0.880; zPipe=0.885701)",
-      "arxiv_json_status": "HTTP_429_UNRETRIED"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:16:37Z"
     },
     {
       "name": "B4_2 J011012-0310",
@@ -429,10 +441,11 @@
       "d_mpc": "0.885-0.907",
       "isl": "1i",
       "survey": "EMU",
-      "ref": "RNAAS #3",
+      "ref": "RNAAS #3; arX=0 (2026-12-21 HTTP 200)",
       "note": "X-shaped GRG (wing 159.7\")",
       "z_type": "z_phot",
-      "arxiv_json_status": "NO_ARXIV_JSON_LOG"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:16:41Z"
     },
     {
       "name": "J003132.1-201021",
@@ -442,10 +455,11 @@
       "d_mpc": "0.867-1.092",
       "isl": "1i",
       "survey": "RACS/EMU",
-      "ref": "RNAAS #5",
+      "ref": "RNAAS #5; arX=0 (2026-12-21 HTTP 200)",
       "note": "Cand. GRG; core peak 9.85\" off aperture center",
       "z_type": "z_phot",
-      "arxiv_json_status": "NO_ARXIV_JSON_LOG"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:16:45Z"
     },
     {
       "name": "B4_3 J043956-1122",
@@ -455,11 +469,12 @@
       "d_mpc": "1.462-1.762 (1σ D22) / 1.615 (MQ)",
       "isl": "1i",
       "survey": "EMU SB75089",
-      "ref": "NED=1,arX=HTTP_429 (unretried in JSON)",
+      "ref": "NED=1,arX=0 (retried 2026-12-21 HTTP 200)",
       "note": "#1 z_spec high-priority follow-up candidate; Unbroken 1i cocoon even at 5σ; no apparent opt/IR counterpart on L1/L2; wide 12' cutout re-centered (29.5\"->2.0\") & edge-free (rms=39.0uJy; uncapped anc 3s=292.9\"/1.858 Mpc D22)",
       "file": "cutout-2415962-imagecube-511856.fits",
       "z_type": "z_phot",
-      "arxiv_json_status": "HTTP_429_UNRETRIED"
+      "arxiv_json_status": "OK_LOGGED",
+      "arxiv_retry_utc": "2026-12-21T11:16:49Z"
     },
     {
       "name": "B4_4 J053301-0912",
@@ -1212,7 +1227,7 @@
     }
   ],
   "b7_zphot_pending_novelty": [],
-  "catalog_version": "v1.3",
+  "catalog_version": "v1.4",
   "wide_cutout_verification": {
     "release": "v1.2",
     "date_utc": "2026-12-21T10:57:01.859066+00:00",
@@ -1228,30 +1243,15 @@
   "novelty_audit_summary": {
     "vizier_9_catalogs_17925_rows_120arcsec": "0 matches across all 44 catalog systems (1 prior GRG B4_7 excluded)",
     "arxiv_api_json_logs": {
-      "OK_LOGGED": 29,
-      "HTTP_429_UNRETRIED": 3,
-      "NO_ARXIV_JSON_LOG": 12
+      "OK_LOGGED": 44,
+      "HTTP_429_UNRETRIED": 0,
+      "NO_ARXIV_JSON_LOG": 0
     },
-    "arxiv_http429_unretried": [
-      "#18 J39.76-8.28",
-      "B4_1 J021240-0839",
-      "B4_3 J043956-1122"
-    ],
-    "arxiv_unlogged": [
-      "#1 J213644-0027",
-      "#12 J000312-0701",
-      "#13 J023749-0314",
-      "#29 J215915-0211",
-      "#3 J021152-2922",
-      "#31 J034443-0155",
-      "#7 J000338-0211",
-      "J000416.7-290235",
-      "J003132.1-201021",
-      "J023435.8-380015",
-      "J034021.6-311352",
-      "J234258.7-292203"
-    ],
-    "simbad_tap": "SERVICE_ERROR (CDS HTTP 404 / CfA timeout)",
+    "arxiv_http429_unretried": [],
+    "arxiv_unlogged": [],
+    "arxiv_retry_log": "casda_p5_arxiv15_retry.json (15/15 HTTP 200, total=0, 2026-12-21T11:16:49Z)",
+    "arxiv_coverage_note": "Exact coordinate-string search (all:\"Jhhmmss\" OR all:\"hhmmss±ddmm\" OR all:\"hhmm±ddmm\"); does not catch sources listed only in VizieR/FITS/PDF supplements or shifted centroids.",
+    "simbad_tap": "SERVICE_ERROR (2026-12-21T11:15:11Z probe: CDS HTTP 404, USTRASBG HTTP 404, CfA TimeoutError, IDIA URLError timeout; casda_p5_simbad_tap_44.json)",
     "automated_fulltext_ads": "UNCHECKED"
   }
 }

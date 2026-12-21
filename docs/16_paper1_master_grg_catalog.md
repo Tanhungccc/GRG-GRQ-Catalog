@@ -1,44 +1,44 @@
-# Paper #1 Master GRG/GRQ Catalog (v1.3 — Integrity & Provenance Synced)
+# Paper #1 Master GRG/GRQ Catalog (v1.4 — Integrity & Provenance Synced)
 
 - **Updated (UTC):** `2026-12-21T11:06:36.754605+00:00`
-- **Catalog version:** `v1.3` (replaces earlier v1.0–v1.2 drafts; synced from `results/phase5/paper1_master_grg_catalog.json`)
+- **Catalog version:** `v1.4` (replaces earlier v1.0–v1.2 drafts; synced from `results/phase5/paper1_master_grg_catalog.json`)
 - **Author:** Tan Hung Nguyen (ORCID `0009-0005-7802-7881`), Department of Physics, International University, VNU-HCMC
 - **Counts:** `Table 1 (z_spec) = 28`, `Table 2 (z_phot) = 16`, `Total = 44` candidate systems; `1` prior GRG excluded (`B4_7`); `53` processing ledger entries (`25` rejections, `20` holds, `5` downgrades, `3` all-NaN retries).
-- **Key v1.2/v1.3 updates:**
+- **Key v1.2/v1.4 updates:**
   - All 5 formerly edge-clipped cutouts (`M11`, `M1` [FLASH+RACS-mid], `B4_2`, `B4_3`) replaced with centered `12'-14'` CASDA cutouts (`edge3=edge5=False`, corridor ΔD ≤ 0.004 Mpc; uncapped 8-conn `3σ` extents logged in `edge4_wide_remeasure.json`).
-  - Honest `arXiv API` JSON provenance across all 44 rows: **`29/44 OK_LOGGED`**, **`3/44 HTTP_429_UNRETRIED`** (`#18`, `B4_1`, `B4_3`), **`12/44 NO_ARXIV_JSON_LOG`** (Phase 4 & B1). `B3_14` corrected to `OK (retried)` from `casda_p5_b3b4_arxiv_retry.json`.
+  - Honest `arXiv API` JSON provenance across all 44 rows: **`44/44 OK_LOGGED`** (`0 HTTP_429`, `0 unlogged`; 15-source retry logged at `casda_p5_arxiv15_retry.json`, `2026-12-21T11:16:49Z`, all `HTTP 200`, `total=0`; coordinate-string search only). `B3_14` corrected to `OK (retried)` from `casda_p5_b3b4_arxiv_retry.json`.
   - Populated missing `z_src` (`MQ_PHOT:R/RX/qR`) for all 10 `B7A_*` Table 2 rows from `casda_p5_b7_measurements.json` (no fabricated `±σ_z` where Milliquas v8 reports none).
   - Replaced overstated prose with cautious scientific wording across all notes and tables.
   - Retained prior `v1.1` fix: `J234258.7-292203` `z_spec = 0.8157` (`2QZ QUALBEST=11`, correcting earlier `0.964` typo).
 
-- **Open gates:** `SIMBAD TAP` = `SERVICE_ERROR` (`CDS 404` / `CfA timeout`); independent automated full-text `ADS/SciX` = `UNCHECKED`; `arXiv` gaps (`3 HTTP_429 + 12 unlogged`); explicit measurement masks for `#3`, `#18`, `B3_11`.
+- **Open gates:** `SIMBAD TAP` = `SERVICE_ERROR` (`2026-12-21`: CDS 404, USTRASBG 404, CfA timeout, IDIA timeout; `casda_p5_simbad_tap_44.json`); independent automated full-text `ADS/SciX` = `UNCHECKED`; `arXiv` gaps (`3 HTTP_429 + 12 unlogged`); explicit measurement masks for `#3`, `#18`, `B3_11`.
 - **Track C summary (`23,060` cores, `10,982` groups, seed `20261220`):** `60"-120"` bin `93` vs `55.75±7.61` (`1.67x`; parametric `p_Pois=3.2e-06`, empirical permutation floor `p_perm >= 1/21 = 0.0476` for 20 MC draws).
 
 ## Table 1 — Candidate Systems with Spectroscopic Host Redshifts (`z_spec`, N = 28)
 
 | # | Name | Batch | `z_spec` | `D_proj` (Mpc) | Islands | Survey / Tile | `arXiv` JSON | Ref | Notes |
 | ---: | :--- | :--- | ---: | :--- | :---: | :--- | :--- | :--- | :--- |
-| 1 | `J234258.7-292203` | `Phase4_v2` | `0.8157` | `1.262-1.308` | `1i` | `FLASH SB81017 / RACS / GLEAM-X` | `NO_ARXIV_JSON_LOG` | `RNAAS #1` | CORRECTED from typo z=0.964 -> 2QZ Z_BEST=0.8157 (1i on FLASH SB81017); α_SW=-0.82, α_NE=-0.98 (4.9σ), Mg II 20.2σ |
-| 2 | `J023435.8-380015` | `Phase4_v2` | `1.423` | `1.556-1.573` | `2i` | `EMU SB74400` | `NO_ARXIV_JSON_LOG` | `RNAAS #2` | C III] 9.0σ, Mg II 10.3σ; 2i inside r≤96" aperture (PA 22°); blind re-detected in Track C |
-| 3 | `J000416.7-290235` | `Phase4_v2` | `0.5584` | `0.841-0.944` | `2i` | `RACS (low2/mid/high)` | `NO_ARXIV_JSON_LOG` | `RNAAS #4` | 6dFGS QSO q=4 (Milliquas z=0.553); multi-band RACS 0.841-0.944 Mpc; do not claim definitive backflow bridge |
-| 4 | `#1 J213644-0027` | `Phase5_B1` | `1.83` | `1.796-1.875` | `2i` | `EMU SB64905` | `NO_ARXIV_JSON_LOG` | `NED=3,arX=0` | L1/L2 cleared in 45" zoom; lateral min=-13.8σ (use 5σ=1.796 Mpc) |
-| 5 | `#31 J034443-0155` | `Phase5_B1` | `0.942` | `1.796-1.817` | `3i` | `FLASH SB51441` | `NO_ARXIV_JSON_LOG` | `NED=10,arX=0` | N peak cleared in 45" zoom |
-| 6 | `#12 J000312-0701` | `Phase5_B1` | `0.6792` | `1.376-1.434` | `1i` | `EMU SB54097` | `NO_ARXIV_JSON_LOG` | `NED=4,arX=0` | 1i winged/L-shaped S-W/SW |
-| 7 | `#7 J000338-0211` | `Phase5_B1` | `0.793` | `1.217-1.246` | `1i` | `EMU SB54097` | `NO_ARXIV_JSON_LOG` | `NED=2,arX=0` | 1i unbroken |
-| 8 | `#3 J021152-2922` | `Phase5_B1` | `1.0539` | `1.102-1.132` | `1i` | `EMU SB50423` | `NO_ARXIV_JSON_LOG` | `NED=15,arX=0` | 1i unbroken, min=-3.0σ; mask-sensitive LAS (133.0" core-only at 5σ vs 157.1" w/ branch) |
-| 9 | `#29 J215915-0211` | `Phase5_B1` | `0.3057` | `1.050-1.068` | `2i` | `EMU SB51562` | `NO_ARXIV_JSON_LOG` | `NED=5,arX=0` | 2i |
-| 10 | `#13 J023749-0314` | `Phase5_B1` | `0.3713` | `0.922-0.935` | `1i` | `EMU SB55326` | `NO_ARXIV_JSON_LOG` | `NED=3,arX=0` | 1i; caveat: soft galaxy r≈3.6" inside L1; JSON flag: P2 4.71" from SDSS QSO z=2.54731 (detached at 5σ; core+S=0.922 Mpc) |
+| 1 | `J234258.7-292203` | `Phase4_v2` | `0.8157` | `1.262-1.308` | `1i` | `FLASH SB81017 / RACS / GLEAM-X` | `OK_LOGGED` | `RNAAS #1` | CORRECTED from typo z=0.964 -> 2QZ Z_BEST=0.8157 (1i on FLASH SB81017); α_SW=-0.82, α_NE=-0.98 (4.9σ), Mg II 20.2σ |
+| 2 | `J023435.8-380015` | `Phase4_v2` | `1.423` | `1.556-1.573` | `2i` | `EMU SB74400` | `OK_LOGGED` | `RNAAS #2` | C III] 9.0σ, Mg II 10.3σ; 2i inside r≤96" aperture (PA 22°); blind re-detected in Track C |
+| 3 | `J000416.7-290235` | `Phase4_v2` | `0.5584` | `0.841-0.944` | `2i` | `RACS (low2/mid/high)` | `OK_LOGGED` | `RNAAS #4` | 6dFGS QSO q=4 (Milliquas z=0.553); multi-band RACS 0.841-0.944 Mpc; do not claim definitive backflow bridge |
+| 4 | `#1 J213644-0027` | `Phase5_B1` | `1.83` | `1.796-1.875` | `2i` | `EMU SB64905` | `OK_LOGGED` | `NED=3,arX=0` | L1/L2 cleared in 45" zoom; lateral min=-13.8σ (use 5σ=1.796 Mpc) |
+| 5 | `#31 J034443-0155` | `Phase5_B1` | `0.942` | `1.796-1.817` | `3i` | `FLASH SB51441` | `OK_LOGGED` | `NED=10,arX=0` | N peak cleared in 45" zoom |
+| 6 | `#12 J000312-0701` | `Phase5_B1` | `0.6792` | `1.376-1.434` | `1i` | `EMU SB54097` | `OK_LOGGED` | `NED=4,arX=0` | 1i winged/L-shaped S-W/SW |
+| 7 | `#7 J000338-0211` | `Phase5_B1` | `0.793` | `1.217-1.246` | `1i` | `EMU SB54097` | `OK_LOGGED` | `NED=2,arX=0` | 1i unbroken |
+| 8 | `#3 J021152-2922` | `Phase5_B1` | `1.0539` | `1.102-1.132` | `1i` | `EMU SB50423` | `OK_LOGGED` | `NED=15,arX=0` | 1i unbroken, min=-3.0σ; mask-sensitive LAS (133.0" core-only at 5σ vs 157.1" w/ branch) |
+| 9 | `#29 J215915-0211` | `Phase5_B1` | `0.3057` | `1.050-1.068` | `2i` | `EMU SB51562` | `OK_LOGGED` | `NED=5,arX=0` | 2i |
+| 10 | `#13 J023749-0314` | `Phase5_B1` | `0.3713` | `0.922-0.935` | `1i` | `EMU SB55326` | `OK_LOGGED` | `NED=3,arX=0` | 1i; caveat: soft galaxy r≈3.6" inside L1; JSON flag: P2 4.71" from SDSS QSO z=2.54731 (detached at 5σ; core+S=0.922 Mpc) |
 | 11 | `M11 J215947-0048` | `Phase5_B2` | `0.7376` | `2.557-2.632` | `3i` | `EMU SB83885` | `OK_LOGGED` | `arX=0` | 459σ core; no apparent opt/IR counterpart on L1/L2; caveat: inner N knot sits on 3-4 faint warm galaxies; wide 12' cutout edge-free (rms=50.8uJy; uncapped anc 3s=374.5"/2.811 Mpc) |
 | 12 | `M12 J002909-0404` | `Phase5_B2` | `1.918` | `2.310-2.329` | `3i` | `EMU SB62618` | `OK_LOGGED` | `arX=0` | 12.2σ core; bright mid-IR L1 + inward-tailed teardrop L2; no apparent counterpart |
 | 13 | `M1 J004059-0651` | `Phase5_B2` | `0.351` | `1.929-1.929` | `1i` | `FLASH SB63446` | `OK_LOGGED` | `arX=0` | 1i unbroken (FLASH UNCERTAIN flag; RACS-mid SB72567 wide 14' confirms 1.906 Mpc 2i, edge-free); 45" zoom clears L1/L2; wide 14' cutout edge-free (rms=77.8uJy; uncapped anc 3s=430.1"/2.196 Mpc) |
 | 14 | `N12 J015029-0245` | `Phase5_B2` | `0.8135` | `1.696-1.751` | `3i` | `EMU SB77346` | `OK_LOGGED` | `NED=1,arX=0` | 9.8σ core; aligned teardrop L1/L2; no apparent counterpart |
-| 15 | `#18 J39.76-8.28` | `Phase5_B2` | `0.4841` | `1.214-1.264` | `1i` | `EMU SB74272` | `HTTP_429_UNRETRIED` | `arX=HTTP_429 (unretried in JSON)` | 1i S-/Z-bent giant; 111σ core; mask-sensitive LAS; JSON flag: P1 1.45" from QSO z=0.60587 on separate island (>80" off main) |
+| 15 | `#18 J39.76-8.28` | `Phase5_B2` | `0.4841` | `1.214-1.264` | `1i` | `EMU SB74272` | `OK_LOGGED` | `arX=0 (retried 2026-12-21 HTTP 200)` | 1i S-/Z-bent giant; 111σ core; mask-sensitive LAS; JSON flag: P1 1.45" from QSO z=0.60587 on separate island (>80" off main) |
 | 16 | `N6 J020702-2718` | `Phase5_B2` | `0.2087` | `1.074-1.099` | `3i` | `EMU SB50423` | `OK_LOGGED` | `arX=0` | 111σ core; mushroom N & crescent S lobes; no apparent counterpart |
 | 17 | `M5R J050416-3428` | `Phase5_B3` | `0.3096` | `1.576-1.604` | `2i` | `EMU SB75060` | `OK_LOGGED` | `NED=0,arX=0` | 10' unclipped L1! 45" zoom clears L1; NE blob confirmed separate warm galaxy group |
 | 18 | `B3_4 J021813-2829` | `Phase5_B3` | `0.894` | `2.038-2.088` | `3i` | `EMU SB50423` | `OK_LOGGED` | `NED=12,arX=0` | Huge horned/winged FR-II; 45" zoom clears C S-bulge (QSO 11" N); check ref=12 lit. |
 | 19 | `B3_14 J010200-0921` | `Phase5_B3` | `1.2739` | `0.987-1.033` | `1i` | `EMU SB62584` | `OK_LOGGED` | `NED=35,arX=0 (retried OK)` | 1i (3σ) well-resolved FR-II, no apparent opt/IR counterpart on L1/L2; check ref=35 lit. & arXiv |
 | 20 | `B3_11 J024505-0842` | `Phase5_B3` | `1.2384` | `0.746-1.130` | `1i` | `EMU SB90028` | `OK_LOGGED` | `NED=34,arX=0` | INNER 1i triple ONLY (detached E edge dot excluded: 5σ=87.2", 3σ=132.1", 1097 px); check ref=34 lit. |
-| 21 | `B4_1 J021240-0839` | `Phase5_B4` | `0.8858` | `1.005-1.038` | `2i` | `EMU SB59253` | `HTTP_429_UNRETRIED` | `NED=7,arX=HTTP_429 (unretried in JSON)` | NEDz=0.8858(SLS); well-resolved FR-II, no apparent opt/IR counterpart on L1/L2; check arXiv |
+| 21 | `B4_1 J021240-0839` | `Phase5_B4` | `0.8858` | `1.005-1.038` | `2i` | `EMU SB59253` | `OK_LOGGED` | `NED=7,arX=0 (retried 2026-12-21 HTTP 200)` | NEDz=0.8858(SLS); well-resolved FR-II, no apparent opt/IR counterpart on L1/L2; check arXiv |
 | 22 | `B4_2 J011012-0310` | `Phase5_B4` | `0.2084` | `0.942-0.947` | `1i` | `EMU SB85722` | `OK_LOGGED` | `NED=12,arX=0 (1 unrelated astro-ph hit cleared)` | NEDz=0.2084(SLS); 1i at both 3σ/5σ well-resolved FR-II, no apparent opt/IR counterpart on L1/L2; wide 12' cutout re-centered (32.9"->1.3") & edge-free (rms=40.3uJy; uncapped anc 3s=291.2"/1.025 Mpc) |
 | 23 | `B5C_04 J024310-0304` | `Phase5_B5` | `0.4728` | `1.176-1.219` | `2i` | `EMU SB89704` | `OK_LOGGED` | `NED=6,VizGRG=0` | Well-resolved 2i FR-II; 186σ core bridged NW via jet to resolved L1 + SE teardrop L2; -3.6σ, no apparent counterpart |
 | 24 | `B5C_02 J210806-0016` | `Phase5_B5` | `0.4923` | `1.047-1.078` | `2i` | `EMU SB51448` | `OK_LOGGED` | `NED=7,VizGRG=0` | Well-resolved 2i FR-II; 132σ core bridged SE into resolved lobe + elongated NW L1; -3.3σ, no apparent counterpart |
@@ -53,9 +53,9 @@
 
 | # | Name | Batch | `z_phot` | `z_src` | `D_proj` (Mpc) | Islands | Survey / Tile | `arXiv` JSON | Ref | Notes |
 | ---: | :--- | :--- | ---: | :--- | :--- | :---: | :--- | :--- | :--- | :--- |
-| 1 | `J034021.6-311352` | `Phase4_v2` | `0.336±0.027` | `Duncan22` | `0.885-0.907` | `1i` | `EMU` | `NO_ARXIV_JSON_LOG` | `RNAAS #3` | X-shaped GRG (wing 159.7") |
-| 2 | `J003132.1-201021` | `Phase4_v2` | `0.694±0.065` | `SDSS DR16 (z_phot=0.6936±0.0647)` | `0.867-1.092` | `1i` | `RACS/EMU` | `NO_ARXIV_JSON_LOG` | `RNAAS #5` | Cand. GRG; core peak 9.85" off aperture center |
-| 3 | `B4_3 J043956-1122` | `Phase5_B4` | `0.508±0.088` | `D22(=MQ0.50)` | `1.462-1.762 (1σ D22) / 1.615 (MQ)` | `1i` | `EMU SB75089` | `HTTP_429_UNRETRIED` | `NED=1,arX=HTTP_429 (unretried in JSON)` | #1 z_spec high-priority follow-up candidate; Unbroken 1i cocoon even at 5σ; no apparent opt/IR counterpart on L1/L2; wide 12' cutout re-centered (29.5"->2.0") & edge-free (rms=39.0uJy; uncapped anc 3s=292.9"/1.858 Mpc D22) |
+| 1 | `J034021.6-311352` | `Phase4_v2` | `0.336±0.027` | `Duncan22` | `0.885-0.907` | `1i` | `EMU` | `OK_LOGGED` | `RNAAS #3` | X-shaped GRG (wing 159.7") |
+| 2 | `J003132.1-201021` | `Phase4_v2` | `0.694±0.065` | `SDSS DR16 (z_phot=0.6936±0.0647)` | `0.867-1.092` | `1i` | `RACS/EMU` | `OK_LOGGED` | `RNAAS #5` | Cand. GRG; core peak 9.85" off aperture center |
+| 3 | `B4_3 J043956-1122` | `Phase5_B4` | `0.508±0.088` | `D22(=MQ0.50)` | `1.462-1.762 (1σ D22) / 1.615 (MQ)` | `1i` | `EMU SB75089` | `OK_LOGGED` | `NED=1,arX=0 (retried 2026-12-21 HTTP 200)` | #1 z_spec high-priority follow-up candidate; Unbroken 1i cocoon even at 5σ; no apparent opt/IR counterpart on L1/L2; wide 12' cutout re-centered (29.5"->2.0") & edge-free (rms=39.0uJy; uncapped anc 3s=292.9"/1.858 Mpc D22) |
 | 4 | `B4_4 J053301-0912` | `Phase5_B4` | `0.300` | `MQ_PHOT` | `1.336-1.353` | `2i` | `EMU SB73185` | `OK_LOGGED` | `NED=1,arX=0 (retried OK)` | #2 z_spec high-priority follow-up candidate; Unclipped 6.5' EMU SB73185 2i FR-II; 61σ core, bright N jet, no apparent opt/IR counterpart on L1/L2; uses B4_4R cutout in b5 |
 | 5 | `B4_5 J022133-1357` | `Phase5_B4` | `1.396±0.289` | `D22(=MQ1.30)` | `1.099-1.135 (1σ D22) / 1.124 (MQ)` | `1i` | `FLASH SB45835` | `OK_LOGGED` | `NED=2,arX=0 (retried OK)` | 1i (3σ) / 2i (5σ) well-resolved FR-II; Gaia R2 z=1.480; no apparent opt/IR counterpart on L1/L2 |
 | 6 | `B4_6R J015516-1448` | `Phase5_B5` | `1.800` | `MQ_PHOT` | `0.997-1.012` | `3i` | `RACS-mid SB75519` | `OK_LOGGED` | `VizGRG=0` | RACS-mid SB75519 (replaces all-NaN FLASH SB63397); symmetric N-S FR-II triple, 29σ core, -3.6σ, no apparent opt/IR counterpart on L1/L2 |
