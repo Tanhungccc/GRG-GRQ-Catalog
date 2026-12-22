@@ -1,6 +1,6 @@
 # Supplementary EMU search with DESI DR1 redshifts
 
-The seven sources are candidates and are not part of the 42-system catalogue. The rate of chance alignments among them has not been measured.
+The seven sources are candidates and are not part of the 38-system catalogue. The rate of chance alignments among them has not been measured.
 
 Code and inputs for the supplementary sample (Table 8, Figure 11, and Sections 2.6, 4, and 5.1 of the paper).
 

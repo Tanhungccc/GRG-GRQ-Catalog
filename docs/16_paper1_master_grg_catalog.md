@@ -1,7 +1,7 @@
-# Paper #1 Master GRG/GRQ Catalog — v2.3.1 (Working Draft)
+# Paper #1 Master GRG/GRQ Catalog — v2.4.0 (Working Draft)
 
-- **Active sample:** **42** candidate GRG/GRQ systems = **29 `z_spec`** (Table 1) + **13 `z_phot`** (Table 2).
-- **Evidence Tiers (ordinal alongside `z_type`):** **Tier A = 19** (all `z_spec`, 9/19 direct DESI DR1 `ZWARN=0`, 16/19 ≥1.0 Mpc), **Tier B = 17** (`6 z_spec`, `11 z_phot`), **Tier C = 6** (`4 z_spec`: `#1`, `M12`, `B3_4`, `B3_11`; `2 z_phot`: `B7A_17`, `B7A_07`).
+- **Active sample:** **38** candidate GRG/GRQ systems = **25 `z_spec`** (Table 1) + **13 `z_phot`** (Table 2). The 42 systems first selected included `#1`, `#29`, `M12`, and `B5C_02`, excluded on 2026-12-22 because a lobe has its own host (`excluded_lobe_hosts.csv`). Notes below written before that date keep the 42-system sample.
+- **Evidence Tiers (ordinal alongside `z_type`):** **Tier A = 10** (all `z_spec`, 4/10 direct DESI DR1 `ZWARN=0`, 9/10 ≥1.0 Mpc), **Tier B = 23** (`12 z_spec`, `11 z_phot`), **Tier C = 5** (`3 z_spec`: `B3_4`, `B3_11`, `B5C_01`; `2 z_phot`: `B7A_17`, `B7A_07`).
 - **Known systems recovered (not counted):** `B4_7` (Villarreal Hernández & Andernach 2018) and `B4_3` (Zhelenkova & Khoruzhenko 2026).
 - **Demoted:** `B7A_04 J234413-1117` -> `CANDIDATE_HOLD_INTERLOPER` (three compact `VLASS` components with nonzero `DCMaj` `3.17"/0.85"/1.73"` coinciding with distinct `Duncan2022` galaxies at `0.170"/0.171"/0.340"`; 31.9% NaN pixels).
 - **Promoted:** `B7A_01 J223259-0200` -> Table 1 `z_spec = 1.72020 ± 0.00039` (DESI DR1 `main/dark hp=18678`, `ZWARN=0`, `Δχ²=8,361.4`, 4 broad lines).

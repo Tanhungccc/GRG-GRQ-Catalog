@@ -55,10 +55,28 @@ def main():
     t1 = read_csv(root / "table1_zspec_grgs.csv")
     t2 = read_csv(root / "table2_zphot_candidates.csv")
     active = t1 + t2
-    check("active totals [T1, T2, total]", [m1["table1_n_zspec"], m1["table2_n_zphot"], m1["total_active_candidates"]], [29, 13, 42])
-    check("CSV row counts [T1, T2]", [len(t1), len(t2)], [29, 13])
+    check("active totals [T1, T2, total]", [m1["table1_n_zspec"], m1["table2_n_zphot"], m1["total_active_candidates"]], [25, 13, 38])
+    check("CSV row counts [T1, T2]", [len(t1), len(t2)], [25, 13])
     check("tier counts", m1["tier_counts"], dict(collections.Counter(r["evidence_tier"] for r in active)))
     check("table1_by_batch", m1["table1_by_batch"], dict(collections.Counter(r["batch"] for r in t1)))
+
+    # Systems excluded because a lobe has its own host
+    ex = sorted(r["name"] for r in read_csv(root / "excluded_lobe_hosts.csv"))
+    check("Excluded after lobe-host check", [n.split()[0] for n in ex], ["#1", "#29", "B5C_02", "M12"])
+    check("Excluded systems (JSON)", sorted(r["name"] for r in m1["excluded_lobe_hosts"]), ex)
+    check("Excluded systems not among candidates", [r["name"] for r in active if r["name"] in ex], [])
+    check("Excluded systems in ledger", sorted(r["name"] for r in read_csv(root / "holds_rejects_ledger.csv") if r["status"] == "EXCLUDED_SEPARATE_LOBE_HOST"), ex)
+    lh = read_csv(root / "lobe_host_check.csv")
+    check("Lobe-host check covers candidates and excluded systems", sorted(set(r["name"] for r in lh)), sorted([r["name"] for r in active] + ex))
+    check("Lobe-host check flags inside published sizes", sorted(set(r["name"].split()[0] for r in lh if r["separate_host_at_peak"] == "1" and r["in_published_size"] == "1")), ["#1", "#12", "#29", "B3_4", "B5C_01", "B5C_02", "M12"])
+
+    tcr = read_csv(root / "tier_criteria.csv")
+    check("Tier criteria cover the candidates", {r["name"]: r["evidence_tier"] for r in tcr}, {r["name"]: r["evidence_tier"] for r in active})
+    check("Tier A systems failing a criterion", [r["name"] for r in tcr if r["evidence_tier"] == "A" and "0" in (r["c1_z_spec"], r["c2_size"], r["c3_lobe_component"], r["c4_no_separate_host"])], [])
+    check("Sizes >= 1 Mpc [5 sigma, minus beam]", [sum(float(r[k]) >= 1 for r in tcr) for k in ("d_5s_mpc", "d_5s_minus_beam_mpc")], [28, 24])
+    check("3-sigma island counts", sum(r["isl"] == "3i" for r in active), 13)
+    isl3 = {r["source_name"]: r["n_isl_3s"] for r in read_csv(root / "measurements_by_fits.csv") if r["role"] == "primary" and r["n_isl_3s"] and r["catalog_status"].startswith("active")}
+    check("Island column equals 3-sigma count", [r["name"] for r in active if r["name"] in isl3 and r["isl"] != isl3[r["name"]] + "i"], [])
 
     # 3. CITATION.cff version parity
     cff = (root / "CITATION.cff").read_text(encoding="utf-8").splitlines()
@@ -77,7 +95,7 @@ def main():
             )
             if abs(sep - float(r["host_sep_arcsec"])) < 0.002:
                 sep_ok += 1
-    check("Table 1 unified host_sep_arcsec", sep_ok, 29)
+    check("Table 1 unified host_sep_arcsec", sep_ok, 25)
 
     # 5. Table 2 Milliquas 0.1-step rounding check
     mq_no_err = [r for r in t2 if "±" not in r["z"]]
@@ -128,7 +146,7 @@ def main():
     for fn in ("tiers_h1_h4_matrix.csv", "p_dproj_sensitivity.csv"):
         check(f"{fn} names", sorted(r["name"] for r in read_csv(root / fn)), sorted(names))
 
-    # Supplementary sample (separate from the 42 candidates)
+    # Supplementary sample (separate from the 38 candidates)
     sup = root / "supplementary_sample"
     if not sup.is_dir():
         sup = root / "scripts" / "wide_search"
@@ -155,7 +173,7 @@ def main():
                 d3_calc = float(l3) * scale
                 p18_max_diff = max(p18_max_diff, abs(d5_calc - float(r["d_5s_mpc"])), abs(d3_calc - float(r["d_3s_mpc"])))
                 p18_checked += 1
-        check("Planck18 LAS->D rows checked", p18_checked, 37)
+        check("Planck18 LAS->D rows checked", p18_checked, 33)
         check("Planck18 max |diff| <= 0.001 Mpc", p18_max_diff <= 0.001, True)
     except ImportError:
         print("SKIP | Planck18 LAS->D check (astropy not installed)")

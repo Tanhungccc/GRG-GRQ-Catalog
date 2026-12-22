@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw all ten figures of the paper.
+"""Draw Figures 1-10 and 12 of the paper (Figure 11: wide_search/make_desi_sample.py).
 
 Every figure is checked before it is saved: the script stops if a legend or
 label covers a data point, line or contour.
@@ -265,9 +265,10 @@ warnings.simplefilter("ignore", FITSFixedWarning)
 panels = (("B7A_04_wide", "B7A_04 wide (5.5'×5.5', ASKAP east=NaN)", ((356.05494, -11.29818, "Core", "#ffeb3b", 14, 0), (356.038871, -11.310094, "P1", "#ff7043", 12, 0), (356.075121, -11.275615, "P2", "#ff7043", 12, 0))),
           ("B7A_04_P1", 'B7A_04 P1 (45"×45") — AllWISE/D22 z=0.66', ()), ("B7A_04_P2", 'B7A_04 P2 (45"×45") — AllWISE/D22 z=1.03', ()),
           ("B3_4_L1", 'B3_4 L1 (45"×45") — W1-W2=+1.35, zph=1.15', ()), ("num13_L1", '#13 L1 (45"×45") — W1-W2=+0.88, zph=0.42', ()),
-          ("num29_pair", '#29 core vs OUT20 (48"×48")', ((329.81545, -2.19004, "Catalogue core", "#ffeb3b", 0, -48), (329.81925, -2.18978, "OUT20", "#ff7043", -36, -28))))
-fig, axes = plt.subplots(2, 3, figsize=(13.2, 8.8))
-for ax, (tag, title, marks) in zip(axes.flat, panels):
+          ("B5C_01_S", 'B5C_01 south lobe (60"×60") — zph=1.28', ((34.594721, -8.342586, "FIRST", "#ff7043", 14, -16),)))
+
+
+def overlay(ax, tag, title, marks):
     pic = np.asarray(Image.open(REPO / f"data/figure_inputs/{tag}_ls-dr10.jpg"))[::-1]
     with fits.open(REPO / f"data/figure_inputs/{tag}_vlass1.2.fits") as f:
         d, w = np.squeeze(f[0].data).astype(float), WCS(f[0].header).celestial
@@ -282,14 +283,44 @@ for ax, (tag, title, marks) in zip(axes.flat, panels):
     ax.plot(nx / 2, ny / 2, "+", color="#ffeb3b", ms=12, mew=1.2)
     for ra, dec, lab, col, dx, dy in marks:
         x, y = w.world_to_pixel_values(ra, dec)
-        ax.plot(x, y, "x", color=col, ms=9, mew=1.1)
+        ring = lab == "FIRST"  # an open ring keeps the faint source visible
+        ax.plot(x, y, "o" if ring else "x", color=col, mfc="none", ms=17 if ring else 9, mew=1.1)
         ax.annotate(lab, (x, y), (dx, dy), textcoords="offset points", color=col, fontsize=8.5, va="center",
                     ha="left" if dx else "center", path_effects=[pe.withStroke(linewidth=2, foreground="black")])
     ax.set_title(f"{title}\nVLASS peak={np.nanmax(snr):.1f}σ (RMS={mad * 1e6:.0f} µJy/bm)", fontsize=9)
     ax.set(xticks=[], yticks=[])
+
+
+fig, axes = plt.subplots(2, 3, figsize=(13.2, 8.8))
+for ax, q in zip(axes.flat, panels):
+    overlay(ax, *q)
 fig.suptitle("LS-DR10 Optical + VLASS 1.2 (3 GHz) Contours [4, 8, 16, 32, 64σ]", fontsize=12, y=0.98)
 fig.tight_layout(rect=[0, 0, 1, 0.95])
 save(fig, "fig10_b7a04_b34_overlays.png", dpi=150)
+
+# Figure 12: systems excluded because a lobe has its own host
+excluded = read("excluded_lobe_hosts.csv")
+panels = (("num1_wide", "#1", "b1/cutout-2381914-imagecube-397312.fits"), ("num1_SE", '#1 southeastern peak (60"×60") — zph=1.55', ()), ("num1_NW", '#1 northwestern peak (60"×60") — zph=1.34', ()),
+          ("num29_wide", "#29", "b1/cutout-2381925-imagecube-175047.fits"), ("num29_N", '#29 northern peak (60"×60") — DESI z=0.3714', ()), ("B5C_02_S", 'B5C_02 southern peak (60"×60") — zph=0.89', ()))
+fig, axes = plt.subplots(2, 3, figsize=(13.2, 8.8))
+for ax, (tag, title, extra) in zip(axes.flat, panels):
+    if not isinstance(extra, str):
+        overlay(ax, tag, title, extra)
+        continue
+    row = next(q for q in excluded if q["name"].startswith(title + " "))
+    ra, dec, rms = float(row["host_ra_deg"]), float(row["host_dec_deg"]), float(row["rms_uJy"]) * 1e-6
+    with fits.open(REPO / "data/casda_fits" / extra) as f:
+        d, w = np.squeeze(f[0].data).astype(float), WCS(f[0].header).celestial
+    iy, ix = np.indices(d.shape)
+    al, de = w.pixel_to_world_values(ix, iy)
+    ax.imshow(np.asarray(Image.open(REPO / f"data/figure_inputs/{tag}_ls-dr10.jpg")), extent=[200, -200, -200, 200])
+    ax.contour((al - ra) * np.cos(np.radians(dec)) * 3600, (de - dec) * 3600, d / rms, levels=[3, 5, 10, 20, 40, 80, 160, 320], colors="#ffeb3b", linewidths=0.8)
+    ax.plot(0, 0, "+", color="#ff4081", ms=12, mew=1.5)
+    ax.set(xlim=(190, -190), ylim=(-190, 190), xticks=[], yticks=[])
+    ax.set_title(f"{title} wide (380″×380″), host z={row['z']}\nEMU contours, RMS={rms * 1e6:.0f} µJy/bm", fontsize=9)
+fig.suptitle("LS-DR10 Optical; yellow: EMU [3, 5, 10, 20, ... 320σ]; cyan: VLASS 1.2 [4, 8, 16, 32, 64σ]", fontsize=12, y=0.98)
+fig.tight_layout(rect=[0, 0, 1, 0.95])
+save(fig, "fig12_excluded_lobes.png", dpi=150)
 
 # Figure 4: effect of the mask definition
 fig, axes = plt.subplots(3, 3, figsize=(10.26, 9.54), gridspec_kw=dict(hspace=0.3, wspace=0.12))
@@ -356,7 +387,7 @@ for key, labels, cutout, name in (("B3_11", ("E", "W", "out"), "b3/cutout-238206
     rms = float(next(q for q in read("measurements_by_fits.csv") if q["source_name"].startswith(key + " "))["rms_uJy"])
     fig, axes = plt.subplots(3, 4, figsize=(11.3, 8.95))
     fig.subplots_adjust(left=0.065, right=0.98, top=0.888, bottom=0.093, wspace=0.08, hspace=0.11)
-    title = next(q["name"] for q in t1 if q["name"].startswith(key + " ")).split()[1]
+    title = next(q["name"] for q in t1 + excluded if q["name"].startswith(key + " ")).split()[1]
     fig.text(0.064, 0.961, f"{key}   /   {title}", fontsize=17, weight="bold", color="#103557")
     fig.text(0.064, 0.932, "Matched sky positions    •    East to the left, north up    •    Offsets in arcsec", fontsize=10, color="#40586b")
     for i, lab in enumerate(labels):
