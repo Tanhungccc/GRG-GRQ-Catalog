@@ -1,0 +1,266 @@
+{
+  "script": "scripts/reproduce_track_c_rings.py",
+  "seed": 20261224,
+  "edge_rule": "area",
+  "edge_rule_definition": "inside the same bounding box and margin, and at least half the median EMU component count within 10 arcmin",
+  "real_counts": {
+    "60-120": 93,
+    "120-180": 60,
+    "180-300": 343,
+    "300-480": 804
+  },
+  "real_n_cores": 23060,
+  "real_n_groups_ge2_lobes": 10982,
+  "real_mean_lobes_per_core": 1.7546,
+  "rings": {
+    "5-10": {
+      "ring_arcmin": [
+        5,
+        10
+      ],
+      "n_mc": 300,
+      "mean_unshifted_excluded": 477.37,
+      "max_unshifted_excluded": 504,
+      "mean_n_groups": 10634.5,
+      "mean_lobes_per_core": 1.7276,
+      "total_null_mean": 1153.95,
+      "total_null_std": 32.86,
+      "bins": {
+        "60-120": {
+          "real": 93,
+          "null_mean": 13.19,
+          "null_std": 3.53,
+          "ratio": 7.053,
+          "p_emp_one_sided": 0.00332,
+          "z_score": 22.62
+        },
+        "120-180": {
+          "real": 60,
+          "null_mean": 43.03,
+          "null_std": 6.7,
+          "ratio": 1.394,
+          "p_emp_one_sided": 0.01661,
+          "z_score": 2.53
+        },
+        "180-300": {
+          "real": 343,
+          "null_mean": 318.44,
+          "null_std": 16.87,
+          "ratio": 1.077,
+          "p_emp_one_sided": 0.08306,
+          "z_score": 1.46
+        },
+        "300-480": {
+          "real": 804,
+          "null_mean": 779.29,
+          "null_std": 28.38,
+          "ratio": 1.032,
+          "p_emp_one_sided": 0.18937,
+          "z_score": 0.87
+        }
+      }
+    },
+    "10-20": {
+      "ring_arcmin": [
+        10,
+        20
+      ],
+      "n_mc": 300,
+      "mean_unshifted_excluded": 243.3,
+      "max_unshifted_excluded": 267,
+      "mean_n_groups": 10810.8,
+      "mean_lobes_per_core": 1.7406,
+      "total_null_mean": 1175.28,
+      "total_null_std": 32.53,
+      "bins": {
+        "60-120": {
+          "real": 93,
+          "null_mean": 14.42,
+          "null_std": 3.68,
+          "ratio": 6.448,
+          "p_emp_one_sided": 0.00332,
+          "z_score": 21.38
+        },
+        "120-180": {
+          "real": 60,
+          "null_mean": 44.5,
+          "null_std": 6.7,
+          "ratio": 1.348,
+          "p_emp_one_sided": 0.01661,
+          "z_score": 2.31
+        },
+        "180-300": {
+          "real": 343,
+          "null_mean": 325.94,
+          "null_std": 17.7,
+          "ratio": 1.052,
+          "p_emp_one_sided": 0.16944,
+          "z_score": 0.96
+        },
+        "300-480": {
+          "real": 804,
+          "null_mean": 790.41,
+          "null_std": 28.42,
+          "ratio": 1.017,
+          "p_emp_one_sided": 0.31894,
+          "z_score": 0.48
+        }
+      }
+    },
+    "20-30": {
+      "ring_arcmin": [
+        20,
+        30
+      ],
+      "n_mc": 300,
+      "mean_unshifted_excluded": 111.87,
+      "max_unshifted_excluded": 128,
+      "mean_n_groups": 10811.1,
+      "mean_lobes_per_core": 1.7313,
+      "total_null_mean": 1174.08,
+      "total_null_std": 32.53,
+      "bins": {
+        "60-120": {
+          "real": 93,
+          "null_mean": 13.35,
+          "null_std": 3.36,
+          "ratio": 6.968,
+          "p_emp_one_sided": 0.00332,
+          "z_score": 23.68
+        },
+        "120-180": {
+          "real": 60,
+          "null_mean": 44.29,
+          "null_std": 6.57,
+          "ratio": 1.355,
+          "p_emp_one_sided": 0.01993,
+          "z_score": 2.39
+        },
+        "180-300": {
+          "real": 343,
+          "null_mean": 325.9,
+          "null_std": 18.65,
+          "ratio": 1.052,
+          "p_emp_one_sided": 0.17276,
+          "z_score": 0.92
+        },
+        "300-480": {
+          "real": 804,
+          "null_mean": 790.54,
+          "null_std": 27.48,
+          "ratio": 1.017,
+          "p_emp_one_sided": 0.29236,
+          "z_score": 0.49
+        }
+      }
+    }
+  },
+  "calibration_ring_10-30": {
+    "ring_arcmin": [
+      10,
+      30
+    ],
+    "n_mc": 300,
+    "mean_unshifted_excluded": 127.9,
+    "max_unshifted_excluded": 160,
+    "mean_n_groups": 10838.1,
+    "mean_lobes_per_core": 1.7363,
+    "total_null_mean": 1180.58,
+    "total_null_std": 31.82,
+    "bins": {
+      "60-120": {
+        "real": 93,
+        "null_mean": 13.54,
+        "null_std": 3.68,
+        "ratio": 6.87,
+        "p_emp_one_sided": 0.00332,
+        "z_score": 21.58
+      },
+      "120-180": {
+        "real": 60,
+        "null_mean": 44.74,
+        "null_std": 6.75,
+        "ratio": 1.341,
+        "p_emp_one_sided": 0.02326,
+        "z_score": 2.26
+      },
+      "180-300": {
+        "real": 343,
+        "null_mean": 325.17,
+        "null_std": 17.73,
+        "ratio": 1.055,
+        "p_emp_one_sided": 0.15282,
+        "z_score": 1.01
+      },
+      "300-480": {
+        "real": 804,
+        "null_mean": 797.14,
+        "null_std": 26.49,
+        "ratio": 1.009,
+        "p_emp_one_sided": 0.4186,
+        "z_score": 0.26
+      }
+    }
+  },
+  "leave_one_sbid_out_and_bootstrap_60_120": {
+    "null_ring": "10-20",
+    "n_sbids": 79,
+    "n_sbids_with_ge1_real_60_120": 39,
+    "max_real_60_120_in_single_sbid": 6,
+    "min_leave_one_out_ratio": 6.228,
+    "min_leave_one_out_sbid": 85722,
+    "max_leave_one_out_ratio": 6.583,
+    "max_leave_one_out_sbid": 90028,
+    "top5_contributing_sbids_columns": [
+      "sbid",
+      "real",
+      "null_mean",
+      "ratio_without_sbid"
+    ],
+    "top5_contributing_sbids": [
+      [
+        64929,
+        6,
+        0.757,
+        6.366
+      ],
+      [
+        85722,
+        6,
+        0.453,
+        6.228
+      ],
+      [
+        59253,
+        5,
+        0.437,
+        6.292
+      ],
+      [
+        62559,
+        5,
+        0.467,
+        6.305
+      ],
+      [
+        62507,
+        4,
+        0.507,
+        6.395
+      ]
+    ],
+    "bootstrap_n": 2000,
+    "bootstrap_ratio_median": 6.473,
+    "bootstrap_ratio_ci95": [
+      5.34,
+      7.702
+    ],
+    "bootstrap_diff_median": 78.47,
+    "bootstrap_diff_ci95": [
+      53.885,
+      105.057
+    ],
+    "bootstrap_p_ratio_le_1": 0.0
+  },
+  "runtime_sec": 114.5
+}

@@ -2640,7 +2640,7 @@
       "file": "",
       "note": "X-shaped GRG (wing 159.7\") | v2.0: Core edge-hugger RESOLVED — CAT_CORE matches AllWISE 0.001\" + D22 0.045\" (0.336±0.027). OUT20 (19.5\") is inner lobe.",
       "arxiv_retry_utc": "2026-12-21T11:16:41Z",
-      "prior_morphology_ref": "Bhukta, Pal & Mondal (2022), MNRAS 512, 4308, DOI:10.1093/mnras/stac447, arXiv:2006.07219, Table 1 row 10a ([BPM2022] J0340-3113 at 2.087\"; X-shaped candidate 188.2\"/126.5\", z and D blank).",
+      "prior_morphology_ref": "Bhukta, Pal & Mondal (2022), MNRAS 512, 4308, DOI:10.1093/mnras/stac447, arXiv:2006.07219, Table 1 row 10a ([BPM2022] J0340-3113 at 2.087\"; X-shaped candidate 188.2\"/126.5\", z and D blank). Lao et al. (2026), ApJS 286, 14, DOI:10.3847/1538-4365/ae96ae, Table 1: J0340-3113 at 0.1\" (giant radio source candidate from TGSS, z=0.347 photometric, 2.93', 0.89 Mpc).",
       "simbad_offline_z_note": "",
       "radio_ra_deg": "55.089981",
       "radio_dec_deg": "-31.230444",
@@ -2671,7 +2671,7 @@
       "selection_scope": "phase4_v2_native",
       "mask_id": "phase4_v2_native_composite",
       "association_flag": "PROVISIONAL_CANDIDATE",
-      "sensitivity_flags": "Z_PHOT_PROVISIONAL;NEAR_SIZE_THRESHOLD;PRIOR_XSHAPED_CANDIDATE_BPM2022",
+      "sensitivity_flags": "Z_PHOT_PROVISIONAL;NEAR_SIZE_THRESHOLD;PRIOR_XSHAPED_CANDIDATE_BPM2022;PRIOR_CANDIDATE_LAO2026",
       "measurement_provenance": "phase4_v2_composite",
       "ned_n120": "64",
       "ned_z_object": "",
@@ -2886,7 +2886,7 @@
       "file": "cutout-2382083-imagecube-126731.fits",
       "note": "1i (3σ) / 2i (5σ) well-resolved FR-II; no apparent opt/IR counterpart on L1/L2. LAS 127.7\"-130.7\" with z_phot=1.396±0.289 (Planck18): central z gives 1.105-1.131 Mpc; listed 1.099-1.135 Mpc holds LAS at 3σ across z±1σ; full combined [LAS x 1σ z] envelope is 1.074-1.136 Mpc (min at z=1.107, 127.7\"; max near D_A peak z≈1.592, 130.7\"; sensitivity range, not 68% CI). VII/294/catalog entry Gaia 5146964047316916224 (0.642\") lists z=1.480 (rz=GAIA3).",
       "arxiv_retry_utc": "",
-      "prior_morphology_ref": "",
+      "prior_morphology_ref": "Lao et al. (2026), ApJS 286, 14, DOI:10.3847/1538-4365/ae96ae, Table 1: J0221-1357 at 0.5\" (giant radio source candidate from TGSS, z=1.384 photometric, 2.35', 1.22 Mpc).",
       "simbad_offline_z_note": "Gaia DR3 5146964047316916224 (0.64\") lists z=1.4847 (2022yCat.1356....0G, qual=D, s) vs z_phot=1.396±0.289.",
       "radio_ra_deg": "35.38905",
       "radio_dec_deg": "-13.95778",
@@ -2917,7 +2917,7 @@
       "selection_scope": "corridor_near_anchor_s_proj",
       "mask_id": "std_8conn_raw_B4",
       "association_flag": "PROVISIONAL_CANDIDATE",
-      "sensitivity_flags": "Z_PHOT_PROVISIONAL;MQ_V72_PROVENANCE",
+      "sensitivity_flags": "Z_PHOT_PROVISIONAL;MQ_V72_PROVENANCE;PRIOR_CANDIDATE_LAO2026",
       "measurement_provenance": "casda_p5_b4_measurements.json (LAS) + Planck18 at MQ z=1.300 (D22 z=1.396 yields 1.105-1.131 Mpc)",
       "ned_n120": "66",
       "ned_z_object": "",
@@ -2968,7 +2968,7 @@
       "file": "cutout-2382104-imagecube-569631.fits",
       "note": "RACS-mid SB75519 (replaces all-NaN FLASH SB63397); symmetric N-S FR-II triple, 29σ core, -3.6σ, no apparent opt/IR counterpart on L1/L2",
       "arxiv_retry_utc": "",
-      "prior_morphology_ref": "",
+      "prior_morphology_ref": "Lao et al. (2026), ApJS 286, 14, DOI:10.3847/1538-4365/ae96ae, Table 1: J0155-1448 at 0.6\" (giant radio source candidate from TGSS, z=1.555 photometric, 2.83', 1.48 Mpc).",
       "simbad_offline_z_note": "",
       "radio_ra_deg": "28.81747",
       "radio_dec_deg": "-14.802",
@@ -2999,7 +2999,7 @@
       "selection_scope": "corridor_8conn_raw",
       "mask_id": "std_8conn_raw_B5",
       "association_flag": "PROVISIONAL_CANDIDATE",
-      "sensitivity_flags": "Z_PHOT_PROVISIONAL;NO_INDIV_SIGMA_Z;MQ_V72_PROVENANCE",
+      "sensitivity_flags": "Z_PHOT_PROVISIONAL;NO_INDIV_SIGMA_Z;MQ_V72_PROVENANCE;PRIOR_CANDIDATE_LAO2026",
       "measurement_provenance": "casda_p5_b5_measurements.json",
       "ned_n120": "62",
       "ned_z_object": "",
@@ -3378,7 +3378,7 @@
       "file": "cutout-2415558-imagecube-658836.fits",
       "note": "1i unbroken FR-II, 537.2σ core, no apparent DR10/unWISE counterpart",
       "arxiv_retry_utc": "",
-      "prior_morphology_ref": "",
+      "prior_morphology_ref": "Lao et al. (2026), ApJS 286, 14, DOI:10.3847/1538-4365/ae96ae, Table 1: J0253-1200 at 0.2\" (giant radio source candidate from TGSS, z=1.042 photometric, 3.1', 1.55 Mpc).",
       "simbad_offline_z_note": "",
       "radio_ra_deg": "43.34867",
       "radio_dec_deg": "-12.00772",
@@ -3409,7 +3409,7 @@
       "selection_scope": "fullframe_4conn_medsub",
       "mask_id": "std_4conn_median_subtracted_B7",
       "association_flag": "PROVISIONAL_CANDIDATE",
-      "sensitivity_flags": "Z_PHOT_PROVISIONAL;NO_INDIV_SIGMA_Z;VLASS_4OF4_PASS_SOUTH_OPT_NEIGHBOURS;MQ_V72_PROVENANCE",
+      "sensitivity_flags": "Z_PHOT_PROVISIONAL;NO_INDIV_SIGMA_Z;VLASS_4OF4_PASS_SOUTH_OPT_NEIGHBOURS;MQ_V72_PROVENANCE;PRIOR_CANDIDATE_LAO2026",
       "measurement_provenance": "casda_p5_b7_measurements.json",
       "ned_n120": "58",
       "ned_z_object": "",
@@ -3624,7 +3624,7 @@
       "file": "cutout-2415573-imagecube-562785.fits",
       "note": "1i unbroken twin-plume giant (verify waist host), no apparent DR10/unWISE counterpart | v2.0: Core edge-hugger RESOLVED — CAT_CORE matches VLASS 0.014\" (6.9-7.6sig), Gaia 0.192\", AllWISE 0.262\" (W1-W2=+0.92). OUT20 (14.0\") is inner jet/plume (4.0sig @6.3\" in VLASS).",
       "arxiv_retry_utc": "",
-      "prior_morphology_ref": "",
+      "prior_morphology_ref": "Lao et al. (2026), ApJS 286, 14, DOI:10.3847/1538-4365/ae96ae, Table 1: J0525-1339 at 40.2\" (giant radio source candidate from TGSS, z=0.315 photometric, 5.78', 1.66 Mpc). Same radio source; the host listed there is Gaia DR3 at 81.444597 -13.655388 with parallax 1.067+/-0.020 mas, a Galactic star, not the core adopted here.",
       "simbad_offline_z_note": "",
       "radio_ra_deg": "81.44314",
       "radio_dec_deg": "-13.66647",
@@ -3655,7 +3655,7 @@
       "selection_scope": "fullframe_4conn_medsub",
       "mask_id": "std_4conn_median_subtracted_B7",
       "association_flag": "PROVISIONAL_CANDIDATE",
-      "sensitivity_flags": "Z_PHOT_PROVISIONAL;NO_INDIV_SIGMA_Z;MQ_V72_PROVENANCE",
+      "sensitivity_flags": "Z_PHOT_PROVISIONAL;NO_INDIV_SIGMA_Z;MQ_V72_PROVENANCE;PRIOR_CANDIDATE_LAO2026",
       "measurement_provenance": "casda_p5_b7_measurements.json",
       "ned_n120": "70",
       "ned_z_object": "",
@@ -4255,7 +4255,7 @@
       "file": "cutout-2415962-imagecube-511856.fits",
       "note": "D22 z=0.508±0.088 -> 1.625-1.629 Mpc (LAS 256.23-256.74\"); MQ z=0.500 -> 1.612-1.615 Mpc (note: edge4_wide_remeasure.json lists z_ref=0.508 while stored corridor values match MQ z=0.500; Table 2 range 1.462-1.762 Mpc spans combined 1σ D22 + LAS bounds). Unbroken 1i cocoon; #1 z_spec follow-up target.",
       "arxiv_retry_utc": "2026-12-21T11:16:49Z",
-      "prior_morphology_ref": "Proctor (2016), ApJS 224, 18, DOI:10.3847/0067-0049/224/2/18, VizieR J/ApJS/224/18: NVGRC J043956.9-112205 at 11.2\" (giant radio source candidate, NVSS diameter 5.5'). Confirmed as a giant radio source by Zhelenkova & Khoruzhenko (2026, STP 12(2), 89; https://www.sao.ru/hq/zhe/ProctorGRSres.txt): host 04:39:56.21 -11:22:04.0, z_phot=0.508, 1.94 Mpc (NVSS) / 1.48 Mpc (VLASS).",
+      "prior_morphology_ref": "Proctor (2016), ApJS 224, 18, DOI:10.3847/0067-0049/224/2/18, VizieR J/ApJS/224/18: NVGRC J043956.9-112205 at 11.2\" (giant radio source candidate, NVSS diameter 5.5'). Confirmed as a giant radio source by Zhelenkova & Khoruzhenko (2026, STP 12(2), 89; https://www.sao.ru/hq/zhe/ProctorGRSres.txt): host 04:39:56.21 -11:22:04.0, z_phot=0.508, 1.94 Mpc (NVSS) / 1.48 Mpc (VLASS). Lao et al. (2026), ApJS 286, 14, DOI:10.3847/1538-4365/ae96ae, Table 1: J0439-1122 at 0.4\" (giant radio source candidate from TGSS, z=0.592 photometric, 4.55', 1.87 Mpc).",
       "simbad_offline_z_note": "",
       "radio_ra_deg": "69.98427",
       "radio_dec_deg": "-11.36771",
@@ -4286,7 +4286,7 @@
       "selection_scope": "corridor_wide_8conn_raw",
       "mask_id": "wide_8conn_core_B4",
       "association_flag": "PROVISIONAL_CANDIDATE",
-      "sensitivity_flags": "Z_PHOT_PROVISIONAL;D22_FCLEAN0_FQUAL0;MQ_V72_PROVENANCE;PRIOR_CANDIDATE_NVGRC2016;PUBLISHED_GRG_ZK2026",
+      "sensitivity_flags": "Z_PHOT_PROVISIONAL;D22_FCLEAN0_FQUAL0;MQ_V72_PROVENANCE;PRIOR_CANDIDATE_NVGRC2016;PUBLISHED_GRG_ZK2026;PRIOR_CANDIDATE_LAO2026",
       "measurement_provenance": "edge4_remeasure.json['new'] (LAS) + Planck18 at MQ z=0.500 (D22 z=0.508 yields 1.625-1.629 Mpc)",
       "ned_n120": "76",
       "ned_z_object": "",
@@ -4320,7 +4320,7 @@
       "primary_obs_ids": "FITS:cutout-2415962-imagecube-511856.fits | ASKAP:EMU SB75089 | MQ72_z=0.500 | D22_z=0.508±0.088",
       "h1_h4_summary": "H1 with z-uncert",
       "status": "PRIOR_GRG",
-      "prior_ref": "Proctor (2016), ApJS 224, 18, DOI:10.3847/0067-0049/224/2/18, VizieR J/ApJS/224/18: NVGRC J043956.9-112205 at 11.2\" (giant radio source candidate, NVSS diameter 5.5'). Confirmed as a giant radio source by Zhelenkova & Khoruzhenko (2026, STP 12(2), 89; https://www.sao.ru/hq/zhe/ProctorGRSres.txt): host 04:39:56.21 -11:22:04.0, z_phot=0.508, 1.94 Mpc (NVSS) / 1.48 Mpc (VLASS)."
+      "prior_ref": "Proctor (2016), ApJS 224, 18, DOI:10.3847/0067-0049/224/2/18, VizieR J/ApJS/224/18: NVGRC J043956.9-112205 at 11.2\" (giant radio source candidate, NVSS diameter 5.5'). Confirmed as a giant radio source by Zhelenkova & Khoruzhenko (2026, STP 12(2), 89; https://www.sao.ru/hq/zhe/ProctorGRSres.txt): host 04:39:56.21 -11:22:04.0, z_phot=0.508, 1.94 Mpc (NVSS) / 1.48 Mpc (VLASS). Lao et al. (2026), ApJS 286, 14, DOI:10.3847/1538-4365/ae96ae, Table 1: J0439-1122 at 0.4\" (giant radio source candidate from TGSS, z=0.592 photometric, 4.55', 1.87 Mpc)."
     }
   ],
   "b7_zphot_pending_novelty": [],
@@ -4656,5 +4656,44 @@
     },
     "file": "nvgrc_crossmatch.csv",
     "note": "B7A_13 is a prior candidate. B4_3 is listed as a confirmed giant radio source by Zhelenkova & Khoruzhenko (2026), whose published table of 187 sources was cross-matched; no other candidate lies within 38 arcmin of it. B4_3 is therefore listed under known_redetected, not among the 42 candidates."
+  },
+  "tgss_giant_crossmatch": {
+    "ref": "Lao et al. (2026)",
+    "doi": "10.3847/1538-4365/ae96ae",
+    "n_rows": 5595,
+    "source": "machine-readable Table 1, 2026-12-22",
+    "matches_120as": {
+      "J034021.6-311352": {
+        "lao2026": "J0340-3113",
+        "sep_arcsec": 0.1
+      },
+      "B4_3": {
+        "lao2026": "J0439-1122",
+        "sep_arcsec": 0.4
+      },
+      "B4_5": {
+        "lao2026": "J0221-1357",
+        "sep_arcsec": 0.5
+      },
+      "B4_6R": {
+        "lao2026": "J0155-1448",
+        "sep_arcsec": 0.6
+      },
+      "B7A_09": {
+        "lao2026": "J0253-1200",
+        "sep_arcsec": 0.2
+      },
+      "B7A_12": {
+        "lao2026": "J0525-1339",
+        "sep_arcsec": 40.2
+      },
+      "B4_7": {
+        "lao2026": "J0342-0435",
+        "sep_arcsec": 14.2
+      }
+    },
+    "other_tables": "Bhukta et al. (2024, 34 sources, all Dec > 0) and Manik et al. (2025, 986 quasars): no match within 120 arcsec",
+    "file": "tgss_giant_crossmatch.csv",
+    "note": "The five Table 2 matches are prior candidates; B4_3 and B4_7 are already listed as published sources."
   }
 }

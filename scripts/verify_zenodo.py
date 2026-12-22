@@ -110,6 +110,16 @@ def main():
     check("NVGRC matches <=120 arcsec", nv_hit, ["B4_3", "B7A_13"])
     check("Zhelenkova & Khoruzhenko 2026 matches <=120 arcsec", [r["name"].split()[0] for r in nv if float(r["zk2026_host_sep_arcsec"]) <= 120], ["B4_3"])
     check("NVGRC flag in Table 2", sorted(r["name"].split()[0] for r in t2 if "PRIOR_CANDIDATE_NVGRC2016" in r["sensitivity_flags"]), ["B7A_13"])
+    # TGSS giant radio source candidates (Lao et al. 2026)
+    five = ["B4_5", "B4_6R", "B7A_09", "B7A_12", "J034021.6-311352"]
+    lao = read_csv(root / "tgss_giant_crossmatch.csv")
+    check("Lao 2026 rows", len(lao), 45)
+    check("Lao 2026 matches <=120 arcsec", sorted(r["name"].split()[0] for r in lao if float(r["lao2026_sep_arcsec"]) <= 120), sorted(five + ["B4_3", "B4_7"]))
+    check("Lao 2026 flag in Table 2", sorted(r["name"].split()[0] for r in t2 if "PRIOR_CANDIDATE_LAO2026" in r["sensitivity_flags"]), five)
+    # Shifted-core null with a density-based footprint
+    area = json.loads((root / "m_trackc_null_area_footprint.json").read_text(encoding="utf-8"))["rings"]
+    check("Area-footprint 60-120 null means", [area[k]["bins"]["60-120"]["null_mean"] for k in ("5-10", "10-20", "20-30")], [13.19, 14.42, 13.35])
+    check("Area-footprint 120-180 ratios", [area[k]["bins"]["120-180"]["ratio"] for k in ("5-10", "10-20", "20-30")], [1.394, 1.348, 1.355])
     known = sorted(r["name"].split()[0] for r in read_csv(root / "known_redetected.csv"))
     check("Known systems (CSV)", known, ["B4_3", "B4_7"])
     check("Known systems (JSON)", sorted(r["name"].split()[0] for r in m1["known_redetected"]), known)

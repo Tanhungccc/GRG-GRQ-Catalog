@@ -11,6 +11,11 @@ emu79_dedup.npz and zcat_master.npz inside --cache-dir (or GRG_CACHE_DIR).
     approximates its rule. The 10'-30' ring is the calibration against that run.
 --edge-rule loose: only an EMU component within 180" is required. This lets cores fall
     in sparsely covered edges and biases the null low; kept for comparison only.
+--edge-rule area: same bounding box and margin, but the footprint is at least half the
+    median component count within 10', a scale much larger than the 260" lobe search. The
+    120" condition of the strict rule rejects empty patches of sky and so raises the lobe
+    density around shifted positions; this rule keeps them. Written to
+    m_trackc_null_area_footprint.json.
 Cores with no valid shift after 20 tries are excluded. A shifted core stays assigned to
 its original SBID.
 """
@@ -63,6 +68,8 @@ def init(cache):
         box[i] = r0, w.min(), w.max(), dec[m].min(), dec[m].max()
     G.update(ra=ra, dec=dec, cores=cores, lobes=lobes, lra=ra[lobes], ldec=dec[lobes],
              lfi=fi[lobes].astype(float), sb=k, sbids=u, ltree=cKDTree(X[lobes]), tree=cKDTree(X), box=box[k])
+    pick = np.random.default_rng(1).choice(len(X), min(4000, len(X)), replace=False)
+    G["n600"] = np.median(G["tree"].query_ball_point(X[pick], chord(600), return_length=True))
 
 
 def evaluate(cra, cdec, self_idx=None):
@@ -112,9 +119,12 @@ def shift(rng, r0, r1, rule):
         a = rng.uniform(0, 2 * np.pi, m)
         x = ra0[bad] + r * np.cos(a) / np.cos(np.deg2rad(dec0[bad]))
         y = dec0[bad] + r * np.sin(a)
-        d, _ = G["tree"].query(xyz(x, y), distance_upper_bound=chord(120 if rule == "strict" else 180))
-        ok = np.isfinite(d)
-        if rule == "strict":
+        if rule == "area":
+            ok = G["tree"].query_ball_point(xyz(x, y), chord(600), return_length=True) >= 0.5 * G["n600"]
+        else:
+            d, _ = G["tree"].query(xyz(x, y), distance_upper_bound=chord(120 if rule == "strict" else 180))
+            ok = np.isfinite(d)
+        if rule != "loose":
             B = G["box"][bad]
             w, mr = dra(x, B[:, 0]), 5 / 60 / np.cos(np.deg2rad(y))
             ok &= (w >= B[:, 1] + mr) & (w <= B[:, 2] - mr)
@@ -197,7 +207,7 @@ def figure(out, path):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--cache-dir", default=os.environ.get("GRG_CACHE_DIR", "."), help="Directory with the two .npz inputs")
-    ap.add_argument("--edge-rule", choices=("strict", "loose"), default="strict")
+    ap.add_argument("--edge-rule", choices=("strict", "area", "loose"), default="strict")
     ap.add_argument("--n-mc", type=int, default=300, help="Realizations per ring")
     ap.add_argument("--workers", type=int, default=os.cpu_count())
     ap.add_argument("--out-json", default="", help="Optional path for the result JSON")
@@ -213,6 +223,7 @@ def main():
     real_sb = np.bincount(G["sb"][b == 0], minlength=len(sbids))
     G.clear()
     rule = {"strict": "inside RA/Dec bounding box of the core's SBID components with 5 arcmin margin, and EMU component within 120 arcsec",
+            "area": "inside the same bounding box and margin, and at least half the median EMU component count within 10 arcmin",
             "loose": "EMU component within 180 arcsec"}[a.edge_rule]
     out = {"script": "scripts/reproduce_track_c_rings.py", "seed": SEED, "edge_rule": a.edge_rule, "edge_rule_definition": rule,
            "real_counts": dict(zip(BINS, real)), "real_n_cores": len(c), "real_n_groups_ge2_lobes": int((n >= 2).sum()),

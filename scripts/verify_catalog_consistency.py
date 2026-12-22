@@ -56,7 +56,7 @@ def main():
 
     # 4. CSV vs TeX alignment (42 rows; Table 1 has 9 cols, Table 2 has 10 cols with z_min)
     tex_tables = (tex_dir / "tables_generated.tex").read_text(encoding="utf-8")
-    tex_plain = tex_tables.replace(r"\_", "_").replace(r"\#", "#").replace(r"$\pm$", "±").replace(r"$\sigma$", "σ").replace(r"$^{\dagger}$", "")
+    tex_plain = tex_tables.replace(r"\_", "_").replace(r"\#", "#").replace(r"$\pm$", "±").replace(r"$\sigma$", "σ").replace(r"$^{\dagger}$", "").replace(r"$^{\ddagger}$", "")
     # Table cells may add the redshift source after the size range
     size = lambda s: s.split(" ")[0]
     matched = 0
