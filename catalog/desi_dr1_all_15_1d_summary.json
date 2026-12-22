@@ -1,5 +1,5 @@
 {
-  "description": "100% (15/15 unique targets; 18/18 redrock hits incl. 3 bright/dark duplicates) of DESI DR1 (iron) 1D coadd spectra downloaded, measured at 4 A inverse-variance-weighted binning, and raw coadds deleted.",
+  "description": "16 distinct TARGETIDs across 18 DESI DR1 (iron) Redrock matches (2 IDs, #31 and B6C_10, repeat across dark and bright programs; 10 direct host matches at r<=2.5 arcsec and ZWARN=0). 1D coadd spectra measured at 4 A inverse-variance-weighted binning; raw coadds deleted after measurement.",
   "v20_measured_3": {
     "B4_1": {
       "targetid": 39627574581659219,
@@ -27,7 +27,7 @@
           "peak_snr": 3.67,
           "peak_A": 7028.0
         },
-        "H\u03b2": {
+        "Hβ": {
           "lobs_A": 9171.2,
           "int_snr": 1.86,
           "peak_snr": 3.32,
@@ -135,7 +135,7 @@
       "z": 0.2935,
       "coadd_status": "OK_PRIOR_RUN",
       "median_pixel_snr_4A": 7.12,
-      "top_lines": "[NII]:-3.7\u03c3, CaH:-2.9\u03c3, CaK:-2.9\u03c3, H\u03b1:-2.4\u03c3"
+      "top_lines": "[NII]:-3.7σ, CaH:-2.9σ, CaK:-2.9σ, Hα:-2.4σ"
     },
     {
       "group": "CORE",
@@ -146,7 +146,7 @@
       "z": 0.20848,
       "coadd_status": "OK_PRIOR_RUN",
       "median_pixel_snr_4A": 27.44,
-      "top_lines": "CaK:-15.5\u03c3, [NII]:+5.7\u03c3, H\u03b1:+5.6\u03c3, CaH:-4.7\u03c3"
+      "top_lines": "CaK:-15.5σ, [NII]:+5.7σ, Hα:+5.6σ, CaH:-4.7σ"
     },
     {
       "group": "CORE",
@@ -157,7 +157,7 @@
       "z": 0.46471,
       "coadd_status": "OK_PRIOR_RUN",
       "median_pixel_snr_4A": 4.18,
-      "top_lines": "H\u03b1:+30.7\u03c3, [NII]:+28.3\u03c3, [OIII]:+25.8\u03c3, [OII]:+9.8\u03c3"
+      "top_lines": "Hα:+30.7σ, [NII]:+28.3σ, [OIII]:+25.8σ, [OII]:+9.8σ"
     },
     {
       "group": "CORE",
@@ -203,7 +203,7 @@
           "peak_snr": -4.69,
           "peak_A": 6688.0
         },
-        "H\u03b2": {
+        "Hβ": {
           "lobs_A": 8195.1,
           "int_snr": -4.56,
           "peak_snr": -3.05,
@@ -261,7 +261,7 @@
           "peak_snr": -3.1,
           "peak_A": 5912.0
         },
-        "H\u03b2": {
+        "Hβ": {
           "lobs_A": 7253.9,
           "int_snr": -1.22,
           "peak_snr": -2.24,
@@ -319,7 +319,7 @@
           "peak_snr": 2.27,
           "peak_A": 6932.0
         },
-        "H\u03b2": {
+        "Hβ": {
           "lobs_A": 8441.5,
           "int_snr": -2.63,
           "peak_snr": -2.05,
@@ -423,7 +423,7 @@
           "peak_snr": 4.1,
           "peak_A": 5812.0
         },
-        "H\u03b2": {
+        "Hβ": {
           "lobs_A": 7120.4,
           "int_snr": 9.67,
           "peak_snr": 17.06,
@@ -435,7 +435,7 @@
           "peak_snr": 71.8,
           "peak_A": 7332.0
         },
-        "H\u03b1": {
+        "Hα": {
           "lobs_A": 9612.6,
           "int_snr": 59.49,
           "peak_snr": 34.92,
@@ -499,7 +499,7 @@
           "peak_snr": 5.59,
           "peak_A": 7708.0
         },
-        "H\u03b2": {
+        "Hβ": {
           "lobs_A": 9458.0,
           "int_snr": 69.72,
           "peak_snr": 25.27,
@@ -590,7 +590,7 @@
           "lobs_A": 5846.1,
           "int_snr": -3.58
         },
-        "H\u03b2": {
+        "Hβ": {
           "lobs_A": 7161.4,
           "int_snr": -3.54
         },
@@ -632,7 +632,7 @@
           "lobs_A": 5363.8,
           "int_snr": -0.32
         },
-        "H\u03b2": {
+        "Hβ": {
           "lobs_A": 6570.6,
           "int_snr": 43.84
         },
@@ -640,7 +640,7 @@
           "lobs_A": 6767.3,
           "int_snr": 90.21
         },
-        "H\u03b1": {
+        "Hα": {
           "lobs_A": 8870.3,
           "int_snr": 263.76
         },
@@ -716,7 +716,7 @@
           "lobs_A": 5442.3,
           "int_snr": -3.97
         },
-        "H\u03b2": {
+        "Hβ": {
           "lobs_A": 6666.8,
           "int_snr": -5.84
         },
@@ -724,7 +724,7 @@
           "lobs_A": 6866.3,
           "int_snr": 4.23
         },
-        "H\u03b1": {
+        "Hα": {
           "lobs_A": 9000.2,
           "int_snr": 19.07
         },
@@ -738,5 +738,10 @@
   ],
   "n_v20": 3,
   "n_v22_ok": 14,
-  "n_unique_targets_verified": 15
+  "n_unique_targets_verified": 16,
+  "n_redrock_rows": 18,
+  "repeated_targetids_across_programs": [
+    "39627737350016379 (#31)",
+    "39627777980242670 (B6C_10)"
+  ]
 }

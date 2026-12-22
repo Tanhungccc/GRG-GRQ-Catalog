@@ -1,7 +1,7 @@
 % Auto-generated from paper1_master_grg_catalog.json
-\begin{table*}[t]
+\begin{table*}[p]
 \centering
-\caption{Candidate giant radio galaxy and quasar systems with spectroscopic host redshifts ($z_{\rm spec}$; $N = 29$). Column \texttt{DESI DR1} reports direct host matches ($r \le 2.5''$, \texttt{ZWARN=0}) from \citet{DESICollab2026} (10/29 direct matches; companion galaxies near \texttt{M11} and \texttt{B6C\_06} are omitted from this column). \texttt{B4\_1} is resolved via DESI DR1 ($z=0.88656\pm0.00013$, \texttt{ZWARN=0}, $\Delta\chi^2=754.7$); \texttt{B7A\_01} is promoted from Table~2 ($z=1.72020\pm0.00039$, \texttt{ZWARN=0}, $\Delta\chi^2=8{,}361.4$). Column \texttt{T} gives the orthogonal evidence tier (A/B/C; Table~\ref{tab:tiers}). \texttt{B3\_4} carries \texttt{RECHECK\_L1\_AGN\_CANDIDATE}, \texttt{M12} carries \texttt{RECHECK\_P1}, \texttt{B3\_11} retains bent-pair/bridge-cliff flags, and \texttt{\#1} reflects low 1D S/N (1.46).}
+\caption{Candidate giant radio galaxy and quasar systems with spectroscopic host redshifts ($z_{\rm spec}$; $N = 29$). Column \texttt{DESI DR1} reports direct matches to radio reference positions ($r \le 2.5''$, \texttt{ZWARN=0}) from \citet{DESICollab2026} (10/29 direct matches; companion galaxies near \texttt{M11} and \texttt{B6C\_06} are omitted from this column). \texttt{B4\_1} adopts the DESI DR1 redshift ($z=0.88656\pm0.00013$, \texttt{ZWARN=0}, $\Delta\chi^2=754.7$); \texttt{B7A\_01} is promoted from Table~2 ($z=1.72020\pm0.00039$, \texttt{ZWARN=0}, $\Delta\chi^2=8{,}361.4$). Column \texttt{T} gives the ordinal evidence tier (A/B/C; Table~\ref{tab:tiers}). \texttt{B3\_4} carries \texttt{RECHECK\_L1\_AGN\_CANDIDATE}, \texttt{M12} carries \texttt{RECHECK\_P1}, \texttt{B3\_11} retains bent-pair/bridge-cliff flags, and \texttt{\#1} reflects low 1D S/N (1.46).}
 \label{tab:t1_zspec}
 \scriptsize
 \setlength{\tabcolsep}{3pt}
@@ -42,9 +42,9 @@
 \end{tabularx}
 \end{table*}
 
-\begin{table*}[b]
+\begin{table*}[p]
 \centering
-\caption{Candidate giant radio systems with photometric or estimated redshifts ($z_{\rm phot}$; $N = 14$), strictly segregated from Table~\ref{tab:t1_zspec}. \texttt{B7A\_01} was promoted to Table~1 (DESI DR1 \texttt{ZWARN=0}) and \texttt{B7A\_04} was demoted to \texttt{HOLD\_INTERLOPER} (Table~\ref{tab:t3_interlopers}). \texttt{B7A\_07} shows a tentative DESI DR1 fit ($z=1.05775$, \texttt{ZWARN=4}, $\Delta\chi^2=8.5$) and remains here pending confirmation. \texttt{J034021.6-311352} lies $2.09''$ from [BPM2022]~J0340$-$3113 \citep{Bhukta2022}. Gaussian $P(D_5 \ge 0.7\,\mathrm{Mpc})$ sensitivity scenarios (where D22 uncertainties exist) are listed in \texttt{p\_dproj\_sensitivity.csv}.}
+\caption{Candidate giant radio systems with photometric or estimated redshifts ($z_{\rm phot}$; $N = 14$), strictly segregated from Table~\ref{tab:t1_zspec}. \texttt{B7A\_01} was promoted to Table~1 (DESI DR1 \texttt{ZWARN=0}) and \texttt{B7A\_04} was demoted to \texttt{HOLD\_INTERLOPER} (Table~\ref{tab:t3_interlopers}). \texttt{B7A\_07} shows a tentative DESI DR1 fit ($z=1.05775$, \texttt{ZWARN=4}, $\Delta\chi^2=8.5$) and remains here pending confirmation. \texttt{J034021.6-311352} lies $2.09''$ from [BPM2022]~J0340$-$3113 \citep{Bhukta2022}. Gaussian $P(D_5 \ge 0.7\,\mathrm{Mpc})$ sensitivity scenarios (where D22 uncertainties exist) are listed in \texttt{p\_dproj\_sensitivity.csv}. For \texttt{B4\_3}, the D22 range combines $3\sigma$--$5\sigma$ angular-size and $1\sigma$ redshift bounds; for \texttt{B4\_5}, the endpoints evaluate $z_{\rm phot}\pm\sigma_z$ at $3\sigma$ extent (sensitivity tests; MQ values use \textsc{Milliquas} v7.2).}
 \label{tab:t2_zphot}
 \scriptsize
 \setlength{\tabcolsep}{3pt}
@@ -70,7 +70,7 @@
 \end{tabularx}
 \end{table*}
 
-\begin{table*}[t]
+\begin{table*}[p]
 \centering
 \caption{Re-detected prior GRG (excluded from new candidate count) and key interloper rejections/downgrades identified during multi-wavelength vetting, including the demoted candidate \texttt{B7A\_04}. \texttt{HOLD\_INT} denotes \texttt{CANDIDATE\_HOLD\_INTERLOPER}. The full 54-entry processing ledger is bundled in \texttt{holds\_rejects\_ledger.csv}.}
 \label{tab:t3_interlopers}
@@ -81,7 +81,7 @@
 Name & Batch & Disposition & Summary of Evidence \\
 \hline
 B4\_7 J034208-0435 & Phase5\_B4 & PRIOR\_GRG & Re-detected \citet{VillarrealHernandez2018}; excluded from new candidate count. Also serves as negative control for the 9-catalog VizieR check (nearest hit $8{,}230''$) and \textsc{arXiv} metadata search (0 hits). \\
-B7A\_04 J234413-1117 & Phase5\_B7 & HOLD\_INT & \textbf{Demoted from Table~2:} VLASS~1.2, FIRST, LS-DR10, AllWISE, and D22 reveal zero extended lobes/bridge ($\ge 4\sigma$); all three components are compact unresolved VLASS sources aligned $<0.2''$ with three distinct galaxies: P1 ($z_{\rm phot}=0.661\pm0.025$), P2 ($1.032\pm0.078$), Core ($1.979\pm0.495$). ASKAP cutout also has 31.9\% eastern NaN. \\
+B7A\_04 J234413-1117 & Phase5\_B7 & HOLD\_INT & \textbf{Demoted from Table~2:} Three compact \texttt{MainSample=1, QualFlag=0} VLASS components with nonzero deconvolved major axes ($\mathrm{DCMaj}=3.17''$, $0.85''$, $1.73''$) coincide with distinct Duncan~DR8 catalog positions: P1 ($0.170''$, $z_{\rm phot}=0.661\pm0.025$), P2 ($0.171''$, $1.032\pm0.078$), and Core ($0.340''$, $1.979\pm0.495$), with no extended bridge ($\ge 4\sigma$ in VLASS) and 31.9\% invalid ASKAP pixels. \\
 B6C\_30 J005448-1014 & Phase5\_B6 & REJECT & L1 peak shows apparent positional overlap with a bright blue-white QSO/AGN candidate with a 12.9$\sigma$ VLASS point core (remaining C+L2 $\approx 0.5$\,Mpc). \\
 B6C\_14 J013403-0455 & Phase5\_B6 & REJECT & L1 (32.7$\sigma$ EMU, 4.8$\sigma$ VLASS) shows apparent positional overlap with a warm-orange mid-IR source in unWISE-neo7. \\
 B6C\_29 J002939-0538 & Phase5\_B6 & REJECT & L2 (114.9$\sigma$ EMU, 21.7$\sigma$ VLASS) shows apparent positional overlap with a warm-orange mid-IR source in unWISE-neo7. \\
@@ -96,24 +96,24 @@ B5C\_11 J222758-3537 & Phase5\_B5 & HOLD\_INT & Downgraded from Table~1: NW lobe
 \end{tabularx}
 \end{table*}
 
-\begin{table*}[t]
-\begin{minipage}[t]{0.46\textwidth}
+\begin{table*}[p]
+\begin{minipage}[t]{0.47\textwidth}
 \centering
-\captionof{table}{Cumulative candidate counts by ordinal evidence tier (A/B/C), kept separate from redshift type ($z_{\rm spec}$ vs.\ $z_{\rm phot}$). Column \texttt{DESI} counts direct \texttt{ZWARN=0} matches ($r \le 2.5''$); column $\ge 1.0$\,Mpc counts nominal $5\sigma$ extents reaching 1.0\,Mpc. Per-source criteria and H1--H4 interpretations appear in \texttt{tiers\_h1\_h4\_matrix.csv}.}
+\captionof{table}{Cumulative candidate counts by ordinal evidence tier (A/B/C), kept separate from redshift type ($z_{\rm spec}$ vs.\ $z_{\rm phot}$). Column \texttt{DESI} counts direct \texttt{ZWARN=0} matches ($r \le 2.5''$); column $\ge 1$\,Mpc counts nominal $5\sigma$ extents reaching 1.0\,Mpc. Per-source criteria and H1--H4 interpretations appear in \texttt{tiers\_h1\_h4\_matrix.csv}.}
 \label{tab:tiers}
 \scriptsize
-\setlength{\tabcolsep}{3.0pt}
+\setlength{\tabcolsep}{2.2pt}
 \begin{tabularx}{\linewidth}{>{\RaggedRight\arraybackslash}X r r r r r}
 \hline
 Subset & $N$ & $z_{\rm spec}$ & $z_{\rm phot}$ & DESI & $\ge 1$\,Mpc \\
 \hline
-Tier A only (High-confidence) & 19 & 19 & 0 & 9 & 16 \\
-Tier A + B (High + Probable) & 36 & 25 & 11 & 9 & 27 \\
-Tier A + B + C (All active) & 43 & 29 & 14 & 10 & 33 \\
+Tier A (High conf.) & 19 & 19 & 0 & 9 & 16 \\
+Tier A+B (High+Prob.) & 36 & 25 & 11 & 9 & 27 \\
+Tier A+B+C (All active) & 43 & 29 & 14 & 10 & 33 \\
 \hline
 \end{tabularx}
 \end{minipage}\hfill
-\begin{minipage}[t]{0.51\textwidth}
+\begin{minipage}[t]{0.50\textwidth}
 \centering
 \captionof{table}{Nine public VizieR GRG/GRQ datasets cross-matched within $r \le 120''$ against all 44 original radio reference positions (43 active + demoted \texttt{B7A\_04}) (17,925 rows; 16,043 distinct coordinate pairs; nearest candidate hit $1{,}185.1''$). Column \texttt{B4\_7} ($''$) reports the minimum separation to the known 2018 source \texttt{B4\_7 J034208$-$0435} \citep{VillarrealHernandez2018}. All nine bibliographic DOIs are Crossref-verified.}
 \label{tab:vizier9}
@@ -139,9 +139,11 @@ Total & 9 datasets & 17,925 & 0 & 8,230.3 \\
 \end{minipage}
 \end{table*}
 
-\begin{table*}[b]
+\clearpage
+
+\begin{table*}[t]
 \centering
-\caption{Unrestricted full-frame core-anchored mask and connectivity sensitivity test for \texttt{\#3}, \texttt{\#18}, and \texttt{B3\_11} on original CASDA FITS cutouts (\textit{Planck} 2018 cosmology; exported FITS masks in \texttt{catalog/masks/}). Original Batch~1--4 table values used the axis-projected corridor selector (\texttt{measure\_casda\_p5\_b1.py}, Section~2.3).}
+\caption{Unrestricted full-frame core-anchored mask and connectivity sensitivity test for \texttt{\#3}, \texttt{\#18}, and \texttt{B3\_11} on original CASDA FITS cutouts (\textit{Planck} 2018 cosmology; exported FITS masks in \texttt{catalog/masks/}). Original Batch~1--4 table values used the axis-projected corridor selector (Section~2.3).}
 \label{tab:mask_sens}
 \footnotesize
 \setlength{\tabcolsep}{7pt}

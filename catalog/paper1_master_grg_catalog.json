@@ -7,7 +7,8 @@
     "Phase5_B3": 4,
     "Phase5_B4": 2,
     "Phase5_B5": 3,
-    "Phase5_B6": 3
+    "Phase5_B6": 3,
+    "Phase5_B7": 1
   },
   "table1_zspec_grgs": [
     {
@@ -53,7 +54,7 @@
       "nearest_simbad_sep_arcsec": "0.0",
       "nearest_simbad_z": "0.817",
       "host_id": "[VV2006] J234258.7-292203",
-      "host_sep_arcsec": "0.0",
+      "host_sep_arcsec": "0.454",
       "host_id_source": "SIMBAD_OFFLINE_20261028_LE5AS",
       "z_used_for_D": "0.8157",
       "z_used_source": "2QZ (QUALBEST=11; VII/241 r=0.44\", VII/294 z=0.816)",
@@ -96,7 +97,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "ASKAP:FLASH SB81017 / RACS / GLEAM-X | SPEC:VII/241/2qz:J234258.6-292204",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "0.0",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "J023435.8-380015",
@@ -141,7 +144,7 @@
       "nearest_simbad_sep_arcsec": "0.346",
       "nearest_simbad_z": "1.4232279319048113",
       "host_id": "6dFGS gJ023435.8-380015",
-      "host_sep_arcsec": "0.346",
+      "host_sep_arcsec": "0.352",
       "host_id_source": "SIMBAD_OFFLINE_20261028_LE5AS",
       "z_used_for_D": "1.423",
       "z_used_source": "6dFGS (Q=3; Mg II/C III] fit z≈1.411-1.413)",
@@ -184,7 +187,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "ASKAP:EMU SB74400 | SPEC:VII/259/6dfgs:02 34 35.80 -38 00 14.8",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "0.346",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "J000416.7-290235",
@@ -229,7 +234,7 @@
       "nearest_simbad_sep_arcsec": "0.002",
       "nearest_simbad_z": "0.5583596102340908",
       "host_id": "[VV2006] J000416.7-290235",
-      "host_sep_arcsec": "0.002",
+      "host_sep_arcsec": "0.161",
       "host_id_source": "SIMBAD_OFFLINE_20261028_LE5AS",
       "z_used_for_D": "0.5584",
       "z_used_source": "6dFGS (Q=4, cz=167392 km/s)",
@@ -272,7 +277,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "ASKAP:RACS (low2/mid/high) | SPEC:VII/259/6dfgs:00 04 16.65 -29 02 34.7",
-      "h1_h4_summary": "H1 favoured; minor morph/size caveat"
+      "h1_h4_summary": "H1 favoured; minor morph/size caveat",
+      "host_sep_legacy_logged_arcsec": "0.002",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "#1 J213644-0027",
@@ -317,7 +324,7 @@
       "nearest_simbad_sep_arcsec": "0.384",
       "nearest_simbad_z": "1.83",
       "host_id": "SDSS J213644.52-002752.1",
-      "host_sep_arcsec": "0.384",
+      "host_sep_arcsec": "0.412",
       "host_id_source": "SDSS_DR16Q_SIMBAD_OFFLINE",
       "z_used_for_D": "1.83",
       "z_used_source": "SDSS DR16Q (z=1.830; zPipe=3.432782; hist NED=3.430593)",
@@ -360,7 +367,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2381914-imagecube-397312.fits | ASKAP:EMU SB64905 | SPEC:VII/289/dr16q:213644.52-002752.1",
-      "h1_h4_summary": "H1 with z-uncert"
+      "h1_h4_summary": "H1 with z-uncert",
+      "host_sep_legacy_logged_arcsec": "0.384",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "#31 J034443-0155",
@@ -405,7 +414,7 @@
       "nearest_simbad_sep_arcsec": "0.215",
       "nearest_simbad_z": "0.9423018907300197",
       "host_id": "6dFGS gJ034443.6-015525",
-      "host_sep_arcsec": "0.215",
+      "host_sep_arcsec": "0.440",
       "host_id_source": "SIMBAD_OFFLINE_20261028_LE5AS",
       "z_used_for_D": "0.942",
       "z_used_source": "MQ_SPEC:QR",
@@ -448,7 +457,9 @@
       "desi_dr1_note": "DIRECT_MATCH (main/dark hp=23100 QSO/LOZ)",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2381926-imagecube-173369.fits | ASKAP:FLASH SB51441 | SPEC:VII/259/6dfgs:03 44 43.63 -01 55 25.2 | DESI_DR1:39627737350016379:hp23100",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "0.215",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "#12 J000312-0701",
@@ -493,7 +504,7 @@
       "nearest_simbad_sep_arcsec": "",
       "nearest_simbad_z": "",
       "host_id": "",
-      "host_sep_arcsec": "",
+      "host_sep_arcsec": "1.420",
       "host_id_source": "",
       "z_used_for_D": "0.6792",
       "z_used_source": "SDSS_QSO",
@@ -536,7 +547,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "L2_D22_2P6AS_0P46",
       "primary_obs_ids": "FITS:cutout-2381918-imagecube-227182.fits | ASKAP:EMU SB54097 | SPEC:V/154/sdss16:1237672793423348025",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "#7 J000338-0211",
@@ -581,7 +594,7 @@
       "nearest_simbad_sep_arcsec": "",
       "nearest_simbad_z": "",
       "host_id": "",
-      "host_sep_arcsec": "",
+      "host_sep_arcsec": "1.211",
       "host_id_source": "",
       "z_used_for_D": "0.793",
       "z_used_source": "SDSS_GAL",
@@ -624,7 +637,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2381916-imagecube-227182.fits | ASKAP:EMU SB54097 | SPEC:V/154/sdss16:1237678881021035271",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "#3 J021152-2922",
@@ -669,7 +684,7 @@
       "nearest_simbad_sep_arcsec": "3.013",
       "nearest_simbad_z": "1.054",
       "host_id": "[VV2006] J021152.2-292232",
-      "host_sep_arcsec": "3.013",
+      "host_sep_arcsec": "2.778",
       "host_id_source": "SIMBAD_OFFLINE_20261028_LE5AS",
       "z_used_for_D": "1.0539",
       "z_used_source": "2QZ",
@@ -712,7 +727,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2381915-imagecube-156115.fits | ASKAP:EMU SB50423 | SPEC:VII/241/2qz:J021152.1-292232",
-      "h1_h4_summary": "H1 favoured; minor morph/size caveat"
+      "h1_h4_summary": "H1 favoured; minor morph/size caveat",
+      "host_sep_legacy_logged_arcsec": "3.013",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "#29 J215915-0211",
@@ -757,7 +774,7 @@
       "nearest_simbad_sep_arcsec": "1.81",
       "nearest_simbad_z": "0.3404",
       "host_id": "SDSS DR16 1237678880470532485",
-      "host_sep_arcsec": "1.811",
+      "host_sep_arcsec": "1.872",
       "host_id_source": "V/154/sdss16 (zsp=0.30569, ZWARNING=0); NED WISEA J215915.63-021125.4 (G)",
       "z_used_for_D": "0.3057",
       "z_used_source": "SDSS_GAL",
@@ -800,7 +817,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2381925-imagecube-175047.fits | ASKAP:EMU SB51562 | SPEC:V/154/sdss16:1237678880470532485",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "1.811",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "#13 J023749-0314",
@@ -845,7 +864,7 @@
       "nearest_simbad_sep_arcsec": "",
       "nearest_simbad_z": "",
       "host_id": "",
-      "host_sep_arcsec": "",
+      "host_sep_arcsec": "0.788",
       "host_id_source": "",
       "z_used_for_D": "0.3713",
       "z_used_source": "SDSS_GAL",
@@ -888,7 +907,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "L1_NEIGHBOUR_4P1AS_W1W2_0P88_NO_VLASS",
       "primary_obs_ids": "FITS:cutout-2381919-imagecube-277052.fits | ASKAP:EMU SB55326 | SPEC:V/154/sdss16:1237678887990002094",
-      "h1_h4_summary": "H1 probable; H2/H3 not fully excluded"
+      "h1_h4_summary": "H1 probable; H2/H3 not fully excluded",
+      "host_sep_legacy_logged_arcsec": "",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "M11 J215947-0048",
@@ -933,7 +954,7 @@
       "nearest_simbad_sep_arcsec": "",
       "nearest_simbad_z": "",
       "host_id": "",
-      "host_sep_arcsec": "",
+      "host_sep_arcsec": "2.603",
       "host_id_source": "",
       "z_used_for_D": "0.7376",
       "z_used_source": "SDSS_GAL",
@@ -976,7 +997,9 @@
       "desi_dr1_note": "NEARBY_COMPANION_SEP_4.6AS (main/dark)",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2415958-imagecube-615949.fits | ASKAP:EMU SB83885 | SPEC:V/154/sdss16:1237656567582819559",
-      "h1_h4_summary": "H1 favoured; minor morph/size caveat"
+      "h1_h4_summary": "H1 favoured; minor morph/size caveat",
+      "host_sep_legacy_logged_arcsec": "",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "M12 J002909-0404",
@@ -1021,7 +1044,7 @@
       "nearest_simbad_sep_arcsec": "1.992",
       "nearest_simbad_z": "1.918",
       "host_id": "SDSS J002909.15-040436.6",
-      "host_sep_arcsec": "1.992",
+      "host_sep_arcsec": "1.918",
       "host_id_source": "SIMBAD_OFFLINE_20261028_LE5AS",
       "z_used_for_D": "1.918",
       "z_used_source": "MQ_SPEC:Q",
@@ -1064,7 +1087,9 @@
       "desi_dr1_note": "DIRECT_MATCH (main/dark hp=17963 QSO/HIZ)",
       "lobe_screen_v20_status": "RECHECK_P1",
       "primary_obs_ids": "FITS:cutout-2382027-imagecube-365174.fits | ASKAP:EMU SB62618 | SPEC:VII/289/dr16q:002909.15-040436.6 | DESI_DR1:39627688247296978:hp17963",
-      "h1_h4_summary": "H1/H2 competing"
+      "h1_h4_summary": "H1/H2 competing",
+      "host_sep_legacy_logged_arcsec": "1.992",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "M1 J004059-0651",
@@ -1109,7 +1134,7 @@
       "nearest_simbad_sep_arcsec": "0.824",
       "nearest_simbad_z": "0.350688",
       "host_id": "SDSS J004059.51-065101.5",
-      "host_sep_arcsec": "0.824",
+      "host_sep_arcsec": "0.834",
       "host_id_source": "SIMBAD_OFFLINE_20261028_LE5AS",
       "z_used_for_D": "0.351",
       "z_used_source": "MQ_SPEC:QR",
@@ -1152,7 +1177,9 @@
       "desi_dr1_note": "DIRECT_MATCH (main/dark hp=17929 QSO/LOZ)",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2415959-imagecube-382484.fits | ASKAP:FLASH SB63446 | SPEC:VII/289/dr16q:004059.51-065101.5 | DESI_DR1:39627622107321996:hp17929",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "0.824",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "N12 J015029-0245",
@@ -1197,7 +1224,7 @@
       "nearest_simbad_sep_arcsec": "",
       "nearest_simbad_z": "",
       "host_id": "",
-      "host_sep_arcsec": "",
+      "host_sep_arcsec": "0.814",
       "host_id_source": "",
       "z_used_for_D": "0.8135",
       "z_used_source": "SDSS_GAL",
@@ -1240,7 +1267,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2382030-imagecube-529845.fits | ASKAP:EMU SB77346 | SPEC:V/154/sdss16:1237678879958958576",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "#18 J39.76-8.28",
@@ -1285,7 +1314,7 @@
       "nearest_simbad_sep_arcsec": "",
       "nearest_simbad_z": "",
       "host_id": "",
-      "host_sep_arcsec": "",
+      "host_sep_arcsec": "2.264",
       "host_id_source": "",
       "z_used_for_D": "0.4841",
       "z_used_source": "SDSS_GAL",
@@ -1328,7 +1357,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2382039-imagecube-488820.fits | ASKAP:EMU SB74272 | SPEC:V/154/sdss16:1237653501507600757",
-      "h1_h4_summary": "H1 probable; H2/H3 not fully excluded"
+      "h1_h4_summary": "H1 probable; H2/H3 not fully excluded",
+      "host_sep_legacy_logged_arcsec": "",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "N6 J020702-2718",
@@ -1373,7 +1404,7 @@
       "nearest_simbad_sep_arcsec": "1.188",
       "nearest_simbad_z": "0.2087",
       "host_id": "2dFGRS TGS225Z023",
-      "host_sep_arcsec": "1.188",
+      "host_sep_arcsec": "1.169",
       "host_id_source": "SIMBAD_OFFLINE_20261028_LE5AS",
       "z_used_for_D": "0.2087",
       "z_used_source": "2dFGRS",
@@ -1416,7 +1447,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2382034-imagecube-156115.fits | ASKAP:EMU SB50423 | SPEC:VII/250/2dfgrs:TGS225Z023",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "1.188",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "M5R J050416-3428",
@@ -1461,7 +1494,7 @@
       "nearest_simbad_sep_arcsec": "0.472",
       "nearest_simbad_z": "0.3096075218810208",
       "host_id": "6dFGS gJ050416.2-342844",
-      "host_sep_arcsec": "0.472",
+      "host_sep_arcsec": "0.098",
       "host_id_source": "SIMBAD_OFFLINE_20261028_LE5AS",
       "z_used_for_D": "0.3096",
       "z_used_source": "6dFGS",
@@ -1504,7 +1537,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2382058-imagecube-511256.fits | ASKAP:EMU SB75060 | SPEC:VII/259/6dfgs:05 04 16.16 -34 28 44.4",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "0.472",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "B3_4 J021813-2829",
@@ -1549,7 +1584,7 @@
       "nearest_simbad_sep_arcsec": "0.687",
       "nearest_simbad_z": "0.895",
       "host_id": "[VV2006] J021813.2-282957",
-      "host_sep_arcsec": "0.687",
+      "host_sep_arcsec": "0.985",
       "host_id_source": "SIMBAD_OFFLINE_20261028_LE5AS",
       "z_used_for_D": "0.894",
       "z_used_source": "MQ_SPEC:QR",
@@ -1592,7 +1627,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "RECHECK_L1",
       "primary_obs_ids": "FITS:cutout-2382061-imagecube-156115.fits | ASKAP:EMU SB50423 | SPEC:VII/241/2qz:J021813.2-282958",
-      "h1_h4_summary": "H1/H2 competing"
+      "h1_h4_summary": "H1/H2 competing",
+      "host_sep_legacy_logged_arcsec": "0.687",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "B3_14 J010200-0921",
@@ -1637,7 +1674,7 @@
       "nearest_simbad_sep_arcsec": "1.478",
       "nearest_simbad_z": "1.2725",
       "host_id": "[VV2006] J010200.3-092112",
-      "host_sep_arcsec": "1.478",
+      "host_sep_arcsec": "1.412",
       "host_id_source": "SIMBAD_OFFLINE_20261028_LE5AS",
       "z_used_for_D": "1.2739",
       "z_used_source": "SDSS_QSO",
@@ -1680,7 +1717,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "LOBE_D22_1P9_2P4AS",
       "primary_obs_ids": "FITS:cutout-2382071-imagecube-361054.fits | ASKAP:EMU SB62584 | SPEC:VII/289/dr16q:010200.30-092112.5",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "1.478",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "B3_11 J024505-0842",
@@ -1725,7 +1764,7 @@
       "nearest_simbad_sep_arcsec": "0.112",
       "nearest_simbad_z": "1.23559",
       "host_id": "[VV2006] J024505.9-084233",
-      "host_sep_arcsec": "0.112",
+      "host_sep_arcsec": "0.149",
       "host_id_source": "SIMBAD_OFFLINE_20261028_LE5AS",
       "z_used_for_D": "1.2384",
       "z_used_source": "z_spec_catalog",
@@ -1768,7 +1807,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2382068-imagecube-658836.fits | ASKAP:EMU SB90028 | SPEC:VII/289/dr16q:024505.84-084234.1",
-      "h1_h4_summary": "H1/H2 competing"
+      "h1_h4_summary": "H1/H2 competing",
+      "host_sep_legacy_logged_arcsec": "0.112",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "B4_1 J021240-0839",
@@ -1813,7 +1854,7 @@
       "nearest_simbad_sep_arcsec": "1.209",
       "nearest_simbad_z": "3.316317",
       "host_id": "SDSS J021240.60-083911.2",
-      "host_sep_arcsec": "1.209",
+      "host_sep_arcsec": "1.135",
       "host_id_source": "SDSS_DR16Q_AUDIT",
       "z_used_for_D": "0.88656",
       "z_used_source": "DESI DR1 ZWARN=0, dchi2=754.7 (QSO/LOZ) + 1D Mg II & flat blue cont.; matches SDSS DR16 pipe=0.88570 & VI=0.880",
@@ -1856,7 +1897,9 @@
       "desi_dr1_note": "DIRECT_MATCH (main/dark hp=17666 QSO/LOZ)",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2382079-imagecube-284710.fits | ASKAP:EMU SB59253 | SPEC:VII/289/dr16q:021240.60-083911.2 | DESI_DR1:39627574581659219:hp17666",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "1.209",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "B4_2 J011012-0310",
@@ -1901,7 +1944,7 @@
       "nearest_simbad_sep_arcsec": "0.24",
       "nearest_simbad_z": "0.20836",
       "host_id": "",
-      "host_sep_arcsec": "",
+      "host_sep_arcsec": "0.254",
       "host_id_source": "",
       "z_used_for_D": "0.2084",
       "z_used_source": "SDSS_GAL",
@@ -1944,7 +1987,9 @@
       "desi_dr1_note": "DIRECT_MATCH (main/bright hp=17985 GALAXY/)",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2415961-imagecube-625854.fits | ASKAP:EMU SB85722 | SPEC:V/154/sdss16:1237679433989292170 | DESI_DR1:39627706513490820:hp17985",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "B5C_04 J024310-0304",
@@ -1989,7 +2034,7 @@
       "nearest_simbad_sep_arcsec": "0.782",
       "nearest_simbad_z": "0.47285",
       "host_id": "",
-      "host_sep_arcsec": "",
+      "host_sep_arcsec": "0.793",
       "host_id_source": "",
       "z_used_for_D": "0.4728",
       "z_used_source": "SDSS_GAL",
@@ -2032,7 +2077,9 @@
       "desi_dr1_note": "DIRECT_MATCH (main/dark hp=17732 GALAXY/)",
       "lobe_screen_v20_status": "L2_PASSIVE_GAL_3P8AS_D22_0P57",
       "primary_obs_ids": "FITS:cutout-2382096-imagecube-656088.fits | ASKAP:EMU SB89704 | SPEC:V/154/sdss16:1237679324474507804 | DESI_DR1:39627712934971179:hp17732",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "B5C_02 J210806-0016",
@@ -2077,7 +2124,7 @@
       "nearest_simbad_sep_arcsec": "",
       "nearest_simbad_z": "",
       "host_id": "",
-      "host_sep_arcsec": "",
+      "host_sep_arcsec": "1.100",
       "host_id_source": "",
       "z_used_for_D": "0.4923",
       "z_used_source": "SDSS_GAL",
@@ -2120,7 +2167,9 @@
       "desi_dr1_note": "DIRECT_MATCH (main/bright hp=19113 GALAXY/)",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2382093-imagecube-173515.fits | ASKAP:EMU SB51448 | SPEC:V/154/sdss16:1237663457239500456 | DESI_DR1:39627784007451691:hp19113",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "B5C_01 J021823-0819",
@@ -2165,7 +2214,7 @@
       "nearest_simbad_sep_arcsec": "",
       "nearest_simbad_z": "",
       "host_id": "",
-      "host_sep_arcsec": "",
+      "host_sep_arcsec": "1.367",
       "host_id_source": "",
       "z_used_for_D": "0.5867",
       "z_used_source": "SDSS_GAL",
@@ -2208,7 +2257,9 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2382092-imagecube-284710.fits | ASKAP:EMU SB59253 | SPEC:V/154/sdss16:1237670956792676644",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "B6C_06 J020318-0356",
@@ -2253,7 +2304,7 @@
       "nearest_simbad_sep_arcsec": "1.162",
       "nearest_simbad_z": "0.2931",
       "host_id": "SDSS J020318.94-035618.7",
-      "host_sep_arcsec": "1.162",
+      "host_sep_arcsec": "1.154",
       "host_id_source": "SIMBAD_OFFLINE_20261028_LE5AS",
       "z_used_for_D": "0.2931",
       "z_used_source": "SDSS_GAL",
@@ -2296,7 +2347,9 @@
       "desi_dr1_note": "NEARBY_COMPANION_SEP_8.7AS (main/bright)",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2382120-imagecube-411343.fits | ASKAP:EMU SB65905 | SPEC:V/154/sdss16:1237679323933245683",
-      "h1_h4_summary": "H1 favoured; minor morph/size caveat"
+      "h1_h4_summary": "H1 favoured; minor morph/size caveat",
+      "host_sep_legacy_logged_arcsec": "1.162",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "B6C_10 J211135-0035",
@@ -2341,7 +2394,7 @@
       "nearest_simbad_sep_arcsec": "0.642",
       "nearest_simbad_z": "0.464802",
       "host_id": "SDSS J211135.45-003506.5",
-      "host_sep_arcsec": "0.642",
+      "host_sep_arcsec": "0.611",
       "host_id_source": "SIMBAD_OFFLINE_20261028_LE5AS",
       "z_used_for_D": "0.465",
       "z_used_source": "MQ_SPEC:AR",
@@ -2384,7 +2437,9 @@
       "desi_dr1_note": "DIRECT_MATCH (main/dark hp=19107 GALAXY/)",
       "lobe_screen_v20_status": "L1_P2_CATWISE_2P2_3P6AS",
       "primary_obs_ids": "FITS:cutout-2382112-imagecube-173515.fits | ASKAP:EMU SB51448 | SPEC:V/154/sdss16:1237663542603809603 | DESI_DR1:39627777980242670:hp19107",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "0.642",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "B6C_01 J235053-0632",
@@ -2429,7 +2484,7 @@
       "nearest_simbad_sep_arcsec": "",
       "nearest_simbad_z": "",
       "host_id": "",
-      "host_sep_arcsec": "",
+      "host_sep_arcsec": "0.665",
       "host_id_source": "",
       "z_used_for_D": "0.6854",
       "z_used_source": "SDSS_GAL",
@@ -2472,7 +2527,9 @@
       "desi_dr1_note": "DIRECT_MATCH (main/dark hp=17376 GALAXY/)",
       "lobe_screen_v20_status": "FITS_P2_CATWISE_0P55AS",
       "primary_obs_ids": "FITS:cutout-2382113-imagecube-351346.fits | ASKAP:EMU SB62516 | SPEC:V/154/sdss16:1237680243596919414 | DESI_DR1:39627633910092227:hp17376",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
     {
       "name": "B7A_01 J223259-0200",
@@ -2560,7 +2617,9 @@
       "desi_dr1_note": "DIRECT_MATCH (main/dark hp=18678 QSO/HIZ)",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2415560-imagecube-527800.fits | ASKAP:EMU_2234+00A | DESI_DR1:39627742081194976:hp18678",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data"
+      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "host_sep_legacy_logged_arcsec": "0.217",
+      "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     }
   ],
   "table2_zphot_candidates": [
@@ -4234,14 +4293,10 @@
     ]
   },
   "open_gates": [
-    "SIMBAD live TAP outage (4 tested endpoints returned HTTP 404 / timeout) — retry prior to journal submission",
-    "NED TAP exact-coordinate re-query required (prior log had 28/44 offsets >15\", 38/44 TOP-50 truncation, only 6/44 z in 15\")",
-    "arXiv alias re-query for 7 retry query-string mismatches (#1, #31, #12, #7, #3, #29, #13)",
-    "M12 P1 optical/unWISE-neo7 counterpart recheck (10.03\" from mine2 L1; P2 clean)",
-    "B4_1 raw 1D SDSS spectrum visual inspection (PENDING_1D_SPEC; currently PROVISIONAL_LOW_Z z=0.880)",
-    "Independent automated full-text ADS/SciX search (manual SciX checks done; automated audit pending)",
-    "Explicit measurement masks recommended for bent/branched sources: #3, #18, B3_11",
-    "Pending VLASS/spec-z follow-up for 5 HOLD_INTERLOPER systems (#11, #23, N8, M14, B5C_11)"
+    "SIMBAD live TAP outage (4 tested endpoints returned HTTP 404 or timeout) — retry prior to journal submission",
+    "Deeper high-resolution radio imaging for M12 P1 (12.2\" FIRST northern double), B3_4 L1, and B3_11 inner E",
+    "Follow-up optical spectroscopy for low-S/N or photometric/tentative hosts (#1, B7A_07, B7A_17, B4_3, B4_6R)",
+    "Blind second-human morphology classification (Cohen's kappa) unavailable for solo undergraduate author"
   ],
   "known_redetected": [
     {
@@ -4285,14 +4340,15 @@
       "zenodo_zip_direct_retry_logs": 15,
       "zenodo_zip_b7_hit_summaries": 10,
       "zenodo_zip_without_individual_query_log": 19,
-      "proposed_aliases_note": "Add WISEA J023901.28-081636.6 for #18 J39.76-8.28 (alongside the 7 mismatch rows) when external re-query is authorized."
+      "proposed_aliases_note": "Add WISEA J023901.28-081636.6 for #18 J39.76-8.28 (alongside the 7 mismatch rows) when external re-query is authorized.",
+      "superseded_by": "arxiv8_alias_retry.csv (8/8 alias retry HTTP 200, 0 hits, combined 44/44 checked)"
     },
     "arxiv_http429_unretried": [],
     "arxiv_unlogged": [],
     "arxiv_retry_log": "casda_p5_arxiv15_retry.json (15/15 HTTP 200, total=0, 2026-12-21T11:16:49Z)",
     "arxiv_coverage_note": "Exact coordinate-string search (all:\"Jhhmmss\" OR all:\"hhmmss±ddmm\" OR all:\"hhmm±ddmm\"); does not catch sources listed only in VizieR/FITS/PDF supplements or shifted centroids.",
     "simbad_tap": "SERVICE_ERROR (2026-12-21: CDS Strasbourg primary server offline / HTTP 404 after cybersecurity incident; CfA and IDIA TAP mirrors timed out; CfA Sesame worked only for cached names such as M31 and [VV2006] J000416.7-290235, timing out on uncached WISEA lookups; simbad.nao.ac.jp/inasan.ru DNS failed. Log: casda_p5_simbad_tap_44.json)",
-    "automated_fulltext_ads": "UNCHECKED",
+    "automated_fulltext_ads": "COMPLETED_V21_HTTP200_45_OF_45 (positive control B4_7 recovered: 2018arXiv180807178V; 0 GRG discovery hits across 43 active + B7A_04)",
     "ned_tap_120arcsec": {
       "status": "REQUERY_REQUIRED",
       "http_200_count": 44,
@@ -4303,7 +4359,8 @@
       "max_abs_dz_among_6": 0.000231,
       "note": "Prior NED TAP query centers were built from rounded source names (offsets up to 59.52\" vs input catalog coords) and 38/44 hit TOP 50. Re-query with exact host coordinates and pagination/complete counts before making population-level NED claims.",
       "top50_limit_reached_count": 38,
-      "top50_note": "Renamed from top50_truncated_count because the number of omitted rows beyond TOP 50 is unknown."
+      "top50_note": "Renamed from top50_truncated_count because the number of omitted rows beyond TOP 50 is unknown.",
+      "superseded_by": "ned44_exact_coord_audit.csv (44/44 exact coords, 3,131 rows <=120\", max 162/query, 25/44 z within 5\", only #1 |dz|>0.02)"
     },
     "simbad_offline_snapshot": {
       "status": "SNAPSHOT_ONLY",
@@ -4337,11 +4394,11 @@
     },
     "simbad_live_tap": "SERVICE_ERROR (4 tested endpoints returned HTTP 404 or timeout on 2026-12-21; not zero matches)"
   },
-  "updated_utc": "2026-12-22T05:25:00Z",
+  "updated_utc": "2026-12-22T06:00:00Z",
   "vizier_9_catalogs": [
     {
       "catalog": "J/A+A/699/A257",
-      "ref": "Andernach et al. (2025; DOI pending online check)",
+      "ref": "Andernach & Bruggen (2025, DOI: 10.1051/0004-6361/202452961)",
       "bibcode": "2025A&A...699A.257A",
       "n_rows": 142,
       "matches_120as": 0,
@@ -4349,7 +4406,7 @@
     },
     {
       "catalog": "J/A+A/635/A5",
-      "ref": "Dabhade et al. (2020a, LoTSS I; DOI pending)",
+      "ref": "Dabhade et al. (2020a, LoTSS I, DOI: 10.1051/0004-6361/201935589)",
       "bibcode": "2020A&A...635A...5D",
       "n_rows": 259,
       "matches_120as": 0,
@@ -4485,9 +4542,9 @@
     "table1_spec_comparators": "28/28 matched <=5\" (6 DR16Q, 14 SDSS16, 4 6dFGS, 3 2QZ, 1 2dFGRS)",
     "table2_mq_provenance": "14/14 Phase 5 entries recovered in Milliquas v7.2 (VII/290); 6/14 in v8 (VII/294) <=6\"",
     "simbad_live_tap": "SERVICE_ERROR (still open)",
-    "sdss_1d_fits_spectra": "PENDING (B4_1, #1)"
+    "sdss_1d_fits_spectra": "MEASURED_SDSS_DR16_1D (B4_1 SN_ALL=2.81, #1 SN_ALL=1.46; see sdss_1d_line_measurements.json; N12 1D FITS hit transient SSL EOF after SpecObj z=0.81350)"
   },
-  "version": "2.3.0",
+  "version": "2.3.1",
   "table1_n_zspec": 29,
   "table2_n_zphot": 14,
   "total_active_candidates": 43,
@@ -4531,14 +4588,10 @@
     }
   ],
   "open_gates_v20": [
-    "SIMBAD live TAP outage (4/4 mirrors SERVICE_ERROR on 2026-12-21 UTC; offline 2026-10-28 snapshot checked 44/44)",
-    "M12 P1 northern 12.2\" double superposition (deeper high-res radio/IFU)",
-    "B3_4 L1 optically blank VLASS+AllWISE W1-W2=+1.35 AGN candidate check",
-    "B3_11 inner E deeper radio imaging & bent-pair confirmation",
-    "#1 SDSS 1D very low S/N (1.46) — deeper optical spectrum needed",
-    "B7A_07 DESI DR1 ZWARN=4 (dchi2=8.5) confirmation; B7A_17 & B4_3 spectroscopy",
-    "Second independent human blind classification (Cohen's kappa) not available for solo undergrad author",
-    "Overleaf PDF compile test, git commit/push, Zenodo DOI, PASA submission (CONFIDENTIAL HOLD)"
+    "SIMBAD live TAP outage (4 tested endpoints returned HTTP 404 or timeout) — retry prior to journal submission",
+    "Deeper high-resolution radio imaging for M12 P1 (12.2\" FIRST northern double), B3_4 L1, and B3_11 inner E",
+    "Follow-up optical spectroscopy for low-S/N or photometric/tentative hosts (#1, B7A_07, B7A_17, B4_3, B4_6R)",
+    "Blind second-human morphology classification (Cohen's kappa) unavailable for solo undergraduate author"
   ],
   "status": "ACTIVE_DRAFT_43_CANDIDATES_NOT_PUBLISHED",
   "ads_fulltext_audit_v21": {
@@ -4549,5 +4602,32 @@
     "grg_discovery_hits_43_active_plus_b7a04": 0,
     "blind_spot_verified": "2022MNRAS.512.4308B (Bhukta+2022) indexed on ADS but full-text 0340 & 3113 returns 0 (supplementary/VizieR table not indexed)",
     "token_stored": false
+  },
+  "track_c_repro_diff": {
+    "cores_fix_track_c_perp90": 23060,
+    "cores_test_m_standalone": 23049,
+    "diff_cores_count": 11,
+    "diff_core_emu_indices": [
+      593320,
+      675254,
+      705244,
+      955161,
+      1157251,
+      1421692,
+      1456484,
+      1508765,
+      1541478,
+      1566340,
+      1600542
+    ],
+    "diff_cores_explanation": "fix_track_c_perp90 pre-filters zcat_master to 0.05<=z<=6.0 before 3.0\" matching (23,060); test_m matches all is_spec=1 rows first and post-filters the nearest match (23,049), rejecting 11 cores that have a slightly closer z<0.05 (8) or z>6.0 (3) catalog entry.",
+    "groups_fix_track_c_perp90": 10982,
+    "groups_test_m_standalone": 10979,
+    "diff_group_emu_indices": [
+      1541478,
+      1566340,
+      1600542
+    ],
+    "diff_groups_explanation": "Exact 3-group difference is strictly these 3 of the 11 excluded cores that possess 3, 2, and 2 eligible lobes in (6\", 260\"]."
   }
 }
