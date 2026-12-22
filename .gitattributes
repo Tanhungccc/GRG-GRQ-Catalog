@@ -1,14 +1,6 @@
-# Enforce LF line endings for deterministic cross-platform SHA-256 checksums
 * text=auto eol=lf
-*.md text eol=lf
-*.txt text eol=lf
-*.csv text eol=lf
-*.json text eol=lf
-*.py text eol=lf
-*.tex text eol=lf
-*.bib text eol=lf
-*.cff text eol=lf
 *.fits binary
 *.png binary
-*.jpg binary
+*.npz binary
+*.pdf binary
 *.zip binary

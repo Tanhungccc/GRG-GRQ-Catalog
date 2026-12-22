@@ -1,7 +1,7 @@
-cff-version: 2.2.0
+cff-version: 1.2.0
 message: "If you use this catalog or dataset, please cite it as below."
-title: "A Southern-Sky Catalog of 43 Candidate Giant Radio Galaxy and Quasar Systems from Public ASKAP Archival Data (v2.2)"
-version: 2.2.0
+title: "A Southern-Sky Catalog of 43 Candidate Giant Radio Galaxy and Quasar Systems from Public ASKAP Archival Data"
+version: 2.3.0
 date-released: "2026-12-22"
 license: "CC-BY-4.0"
 authors:

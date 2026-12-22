@@ -1,8 +1,5 @@
 {
   "timestamp_utc": "2026-12-21T11:06:36.754605+00:00",
-  "total_table1_zspec": 28,
-  "total_table2_zphot": 16,
-  "total_paper1": 44,
   "table1_by_batch": {
     "Phase4_v2": 3,
     "Phase5_B1": 7,
@@ -4265,7 +4262,6 @@
     }
   ],
   "b7_zphot_pending_novelty": [],
-  "catalog_version": "v1.9",
   "wide_cutout_verification": {
     "release": "v1.2",
     "date_utc": "2026-12-21T10:57:01.859066+00:00",
@@ -4341,7 +4337,7 @@
     },
     "simbad_live_tap": "SERVICE_ERROR (4 tested endpoints returned HTTP 404 or timeout on 2026-12-21; not zero matches)"
   },
-  "updated_utc": "2026-12-21T16:44:31Z",
+  "updated_utc": "2026-12-22T05:25:00Z",
   "vizier_9_catalogs": [
     {
       "catalog": "J/A+A/699/A257",
@@ -4491,7 +4487,7 @@
     "simbad_live_tap": "SERVICE_ERROR (still open)",
     "sdss_1d_fits_spectra": "PENDING (B4_1, #1)"
   },
-  "version": "v2.1",
+  "version": "2.3.0",
   "table1_n_zspec": 29,
   "table2_n_zphot": 14,
   "total_active_candidates": 43,
@@ -4544,7 +4540,7 @@
     "Second independent human blind classification (Cohen's kappa) not available for solo undergrad author",
     "Overleaf PDF compile test, git commit/push, Zenodo DOI, PASA submission (CONFIDENTIAL HOLD)"
   ],
-  "status": "CONFIDENTIAL_DRAFT_V21_NOT_PUBLISHED",
+  "status": "ACTIVE_DRAFT_43_CANDIDATES_NOT_PUBLISHED",
   "ads_fulltext_audit_v21": {
     "endpoint": "https://api.adsabs.harvard.edu/v1/search/query",
     "n_targets": 45,
