@@ -4692,7 +4692,7 @@
         "sep_arcsec": 14.2
       }
     },
-    "other_tables": "Bhukta et al. (2024, 34 sources, all Dec > 0) and Manik et al. (2025, 986 quasars): no match within 120 arcsec",
+    "other_tables": "Bhukta et al. (2024, 34 sources, all Dec > 0) and Manik et al. (2025, 369 extended radio quasars with listed positions, 53 of them giant): no match within 120 arcsec",
     "file": "tgss_giant_crossmatch.csv",
     "note": "The five Table 2 matches are prior candidates; B4_3 and B4_7 are already listed as published sources."
   }
