@@ -16,7 +16,7 @@
 | `scripts/wide_search/` | `supplementary_sample/` | Supplementary sample: code, results, and input cutouts |
 | `paper/pasa_paper1/` | not included | LaTeX source, figures, and image descriptions of the paper |
 
-All sources are candidates. None is confirmed as a giant radio galaxy or quasar by this work.
+The nine Tier A systems are identified as giant radio sources (eight quasars and one galaxy) from their radio morphology, host, and spectroscopic redshift. This is not a direct proof that the lobes belong to the host. The Tier B and C systems and the supplementary sample remain candidates.
 
 ## Summary
 
