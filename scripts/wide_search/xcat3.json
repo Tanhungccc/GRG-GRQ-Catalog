@@ -1,0 +1,76 @@
+{
+ "Ramdhanie2023": {
+  "n": 63,
+  "dec": [
+   -10.9606,
+   53.4219
+  ],
+  "hits": [],
+  "nearest_arcmin": 86.8,
+  "nearest_pair": 26,
+  "nearest_name": "SDSS J135435.29$-$042027.3",
+  "control": "96/96",
+  "chance": 0.0
+ },
+ "Norris2025 centroid": {
+  "n": 30,
+  "dec": [
+   -62.67416,
+   -49.00161
+  ],
+  "hits": [],
+  "nearest_arcmin": 4995.7,
+  "nearest_pair": 3,
+  "nearest_name": "J200626.4-614932",
+  "control": "96/96",
+  "chance": 0.0
+ },
+ "Norris2025 host": {
+  "n": 27,
+  "dec": [
+   -62.67408333333333,
+   -49.55047222222222
+  ],
+  "hits": [],
+  "nearest_arcmin": 4995.8,
+  "nearest_pair": 3,
+  "nearest_name": "J200627.21-614924.9",
+  "control": "96/96",
+  "chance": 0.0
+ },
+ "Koribalski2026": {
+  "n": 15,
+  "dec": [
+   -27.876472222222223,
+   -21.425972222222224
+  ],
+  "hits": [],
+  "nearest_arcmin": 6621.5,
+  "nearest_pair": 21,
+  "nearest_name": "J010721.41--234734.1",
+  "control": "96/96",
+  "chance": 0.0
+ },
+ "Paliya2025 (names in text)": {
+  "n": 0
+ },
+ "Sethi2025 (names in text)": {
+  "n": 0
+ },
+ "Rasakanya2026 (names in text)": {
+  "n": 0
+ },
+ "Maurya2027 (names in text)": {
+  "n": 68,
+  "dec": [
+   -80.99472222222222,
+   82.53777777777778
+  ],
+  "hits": [],
+  "nearest_arcmin": 111.5,
+  "nearest_pair": 0,
+  "nearest_name": "J133603.8+030732",
+  "control": "96/96",
+  "chance": 0.0
+ }
+}
