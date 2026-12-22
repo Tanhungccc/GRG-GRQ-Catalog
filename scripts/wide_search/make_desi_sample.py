@@ -1,6 +1,6 @@
 """Table, measurements and figure for the seven DESI-selected giant radio source candidates.
 Inputs: data/ (EMU cutouts, VLASS cutouts, DESI DR1 spectra, LS-DR10 images, sources.json).
-Usage: python make_desi_sample.py [--paper DIR]   (writes DIR/figures/fig11_desi_sample.png, desi_sample.csv/.json, table_desi_sample.tex)"""
+Usage: python make_desi_sample.py [--paper DIR]   (writes DIR/figures/fig11_desi_sample.jpg, desi_sample.csv/.json, table_desi_sample.tex)"""
 import argparse,csv,json,warnings
 from pathlib import Path
 import numpy as np,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
@@ -55,7 +55,7 @@ for k,(p,s) in enumerate(zip(ax,src)):
     if k%4==0: p.set_ylabel(r'$\Delta$Dec (arcsec)')
     if k>2: p.set_xlabel(r'$\Delta$RA (arcsec)')
 ax[7].axis('off'); ax[7].legend(handles=[Line2D([],[],c='cyan',label=r'EMU 943 MHz (from $3\sigma$)'),Line2D([],[],c='#ff8c00',label=r'VLASS 3 GHz (from $2.5\sigma$)'),Line2D([],[],c='w',lw=1.6,label='DESI host position')],loc='center',fontsize=12,facecolor='0.35',labelcolor='w')
-fig.tight_layout(); fig.savefig(a.paper/'figures/fig11_desi_sample.png',dpi=160)
+fig.tight_layout(); fig.savefig(a.paper/'figures/fig11_desi_sample.jpg',dpi=160,pil_kwargs=dict(quality=93,subsampling=0))
 json.dump(R,open(H/'desi_sample.json','w'),indent=1)
 with open(H/'desi_sample.csv','w',newline='',encoding='utf8') as f: W=csv.DictWriter(f,R[0]); W.writeheader(); W.writerows(R)
 for q in R: print({k:v for k,v in q.items()})

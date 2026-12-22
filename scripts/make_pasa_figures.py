@@ -79,7 +79,12 @@ def save(fig, name, dpi=200):
     bad = covered(fig)
     if bad:
         raise SystemExit(f"{name}: covers data: " + "; ".join(bad))
-    fig.savefig(a.out_dir / name, dpi=dpi)
+    # no transparency layer (journal requirement); photographic figures as JPEG to keep the files small
+    if name.endswith(".jpg"):
+        fig.savefig(a.out_dir / name, dpi=dpi, pil_kwargs=dict(quality=93, subsampling=0))
+    else:
+        fig.savefig(a.out_dir / name, dpi=dpi)
+        Image.open(a.out_dir / name).convert("RGB").save(a.out_dir / name, optimize=True, dpi=(dpi, dpi))
     plt.close(fig)
     print("ok", name)
 
@@ -344,7 +349,7 @@ for ax, (tag, title, extra) in zip(axes.flat, panels):
         ax.plot(*q, color="white", lw=1.6, path_effects=[pe.withStroke(linewidth=3, foreground="black")])
     sky_axes(ax, 190, 60)
     ax.set_title(f"{title} (380″×380″), host z={row['z']}\nEMU RMS={rms * 1e6:.0f} µJy/beam", fontsize=9)
-sky_figure(fig, axes, "LS-DR10 images. Cyan: EMU at 3, 5, 10, 20, … 320σ. Orange: VLASS 1.2 at 4, 8, 16, 32, 64σ. Yellow +: EMU peak. White ticks: host.", "fig12_excluded_lobes.png")
+sky_figure(fig, axes, "LS-DR10 images. Cyan: EMU at 3, 5, 10, 20, … 320σ. Orange: VLASS 1.2 at 4, 8, 16, 32, 64σ. Yellow +: EMU peak. White ticks: host.", "fig12_excluded_lobes.jpg")
 
 # Figure 4: effect of the mask definition
 fig, axes = plt.subplots(3, 3, figsize=(10.26, 9.54), gridspec_kw=dict(hspace=0.3, wspace=0.12))

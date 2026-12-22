@@ -64,6 +64,13 @@ def main():
     isl3 = {r["source_name"]: r["n_isl_3s"] for r in read_csv(cat / "measurements_by_fits.csv") if r["role"] == "primary" and r["n_isl_3s"] and r["catalog_status"].startswith("active")}
     check("Island column equals 3-sigma count", [r["name"] for r in active if r["name"] in isl3 and r["isl"] != isl3[r["name"]] + "i"], [])
 
+    lit = read_csv(cat / "literature_redshift_check.csv")
+    for zt, want in (("z_spec", (962, 13, 2, 415, 0)), ("z_phot", (968, 72, 36, 417, 1))):
+        s = [r for r in lit if r["z_type"] == zt]
+        low = [r for r in s if float(r["size_at_z_desi_mpc"]) < 0.695]
+        off = sum(abs(float(r["z_desi"]) - float(r["z_published"])) / (1 + float(r["z_desi"])) > 0.15 for r in s)
+        check(f"Published {zt} hosts against DESI (n, off, < 0.7 Mpc, >= 1 Mpc, of these < 0.7)",
+              (len(s), off, len(low), sum(float(r["size_published_mpc"]) >= 1 for r in s), sum(float(r["size_published_mpc"]) >= 1 for r in low)), want)
     nb = read_csv(cat / "lobe_neighbour_check.csv")
     tier = {r["name"]: r["evidence_tier"] for r in active}
     check("Lobe-neighbour check covers the candidates", {r["name"]: r["evidence_tier"] for r in nb}, tier)

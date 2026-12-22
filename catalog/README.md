@@ -12,7 +12,7 @@
 | Repository | Archive package | Contents |
 | --- | --- | --- |
 | `catalog/` | top directory | Tables 1 and 2, evidence tiers, cross-matches, measurements, and test results |
-| `scripts/` | `scripts/` (ten scripts) | Reproduction, verification, figure, and packaging scripts |
+| `scripts/` | `scripts/` (eleven scripts) | Reproduction, verification, figure, and packaging scripts |
 | `scripts/wide_search/` | `supplementary_sample/` | Supplementary sample: code, results, and input cutouts |
 | `paper/pasa_paper1/` | not included | LaTeX source, figures, and image descriptions of the paper |
 
@@ -25,6 +25,7 @@ The nine Tier A systems are identified as giant radio sources (eight quasars and
 - **Ordinal Evidence Tiers (`catalog/tiers_h1_h4_matrix.csv`):** `Tier A = 9` (all `z_spec`, `8/9 ≥ 1.0 Mpc`), `Tier B = 22` (`11 z_spec`, `11 z_phot`), `Tier C = 7` (`5 z_spec`, `2 z_phot`). Across all 38 active systems, `13/38` are three-island (`3i`) at `3σ` (`2` in Tier A: `#31`, `B7A_01`); at `5σ`, `B6C_06` and `B7A_17` also split into three.
 - **Tier A criteria and beam-corrected sizes (`catalog/tier_criteria.csv`, `38` rows):** the five numerical criteria for Tier A, the `5σ` size less one beam major axis (`24/38 ≥ 1.0 Mpc`), and the lobe separation `D_sep` of the EMU-search systems (`6/18 ≥ 1.0 Mpc`). The criteria were written after grading and used only to lower a tier: `N6`, `M5R`, `B4_2`, `B5C_04`, and `B6C_10` moved from Tier A to Tier B, and `B6C_01` from Tier A to Tier C, because none of their lobe peaks has a VLASS or FIRST component (`B6C_01` also fails the next check).
 - **Lobe-neighbour check (`catalog/lobe_neighbour_check.csv`, `75` lobes):** a lobe is doubtful if it is not joined to the core at `3σ` and an unrelated radio source at least half as bright lies within `90"`. This puts `N12` and `B6C_01` in Tier C.
+- **Published redshifts against DESI DR1 (`catalog/literature_redshift_check.csv`, `1,930` rows):** host redshifts and sizes of giant radio sources from five published catalogues, compared with DESI DR1 spectra (`scripts/literature_redshift_check.py`).
 - **CatSouth redshifts (`catalog/catsouth_redshifts.csv`, `38` rows):** photometric redshifts of Fu et al. (2025) for `11` Table 1 and `8` Table 2 hosts, with sizes recomputed at those redshifts. The adopted redshifts are unchanged.
 - **Aligned-pair control (`catalog/m_aligned_pairs_null.json`):** EMU pairs whose two lobes point along the source axis, compared with shifted cores (`scripts/aligned_pairs_null.py`).
 - **Known systems recovered (`catalog/known_redetected.csv`, `2` rows):** `B4_7` (`2018arXiv180807178V`) and `B4_3` (Zhelenkova & Khoruzhenko 2026) were published by others and are not counted among the 38 candidates. Screening and cross-match files made before `B4_3` was moved still contain it, sometimes labelled `Table2`.

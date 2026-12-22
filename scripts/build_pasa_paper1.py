@@ -34,7 +34,7 @@ def main():
         for fn in required:
             zf.write(paper_dir / fn, arcname=fn)
             added.append(fn)
-        for fp in sorted((paper_dir / "figures").glob("*.png")):
+        for fp in sorted(p for p in (paper_dir / "figures").iterdir() if p.suffix in (".png", ".jpg")):
             rel = fp.relative_to(paper_dir).as_posix()
             zf.write(fp, arcname=rel)
             added.append(rel)
