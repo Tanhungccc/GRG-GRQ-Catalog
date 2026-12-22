@@ -42,7 +42,7 @@ def main():
     t1 = read_csv(cat / "table1_zspec_grgs.csv")
     t2 = read_csv(cat / "table2_zphot_candidates.csv")
     active = t1 + t2
-    check("active totals", [m1["table1_n_zspec"], m1["table2_n_zphot"], m1["total_active_candidates"]], [29, 14, 43])
+    check("active totals", [m1["table1_n_zspec"], m1["table2_n_zphot"], m1["total_active_candidates"]], [29, 13, 42])
     check("tier counts", m1["tier_counts"], dict(collections.Counter(r["evidence_tier"] for r in active)))
     check("table1_by_batch", m1["table1_by_batch"], dict(collections.Counter(r["batch"] for r in t1)))
 
@@ -54,7 +54,7 @@ def main():
         check(f"{cff_path.relative_to(root)} cff-version", cff_spec, "1.2.0")
         check(f"{cff_path.relative_to(root)} version", cff_ver, m1["version"])
 
-    # 4. CSV vs TeX alignment (43 rows; Table 1 has 9 cols, Table 2 has 10 cols with z_min)
+    # 4. CSV vs TeX alignment (42 rows; Table 1 has 9 cols, Table 2 has 10 cols with z_min)
     tex_tables = (tex_dir / "tables_generated.tex").read_text(encoding="utf-8")
     tex_plain = tex_tables.replace(r"\_", "_").replace(r"\#", "#").replace(r"$\pm$", "±").replace(r"$\sigma$", "σ").replace(r"$^{\dagger}$", "")
     # Table cells may add the redshift source after the size range
@@ -67,7 +67,7 @@ def main():
             matched += 1
         elif len(cols) == 10 and [cols[3], size(cols[6]), cols[8]] == [r["z"], size(r["d_mpc"]), r["evidence_tier"]]:
             matched += 1
-    check("CSV vs TeX (name, z, d_mpc, tier)", matched, 43)
+    check("CSV vs TeX (name, z, d_mpc, tier)", matched, 42)
 
     # 5. Table 1 host_sep_arcsec unified 29/29 check
     sep_ok = 0
@@ -90,7 +90,7 @@ def main():
     b311_rows = [r for r in mbf if r["source_name"].startswith("B3_11 ")]
     check("B3_11 split active vs historical", sorted(r["catalog_status"] for r in b311_rows), ["active_primary", "historical_superseded"])
 
-    # 8. Planck18 reproduction on all 38 rows with LAS_5s / LAS_3s
+    # 8. Planck18 reproduction on all 37 rows with LAS_5s / LAS_3s
     p18_max_diff = 0.0
     p18_checked = 0
     for r in active:
@@ -105,7 +105,7 @@ def main():
             d3_rep = float(r["d_3s_mpc"])
             p18_max_diff = max(p18_max_diff, abs(d5_calc - d5_rep), abs(d3_calc - d3_rep))
             p18_checked += 1
-    check("Planck18 LAS->D rows checked", p18_checked, 38)
+    check("Planck18 LAS->D rows checked", p18_checked, 37)
     check("Planck18 max |diff| <= 0.001 Mpc", p18_max_diff <= 0.001, True)
 
     # 9. Editorial / stale phrase scan in manuscript
@@ -118,6 +118,8 @@ def main():
         "0/29 conflicts",
         "the true host/agn",
         "draft v",
+        "43 candidate",
+        "/43",
         "track~c",
         "phase4",
         "phase5",

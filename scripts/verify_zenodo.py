@@ -55,8 +55,8 @@ def main():
     t1 = read_csv(root / "table1_zspec_grgs.csv")
     t2 = read_csv(root / "table2_zphot_candidates.csv")
     active = t1 + t2
-    check("active totals [T1, T2, total]", [m1["table1_n_zspec"], m1["table2_n_zphot"], m1["total_active_candidates"]], [29, 14, 43])
-    check("CSV row counts [T1, T2]", [len(t1), len(t2)], [29, 14])
+    check("active totals [T1, T2, total]", [m1["table1_n_zspec"], m1["table2_n_zphot"], m1["total_active_candidates"]], [29, 13, 42])
+    check("CSV row counts [T1, T2]", [len(t1), len(t2)], [29, 13])
     check("tier counts", m1["tier_counts"], dict(collections.Counter(r["evidence_tier"] for r in active)))
     check("table1_by_batch", m1["table1_by_batch"], dict(collections.Counter(r["batch"] for r in t1)))
 
@@ -109,7 +109,14 @@ def main():
     nv_hit = sorted(r["name"].split()[0] for r in nv if float(r["nvgrc_sep_arcsec"]) <= 120)
     check("NVGRC matches <=120 arcsec", nv_hit, ["B4_3", "B7A_13"])
     check("Zhelenkova & Khoruzhenko 2026 matches <=120 arcsec", [r["name"].split()[0] for r in nv if float(r["zk2026_host_sep_arcsec"]) <= 120], ["B4_3"])
-    check("NVGRC flag in Table 2", sorted(r["name"].split()[0] for r in t2 if "PRIOR_CANDIDATE_NVGRC2016" in r["sensitivity_flags"]), nv_hit)
+    check("NVGRC flag in Table 2", sorted(r["name"].split()[0] for r in t2 if "PRIOR_CANDIDATE_NVGRC2016" in r["sensitivity_flags"]), ["B7A_13"])
+    known = sorted(r["name"].split()[0] for r in read_csv(root / "known_redetected.csv"))
+    check("Known systems (CSV)", known, ["B4_3", "B4_7"])
+    check("Known systems (JSON)", sorted(r["name"].split()[0] for r in m1["known_redetected"]), known)
+    names = [r["name"] for r in active]
+    check("Known systems not among candidates", [n for n in names if n.split()[0] in known], [])
+    for fn in ("tiers_h1_h4_matrix.csv", "p_dproj_sensitivity.csv"):
+        check(f"{fn} names", sorted(r["name"] for r in read_csv(root / fn)), sorted(names))
 
     # 9. Optional astropy Planck18 LAS->D check
     try:
@@ -124,7 +131,7 @@ def main():
                 d3_calc = float(l3) * scale
                 p18_max_diff = max(p18_max_diff, abs(d5_calc - float(r["d_5s_mpc"])), abs(d3_calc - float(r["d_3s_mpc"])))
                 p18_checked += 1
-        check("Planck18 LAS->D rows checked", p18_checked, 38)
+        check("Planck18 LAS->D rows checked", p18_checked, 37)
         check("Planck18 max |diff| <= 0.001 Mpc", p18_max_diff <= 0.001, True)
     except ImportError:
         print("SKIP | Planck18 LAS->D check (astropy not installed)")

@@ -49,12 +49,12 @@ for k, c in colors.items():
             ax.scatter([float(x["radio_ra_deg"]) for x in r], [float(x["radio_dec_deg"]) for x in r],
                        label=f"{z} Tier {k} ({len(r)})", **kw)
 ax.scatter([356.05494], [-11.29818], s=55, c="#b2182b", marker="x", linewidths=1.4, label="B7A_04 (excluded)", zorder=5)
-ax.scatter([55.5333], [-4.59], s=50, c="#6a3d9a", marker="^", linewidths=0.6, edgecolors="black", label="B4_7 (known GRG)", zorder=5)
+ax.scatter([69.98427, 55.5333], [-11.36771, -4.59], s=50, c="#6a3d9a", marker="^", linewidths=0.6, edgecolors="black", label="B4_3, B4_7 (known GRGs)", zorder=5)
 ax.scatter([12.85], [-27.13], s=65, c="gold", marker="*", edgecolors="black", linewidths=0.5, label="South Galactic Pole", zorder=6)
 ax.set(xlabel="RA J2000 [deg]", ylabel="Dec J2000 [deg]", xlim=(365, -5), ylim=(-43, 3))
 ax.set_title(f"Sky Distribution: {len(t1) + len(t2)} Candidates ({len(t1)} {ZS} + {len(t2)} {ZP})", fontsize=9.5)
 ax.grid(alpha=0.22)
-ax.legend(fontsize=6.8, ncol=2, loc="lower left", framealpha=0.92)
+ax.legend(fontsize=6.8, ncol=2, loc="lower center", bbox_to_anchor=(0.46, 0.0), framealpha=0.92)
 fig.tight_layout()
 fig.savefig(a.out_dir / "fig1_sky_distribution.png", dpi=200)
 
@@ -71,7 +71,7 @@ for k, c in colors.items():
                         ecolor=c, capsize=2, label=f"{z} Tier {k} ({len(r)})", **kw)
 ax.axhline(0.7, color="#333333", ls="--", lw=1.0, label="0.7 Mpc threshold")
 ax.axhline(1.0, color="#777777", ls=":", lw=0.9, label="1.0 Mpc reference")
-ax.set(xlabel="Redshift z", ylabel=r"$D_{\mathrm{proj}}$ [Mpc] (Planck 2018)", xlim=(0.0, 2.2), ylim=(0.55, 2.85))
+ax.set(xlabel="Redshift z", ylabel=r"$D_{\mathrm{proj}}$ [Mpc] (Planck 2018)", xlim=(0.0, 2.2), ylim=(0.55, 3.3))
 ax.set_title(f"Projected Linear Size vs Redshift (Tier A={n['A']}, B={n['B']}, C={n['C']})", fontsize=9.5)
 ax.grid(alpha=0.22)
 ax.legend(fontsize=6.8, ncol=2, loc="upper right", framealpha=0.92)

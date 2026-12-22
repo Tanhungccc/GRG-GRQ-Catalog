@@ -30,7 +30,6 @@ B6C_01 J235053-0632,T1_zspec,A,0.6854,254.4,1.856,YES,z_spec (size depends on ma
 B7A_01 J223259-0200,T1_zspec,A,1.72020,188.0,1.631,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
 J034021.6-311352,T2_zphot,B,0.336±0.027,,0.885,NO,No D22 error — sensitivity scenario only (no Gaussian P),,,,UNAVAILABLE,UNAVAILABLE
 J003132.1-201021,T2_zphot,B,0.694±0.065,,0.867,NO,No D22 error — sensitivity scenario only (no Gaussian P),,,,UNAVAILABLE,UNAVAILABLE
-B4_3 J043956-1122,T2_zphot,C,0.508±0.088,256.23,1.612,YES,Gaussian D22=0.508±0.088 (non-Gaussian outlier caveat),1.337,1.624,1.829,1.0000,0.9988
 B4_4 J053301-0912,T2_zphot,B,0.300,290.7,1.336,YES,No D22 error — sensitivity scenario only (no Gaussian P),,,,UNAVAILABLE,UNAVAILABLE
 B4_5 J022133-1357,T2_zphot,B,1.396±0.289,127.7,1.098,YES,Gaussian D22=1.396±0.289 (non-Gaussian outlier caveat),1.029,1.103,1.110,0.9997,0.9733
 B4_6R J015516-1448,T2_zphot,B,1.800,115.1,0.997,NO,Gaussian D22=1.426±0.416 (non-Gaussian outlier caveat),0.869,0.991,1.000,0.9894,0.0863
