@@ -54,7 +54,7 @@ def main():
         check(f"{cff_path.relative_to(root)} cff-version", cff_spec, "1.2.0")
         check(f"{cff_path.relative_to(root)} version", cff_ver, m1["version"])
 
-    # 4. CSV vs TeX alignment (43 rows)
+    # 4. CSV vs TeX alignment (43 rows; Table 1 has 9 cols, Table 2 has 10 cols with z_min)
     tex_tables = (tex_dir / "tables_generated.tex").read_text(encoding="utf-8")
     tex_plain = tex_tables.replace(r"\_", "_").replace(r"\#", "#").replace(r"$\pm$", "±").replace(r"$\sigma$", "σ")
     matched = 0
@@ -62,6 +62,8 @@ def main():
         row_line = next((ln for ln in tex_plain.splitlines() if f"& {r['name']} &" in ln), "")
         cols = [c.strip() for c in row_line.split("&")]
         if len(cols) == 9 and [cols[3], cols[5], cols[7]] == [r["z"], r["d_mpc"], r["evidence_tier"]]:
+            matched += 1
+        elif len(cols) == 10 and [cols[3], cols[6], cols[8]] == [r["z"], r["d_mpc"], r["evidence_tier"]]:
             matched += 1
     check("CSV vs TeX (name, z, d_mpc, tier)", matched, 43)
 

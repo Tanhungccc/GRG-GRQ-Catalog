@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Standalone verification script for an unpacked Zenodo catalog package.
+
+Run from inside the unpacked zenodo_v1 directory (or pass --root <path>).
+Only the Python standard library is required for manifest/CSV/JSON checks;
+if astropy is installed, Planck18 LAS->D conversions are also verified.
+"""
+import argparse
+import collections
+import csv
+import hashlib
+import json
+import math
+import sys
+from pathlib import Path
+
+
+def read_csv(path: Path):
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def angular_sep_arcsec(ra1_deg: float, dec1_deg: float, ra2_deg: float, dec2_deg: float) -> float:
+    r1, d1 = math.radians(ra1_deg), math.radians(dec1_deg)
+    r2, d2 = math.radians(ra2_deg), math.radians(dec2_deg)
+    a = math.sin((d2 - d1) / 2.0) ** 2 + math.cos(d1) * math.cos(d2) * math.sin((r2 - r1) / 2.0) ** 2
+    return math.degrees(2.0 * math.asin(min(1.0, math.sqrt(a)))) * 3600.0
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--root",
+        default="",
+        help="Path to unpacked zenodo_v1 directory (default: parent of scripts/)",
+    )
+    args = parser.parse_args()
+    root = Path(args.root).resolve() if args.root else Path(__file__).resolve().parents[1]
+    failures = []
+
+    def check(label, got, expected):
+        ok = got == expected
+        print(f"{'PASS' if ok else 'FAIL'} | {label}: got={str(got)[:100]}" + ("" if ok else f" expected={str(expected)[:100]}"))
+        if not ok:
+            failures.append(label)
+
+    # 1. SHA256SUMS.txt
+    manifest = root / "SHA256SUMS.txt"
+    rows = [line.split(None, 1) for line in manifest.read_text(encoding="utf-8").splitlines() if line.strip()]
+    ok_cnt = sum((root / fn).is_file() and hashlib.sha256((root / fn).read_bytes()).hexdigest() == dg for dg, fn in rows)
+    check("SHA256SUMS.txt checksums", ok_cnt, len(rows))
+
+    # 2. Master JSON & CSV counts
+    m1 = json.loads((root / "paper1_master_grg_catalog.json").read_text(encoding="utf-8"))
+    t1 = read_csv(root / "table1_zspec_grgs.csv")
+    t2 = read_csv(root / "table2_zphot_candidates.csv")
+    active = t1 + t2
+    check("active totals [T1, T2, total]", [m1["table1_n_zspec"], m1["table2_n_zphot"], m1["total_active_candidates"]], [29, 14, 43])
+    check("CSV row counts [T1, T2]", [len(t1), len(t2)], [29, 14])
+    check("tier counts", m1["tier_counts"], dict(collections.Counter(r["evidence_tier"] for r in active)))
+    check("table1_by_batch", m1["table1_by_batch"], dict(collections.Counter(r["batch"] for r in t1)))
+
+    # 3. CITATION.cff version parity
+    cff = (root / "CITATION.cff").read_text(encoding="utf-8").splitlines()
+    cff_ver = next((ln.split(":", 1)[1].strip().strip("'\"") for ln in cff if ln.startswith("version:")), None)
+    cff_spec = next((ln.split(":", 1)[1].strip().strip("'\"") for ln in cff if ln.startswith("cff-version:")), None)
+    check("CITATION.cff cff-version", cff_spec, "1.2.0")
+    check("CITATION.cff version", cff_ver, m1["version"])
+
+    # 4. Table 1 host_sep_arcsec check (pure stdlib Haversine)
+    sep_ok = 0
+    for r in t1:
+        if r.get("host_sep_arcsec", "").strip():
+            sep = angular_sep_arcsec(
+                float(r["radio_ra_deg"]), float(r["radio_dec_deg"]),
+                float(r["host_ra_deg"]), float(r["host_dec_deg"]),
+            )
+            if abs(sep - float(r["host_sep_arcsec"])) < 0.002:
+                sep_ok += 1
+    check("Table 1 unified host_sep_arcsec", sep_ok, 29)
+
+    # 5. Table 2 Milliquas 0.1-step rounding check
+    mq_no_err = [r for r in t2 if "±" not in r["z"]]
+    check("Table 2 un-errored Milliquas count", len(mq_no_err), 10)
+    bad_round = [r["name"] for r in mq_no_err if "." in r["z"] and len(r["z"].split(".")[1]) != 1]
+    check("Table 2 Milliquas 1-decimal formatting", bad_round, [])
+
+    # 6. DESI distinct TARGETIDs
+    dj = json.loads((root / "desi_dr1_all_15_1d_summary.json").read_text(encoding="utf-8"))
+    dr = read_csv(root / "desi_dr1_crossmatch.csv")
+    check("DESI unique TARGETIDs", dj["n_unique_targets_verified"], len(set(r["targetid"] for r in dr)))
+
+    # 7. measurements_by_fits.csv
+    mbf = read_csv(root / "measurements_by_fits.csv")
+    check("measurements_by_fits row count", len(mbf), 56)
+    b311_rows = [r for r in mbf if r["source_name"].startswith("B3_11 ")]
+    check("B3_11 active vs historical split", sorted(r["catalog_status"] for r in b311_rows), ["active_primary", "historical_superseded"])
+
+    # 8. Track C null audit consistency
+    tc = json.loads((root / "track_c_shifted_core_audit.json").read_text(encoding="utf-8"))
+    check("Track C real counts", [tc["real_counts"][k] for k in ("60-120", "120-180", "180-300", "300-480")], [93, 60, 343, 804])
+    check("Track C shifted-core total mean", round(tc["shifted_core_mc"]["total_null_mean"], 1), 1190.4)
+    check("Track C azimuth-shuffle total mean", round(tc["azimuth_shuffle_mc"]["total_null_mean"], 2), 1715.59)
+    check("Track C perp90 total", tc["perp90_total_pairs"], 1678)
+
+    # 9. Optional astropy Planck18 LAS->D check
+    try:
+        from astropy.cosmology import Planck18
+        p18_max_diff = 0.0
+        p18_checked = 0
+        for r in active:
+            l5, l3, zd = r.get("las_5s_arcsec", "").strip(), r.get("las_3s_arcsec", "").strip(), r.get("z_used_for_D", "").strip()
+            if l5 and l3 and zd:
+                scale = Planck18.kpc_proper_per_arcmin(float(zd)).value / 60000.0
+                d5_calc = float(l5) * scale
+                d3_calc = float(l3) * scale
+                p18_max_diff = max(p18_max_diff, abs(d5_calc - float(r["d_5s_mpc"])), abs(d3_calc - float(r["d_3s_mpc"])))
+                p18_checked += 1
+        check("Planck18 LAS->D rows checked", p18_checked, 38)
+        check("Planck18 max |diff| <= 0.001 Mpc", p18_max_diff <= 0.001, True)
+    except ImportError:
+        print("SKIP | Planck18 LAS->D check (astropy not installed)")
+
+    # 10. Optional numpy check on track_c_realizations.npz
+    try:
+        import numpy as np
+        with np.load(root / "track_c_realizations.npz") as npz:
+            check("track_c_realizations keys non-empty", len(npz.files) > 0, True)
+    except ImportError:
+        print("SKIP | track_c_realizations.npz load check (numpy not installed)")
+
+    print(f"Summary: {len(failures)} failure(s)")
+    sys.exit(0 if not failures else 1)
+
+
+if __name__ == "__main__":
+    main()

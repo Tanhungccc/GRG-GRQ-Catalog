@@ -7,7 +7,7 @@
 \setlength{\tabcolsep}{3pt}
 \begin{tabularx}{\textwidth}{r l l r r c c c >{\RaggedRight\arraybackslash}X}
 \hline
-\# & Name & Batch & $z_{\rm spec}$ & DESI DR1 & $D_{\rm proj}$ (Mpc) & Isl & T & Survey / Tile \\
+\# & Name & Group & $z_{\rm spec}$ & DESI DR1 & $D_{\rm proj}$ (Mpc) & Isl & T & Survey / Tile \\
 \hline
 1 & J234258.7-292203 & Phase4\_v2 & 0.8157 & --- & 1.262-1.308 & 1i & A & FLASH SB81017 / RACS / GLEAM-X \\
 2 & J023435.8-380015 & Phase4\_v2 & 1.423 & --- & 1.556-1.573 & 2i & A & EMU SB74400 \\
@@ -44,28 +44,28 @@
 
 \begin{table*}[p]
 \centering
-\caption{Candidate giant radio systems with photometric or estimated redshifts ($z_{\rm phot}$; $N = 14$), strictly segregated from Table~\ref{tab:t1_zspec}. \texttt{B7A\_01} was promoted to Table~1 (DESI DR1 \texttt{ZWARN=0}) and \texttt{B7A\_04} was demoted to \texttt{HOLD\_INTERLOPER} (Table~\ref{tab:t3_interlopers}). \texttt{B7A\_07} shows a tentative DESI DR1 fit ($z=1.05775$, \texttt{ZWARN=4}, $\Delta\chi^2=8.5$) and remains here pending confirmation. \texttt{J034021.6-311352} lies $2.09''$ from [BPM2022]~J0340$-$3113 \citep{Bhukta2022}. Gaussian $P(D_5 \ge 0.7\,\mathrm{Mpc})$ sensitivity scenarios (where D22 uncertainties exist) are listed in \texttt{p\_dproj\_sensitivity.csv}. For \texttt{B4\_3}, the D22 range combines $3\sigma$--$5\sigma$ angular-size and $1\sigma$ redshift bounds; for \texttt{B4\_5}, the endpoints evaluate $z_{\rm phot}\pm\sigma_z$ at $3\sigma$ extent (sensitivity tests; MQ values use \textsc{Milliquas} v7.2).}
+\caption{Candidate giant radio systems with photometric or rounded catalog-estimated redshifts ($N = 14$), strictly segregated from Table~\ref{tab:t1_zspec}. Four rows carry published photometric uncertainties; the remaining ten come from \textsc{Milliquas} v7.2/v8, which rounds photometric estimates to 0.1 increments without individual $\sigma_z$ \citep{Flesch2023}. Column $z_{\rm min}$ gives the minimum redshift at which the fixed $5\sigma$ angular extent reaches 0.7\,Mpc (\textit{Planck} 2018; range $0.121$--$0.470$ for the ten \textsc{Milliquas} estimates). Notably, \texttt{B7A\_17} shifts from $D_5=1.666$\,Mpc ($z_{\rm MQ}=1.8$) to $1.131$\,Mpc under Duncan~DR8 ($z_{\rm phot}=0.442\pm0.340$, \texttt{fqual=0}) or $1.201$\,Mpc under Gaia~DR3 ($z=0.493$). \texttt{B7A\_01} was promoted to Table~1 (\textsc{DESI DR1} \texttt{ZWARN=0}) and \texttt{B7A\_04} was demoted to \texttt{HOLD\_INTERLOPER} (Table~\ref{tab:t3_interlopers}). \texttt{B7A\_07} shows a tentative \textsc{DESI DR1} fit ($z=1.05775$, \texttt{ZWARN=4}, $\Delta\chi^2=8.5$) and remains here pending confirmation. \texttt{J034021.6-311352} lies $2.09''$ from [BPM2022]~J0340$-$3113 \citep{Bhukta2022}. For \texttt{B4\_3}, the D22 range combines $3\sigma$--$5\sigma$ angular-size and $1\sigma$ redshift bounds; for \texttt{B4\_5}, the endpoints evaluate $z_{\rm phot}\pm\sigma_z$ at $3\sigma$ extent.}
 \label{tab:t2_zphot}
 \scriptsize
-\setlength{\tabcolsep}{3pt}
-\begin{tabularx}{\textwidth}{r l l r r >{\RaggedRight\arraybackslash}p{3.9cm} c c >{\RaggedRight\arraybackslash}X}
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabularx}{\textwidth}{r l l r r r @{\hspace{8pt}} >{\RaggedRight\arraybackslash}p{3.45cm} c c >{\RaggedRight\arraybackslash}X}
 \hline
-\# & Name & Batch & $z_{\rm phot}$ & DESI & $D_{\rm proj}$ (Mpc) & Isl & T & Survey / Tile \\
+\# & Name & Group & $z_{\rm phot/est}$ & $z_{\rm min}$ & DESI & $D_{\rm proj}$ (Mpc) & Isl & T & Survey / Tile \\
 \hline
-1 & J034021.6-311352 & Phase4\_v2 & 0.336$\pm$0.027 & --- & 0.885-0.907 & 1i & B & EMU \\
-2 & J003132.1-201021 & Phase4\_v2 & 0.694$\pm$0.065 & --- & 0.867-1.092 & 1i & B & RACS/EMU \\
-3 & B4\_3 J043956-1122 & Phase5\_B4 & 0.508$\pm$0.088 & --- & 1.462-1.762 (1$\sigma$ D22) / 1.615 (MQ) & 1i & C & EMU SB75089 \\
-4 & B4\_4 J053301-0912 & Phase5\_B4 & 0.300 & --- & 1.336-1.353 & 2i & B & EMU SB73185 \\
-5 & B4\_5 J022133-1357 & Phase5\_B4 & 1.396$\pm$0.289 & --- & 1.099-1.135 (1$\sigma$ D22) / 1.124 (MQ) & 1i & B & FLASH SB45835 \\
-6 & B4\_6R J015516-1448 & Phase5\_B5 & 1.800 & --- & 0.997-1.012 & 3i & B & RACS-mid SB75519 \\
-7 & B7A\_17 J053116-2405 & Phase5\_B7 & 1.8 & --- & 1.665-1.697 & 2i & C & WALLABY\_0542-21A \\
-8 & B7A\_07 J011348-0510 & Phase5\_B7 & 1.0 & 1.05775 (ZW4) & 2.339-2.406 & 3i & C & EMU\_0104-04B \\
-9 & B7A\_18 J212553-3108 & Phase5\_B7 & 1.0 & --- & 2.561-2.609 & 3i & B & FLASH\_296 \\
-10 & B7A\_19 J214848-3715 & Phase5\_B7 & 1.3 & --- & 2.010-2.127 & 3i & B & EMU\_2149-37 \\
-11 & B7A\_09 J025323-1200 & Phase5\_B7 & 1.3 & --- & 1.387-1.404 & 1i & B & EMU\_0251-09A \\
-12 & B7A\_13 J213535-1822 & Phase5\_B7 & 0.4 & --- & 1.281-1.306 & 1i & B & RACS\_2133-18 \\
-13 & B7A\_08 J014920-1135 & Phase5\_B7 & 0.6 & --- & 0.998-1.011 & 3i & B & RACS\_0138-14 \\
-14 & B7A\_12 J052546-1339 & Phase5\_B7 & 0.2 & --- & 1.040-1.067 & 1i & B & WALLABY\_0532-16A \\
+1 & J034021.6-311352 & Phase4\_v2 & 0.336$\pm$0.027 & --- & --- & 0.885-0.907 & 1i & B & EMU \\
+2 & J003132.1-201021 & Phase4\_v2 & 0.694$\pm$0.065 & --- & --- & 0.867-1.092 & 1i & B & RACS/EMU \\
+3 & B4\_3 J043956-1122 & Phase5\_B4 & 0.508$\pm$0.088 & --- & --- & 1.462-1.762 (1$\sigma$ D22) / 1.615 (MQ) & 1i & C & EMU SB75089 \\
+4 & B4\_4 J053301-0912 & Phase5\_B4 & 0.3 & 0.131 & --- & 1.336-1.353 & 2i & B & EMU SB73185 \\
+5 & B4\_5 J022133-1357 & Phase5\_B4 & 1.396$\pm$0.289 & --- & --- & 1.099-1.135 (1$\sigma$ D22) / 1.124 (MQ) & 1i & B & FLASH SB45835 \\
+6 & B4\_6R J015516-1448 & Phase5\_B5 & 1.8 & 0.470 & --- & 0.997-1.012 & 3i & B & RACS-mid SB75519 \\
+7 & B7A\_17 J053116-2405 & Phase5\_B7 & 1.8 & 0.218 & --- & 1.665-1.697 & 2i & C & WALLABY\_0542-21A \\
+8 & B7A\_07 J011348-0510 & Phase5\_B7 & 1.0 & 0.134 & 1.05775 (ZW4) & 2.339-2.406 & 3i & C & EMU\_0104-04B \\
+9 & B7A\_18 J212553-3108 & Phase5\_B7 & 1.0 & 0.121 & --- & 2.561-2.609 & 3i & B & FLASH\_296 \\
+10 & B7A\_19 J214848-3715 & Phase5\_B7 & 1.3 & 0.170 & --- & 2.010-2.127 & 3i & B & EMU\_2149-37 \\
+11 & B7A\_09 J025323-1200 & Phase5\_B7 & 1.3 & 0.276 & --- & 1.387-1.404 & 1i & B & EMU\_0251-09A \\
+12 & B7A\_13 J213535-1822 & Phase5\_B7 & 0.4 & 0.172 & --- & 1.281-1.306 & 1i & B & RACS\_2133-18 \\
+13 & B7A\_08 J014920-1135 & Phase5\_B7 & 0.6 & 0.323 & --- & 0.998-1.011 & 3i & B & RACS\_0138-14 \\
+14 & B7A\_12 J052546-1339 & Phase5\_B7 & 0.2 & 0.124 & --- & 1.040-1.067 & 1i & B & WALLABY\_0532-16A \\
 \hline
 \end{tabularx}
 \end{table*}
@@ -102,7 +102,7 @@ B5C\_11 J222758-3537 & Phase5\_B5 & HOLD\_INT & Downgraded from Table~1: NW lobe
 \captionof{table}{Cumulative candidate counts by ordinal evidence tier (A/B/C), kept separate from redshift type ($z_{\rm spec}$ vs.\ $z_{\rm phot}$). Column \texttt{DESI} counts direct \texttt{ZWARN=0} matches ($r \le 2.5''$); column $\ge 1$\,Mpc counts nominal $5\sigma$ extents reaching 1.0\,Mpc. Per-source criteria and H1--H4 interpretations appear in \texttt{tiers\_h1\_h4\_matrix.csv}.}
 \label{tab:tiers}
 \scriptsize
-\setlength{\tabcolsep}{2.2pt}
+\setlength{\tabcolsep}{3.0pt}
 \begin{tabularx}{\linewidth}{>{\RaggedRight\arraybackslash}X r r r r r}
 \hline
 Subset & $N$ & $z_{\rm spec}$ & $z_{\rm phot}$ & DESI & $\ge 1$\,Mpc \\
@@ -141,9 +141,9 @@ Total & 9 datasets & 17,925 & 0 & 8,230.3 \\
 
 \clearpage
 
-\begin{table*}[t]
+\begin{table*}[p]
 \centering
-\caption{Unrestricted full-frame core-anchored mask and connectivity sensitivity test for \texttt{\#3}, \texttt{\#18}, and \texttt{B3\_11} on original CASDA FITS cutouts (\textit{Planck} 2018 cosmology; exported FITS masks in \texttt{catalog/masks/}). Original Batch~1--4 table values used the axis-projected corridor selector (Section~2.3).}
+\caption{Unrestricted full-frame core-anchored mask and connectivity sensitivity test for \texttt{\#3}, \texttt{\#18}, and \texttt{B3\_11} on original CASDA FITS cutouts (\textit{Planck} 2018 cosmology; exported FITS masks in \texttt{catalog/masks/}). Original early-group table values used the axis-projected corridor selector (Section~2.3).}
 \label{tab:mask_sens}
 \footnotesize
 \setlength{\tabcolsep}{7pt}
@@ -151,22 +151,41 @@ Total & 9 datasets & 17,925 & 0 & 8,230.3 \\
 \hline
 Source & Convention & $N_{\rm pix}$ & LAS ($''$) & $D_{\rm proj}$ (Mpc) & $\ge 0.7$\,Mpc \\
 \hline
-\#3 & \texttt{8conn\_core\_raw\_3s} & 1878 & 172.2 & 1.434 & Yes \\
-\#3 & \texttt{8conn\_core\_raw\_5s} & 1387 & 132.97 & 1.107 & Yes \\
-\#3 & \texttt{4conn\_core\_raw\_5s} & 1387 & 132.97 & 1.107 & Yes \\
-\#3 & \texttt{8conn\_core\_medsub\_5s} & 1394 & 132.97 & 1.107 & Yes \\
-\#3 & \texttt{5s\_in\_3s\_env} & 1632 & 156.48 & 1.303 & Yes \\
-\#18 & \texttt{8conn\_core\_raw\_3s} & 2071 & 232.1 & 1.435 & Yes \\
-\#18 & \texttt{8conn\_core\_raw\_5s} & 1611 & 212.19 & 1.312 & Yes \\
-\#18 & \texttt{4conn\_core\_raw\_5s} & 1611 & 212.19 & 1.312 & Yes \\
-\#18 & \texttt{8conn\_core\_medsub\_5s} & 1606 & 212.19 & 1.312 & Yes \\
-\#18 & \texttt{5s\_in\_3s\_env} & 1611 & 212.19 & 1.312 & Yes \\
-B3\_11 & \texttt{8conn\_core\_raw\_3s} & 1097 & 132.79 & 1.136 & Yes \\
+\#3 & \texttt{8conn\_core\_raw\_3s} & 1,878 & 172.20 & 1.434 & Yes \\
+\#3 & \texttt{8conn\_core\_raw\_5s} & 1,387 & 132.97 & 1.107 & Yes \\
+\#3 & \texttt{4conn\_core\_raw\_5s} & 1,387 & 132.97 & 1.107 & Yes \\
+\#3 & \texttt{8conn\_core\_medsub\_5s} & 1,394 & 132.97 & 1.107 & Yes \\
+\#3 & \texttt{5s\_in\_3s\_env} & 1,632 & 156.48 & 1.303 & Yes \\
+\#18 & \texttt{8conn\_core\_raw\_3s} & 2,071 & 232.10 & 1.435 & Yes \\
+\#18 & \texttt{8conn\_core\_raw\_5s} & 1,611 & 212.19 & 1.312 & Yes \\
+\#18 & \texttt{4conn\_core\_raw\_5s} & 1,611 & 212.19 & 1.312 & Yes \\
+\#18 & \texttt{8conn\_core\_medsub\_5s} & 1,606 & 212.19 & 1.312 & Yes \\
+\#18 & \texttt{5s\_in\_3s\_env} & 1,611 & 212.19 & 1.312 & Yes \\
+B3\_11 & \texttt{8conn\_core\_raw\_3s} & 1,097 & 132.79 & 1.136 & Yes \\
 B3\_11 & \texttt{8conn\_core\_raw\_5s} & 654 & 87.39 & 0.747 & Yes \\
 B3\_11 & \texttt{4conn\_core\_raw\_5s} & 380 & 50.02 & 0.428 & No \\
-B3\_11 & \texttt{8conn\_core\_medsub\_5s} & 375 & 49.5 & 0.423 & No \\
-B3\_11 & \texttt{5s\_in\_3s\_env} & 851 & 126.31 & 1.08 & Yes \\
-B3\_11 & \texttt{8conn\_core\_rawmad\_5s} & 369 & 49.5 & 0.423 & No \\
+B3\_11 & \texttt{8conn\_core\_medsub\_5s} & 375 & 49.50 & 0.423 & No \\
+B3\_11 & \texttt{5s\_in\_3s\_env} & 851 & 126.31 & 1.080 & Yes \\
+B3\_11 & \texttt{8conn\_core\_rawmad\_5s} & 369 & 49.50 & 0.423 & No \\
+\hline
+\end{tabular}
+
+\vspace{18pt}
+
+\caption{Pre-vetting Track~C pair counts ($N_{\rm cores}=23{,}060$) versus three control models by component separation bin. Shifted-core ($100\times$ MC) preserves real sky clustering; azimuthal shuffle ($100\times$ MC) preserves radii but breaks angular clustering. Parentheses report the shifted-core random fraction ($\%$ of real) or the Real/Control ratio.}
+\label{tab:trackc_null}
+\footnotesize
+\setlength{\tabcolsep}{7pt}
+\begin{tabular}{l r r r r}
+\hline
+Separation bin ($''$) & Real & Shifted-core ($100\times$ MC) & Azimuth shuffle ($100\times$ MC) & Perp $90^\circ$ \\
+\hline
+60--120  & 93    & $13.9\pm3.5$ (14.9\%)    & $57.9\pm6.6$ (1.61$\times$)    & 71 (1.31$\times$) \\
+120--180 & 60    & $48.5\pm7.1$ (80.9\%)    & $92.6\pm9.6$ (0.65$\times$)    & 62 (0.97$\times$) \\
+180--300 & 343   & $348.1\pm20.0$ (101.5\%) & $480.9\pm19.3$ (0.71$\times$)  & 338 (1.01$\times$) \\
+300--480 & 804   & $780.0\pm26.1$ (97.0\%)  & $1{,}084.3\pm28.8$ (0.74$\times$) & 1,207 (0.67$\times$) \\
+\hline
+Total    & 1,300 & $1{,}190.4\pm31.7$ (91.6\%) & $1{,}715.6\pm33.7$ (0.76$\times$) & 1,678 (0.77$\times$) \\
 \hline
 \end{tabular}
 \end{table*}

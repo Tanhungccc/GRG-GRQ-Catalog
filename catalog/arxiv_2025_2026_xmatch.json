@@ -19,8 +19,10 @@
       "aid": "2611.13185",
       "label": "LoTSS_DR3_GRGs_2026",
       "status": "HTML_200_VERIFIED",
+      "abstract_reported_grgs": 2333,
       "n_jnames_raw": 2334,
       "n_jnames_parsed": 2334,
+      "count_note": "arXiv:2611.13185 abstract reports 2,333 GRGs; automated HTML coordinate-string parser extracted 2,334 J-name tokens (raw count preserved).",
       "n_south_dec_lt0": 108,
       "dec_range": [
         -5.75,

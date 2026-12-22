@@ -2872,7 +2872,7 @@
     {
       "name": "B4_4 J053301-0912",
       "batch": "Phase5_B4",
-      "z": "0.300",
+      "z": "0.3",
       "z_type": "z_phot",
       "z_src": "MQ_PHOT",
       "z_err_note": "No individual sigma_z reported in Milliquas v8",
@@ -3036,7 +3036,7 @@
     {
       "name": "B4_6R J015516-1448",
       "batch": "Phase5_B5",
-      "z": "1.800",
+      "z": "1.8",
       "z_type": "z_phot",
       "z_src": "MQ_PHOT",
       "z_err_note": "No individual sigma_z reported in Milliquas v8",
@@ -4544,7 +4544,7 @@
     "simbad_live_tap": "SERVICE_ERROR (still open)",
     "sdss_1d_fits_spectra": "MEASURED_SDSS_DR16_1D (B4_1 SN_ALL=2.81, #1 SN_ALL=1.46; see sdss_1d_line_measurements.json; N12 1D FITS hit transient SSL EOF after SpecObj z=0.81350)"
   },
-  "version": "2.3.1",
+  "version": "2.3.2",
   "table1_n_zspec": 29,
   "table2_n_zphot": 14,
   "total_active_candidates": 43,
@@ -4629,5 +4629,6 @@
       1600542
     ],
     "diff_groups_explanation": "Exact 3-group difference is strictly these 3 of the 11 excluded cores that possess 3, 2, and 2 eligible lobes in (6\", 260\"]."
-  }
+  },
+  "manik2026_note": "arXiv:2611.13185 abstract reports 2,333 GRGs; automated HTML parser extracted 2,334 J-name tokens."
 }

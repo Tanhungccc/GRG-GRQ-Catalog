@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Build a reproducible Zenodo v2.3.1 archival catalog package using repo-relative paths."""
+"""Build a reproducible Zenodo archival catalog package using repo-relative paths."""
 import argparse
 import hashlib
 import json
-import os
 import shutil
 import zipfile
 from pathlib import Path
@@ -65,6 +64,13 @@ def main():
 
     for extra in ("README.md", "CITATION.cff"):
         shutil.copy2(repo_root / extra, out_dir / extra)
+
+    scripts_dest = out_dir / "scripts"
+    scripts_dest.mkdir(parents=True, exist_ok=True)
+    for script_name in ("verify_zenodo.py", "reproduce_track_c.py"):
+        src = repo_root / "scripts" / script_name
+        if src.is_file():
+            shutil.copy2(src, scripts_dest / script_name)
 
     normalize_lf(out_dir)
     n_files = write_sha256_manifest(out_dir)
