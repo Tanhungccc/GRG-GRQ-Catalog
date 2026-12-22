@@ -1,171 +1,98 @@
 #!/usr/bin/env python3
-"""Generate publication figures for Paper #1 (PASA) strictly from verified catalog JSON."""
+"""Draw Figures 1-3 of the paper from the catalog files."""
+import argparse
+import csv
 import json
-import os
 import re
-import numpy as np
+from pathlib import Path
+
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import numpy as np
 
-ROOT = r"d:\Radio Telescope\grg discovery"
-CAT_PATH = os.path.join(ROOT, "results", "phase5", "paper1_master_grg_catalog.json")
-TC_PATH = os.path.join(ROOT, "results", "phase5", "track_c_null_fixed.json")
-OUT_DIR = os.path.join(ROOT, "paper", "pasa_paper1", "figures")
-os.makedirs(OUT_DIR, exist_ok=True)
+REPO = Path(__file__).resolve().parents[1]
+p = argparse.ArgumentParser(description=__doc__)
+p.add_argument("--catalog-dir", type=Path, default=REPO / "catalog")
+p.add_argument("--out-dir", type=Path, default=REPO / "paper" / "pasa_paper1" / "figures")
+a = p.parse_args()
 
-with open(CAT_PATH, encoding="utf-8") as f:
-    cat = json.load(f)
-with open(TC_PATH, encoding="utf-8") as f:
-    tc = json.load(f)
 
-def parse_radec_from_name(name):
-    """Parse RA/Dec in degrees from JHHMMSS[+-]DDMM(SS) or Jdeg-deg format."""
-    m_deg = re.search(r"J(\d{1,3}\.\d+)([+-]\d{1,2}\.\d+)", name)
-    if m_deg:
-        return float(m_deg.group(1)), float(m_deg.group(2))
-    m_hms = re.search(r"J(\d{2})(\d{2})(\d{2}(?:\.\d+)?)([+-])(\d{2})(\d{2})(\d{2}(?:\.\d+)?)?", name)
-    if m_hms:
-        hh, mm, ss = float(m_hms.group(1)), float(m_hms.group(2)), float(m_hms.group(3))
-        sign = 1.0 if m_hms.group(4) == "+" else -1.0
-        dd, dm = float(m_hms.group(5)), float(m_hms.group(6))
-        ds = float(m_hms.group(7)) if m_hms.group(7) else 0.0
-        ra = (hh + mm / 60.0 + ss / 3600.0) * 15.0
-        dec = sign * (dd + dm / 60.0 + ds / 3600.0)
-        return ra, dec
-    raise ValueError(f"Cannot parse RA/Dec from: {name}")
+def read(name):
+    with open(a.catalog_dir / name, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
 
-def parse_d_mid(d_str):
-    nums = re.findall(r"\d+\.\d+", str(d_str))
-    if not nums:
-        return np.nan, np.nan, np.nan
-    # Take first range (primary D_3sigma/5sigma)
-    v1 = float(nums[0])
-    v2 = float(nums[1]) if len(nums) >= 2 and "-" in str(d_str).split()[0] else v1
-    lo, hi = min(v1, v2), max(v1, v2)
-    return 0.5 * (lo + hi), lo, hi
 
-def parse_z_val(z_val):
-    if isinstance(z_val, (int, float)):
-        return float(z_val), 0.0
-    s = str(z_val)
-    m = re.match(r"(\d+\.\d+)(?:±(\d+\.\d+))?", s)
-    if m:
-        return float(m.group(1)), float(m.group(2)) if m.group(2) else 0.0
-    return np.nan, 0.0
+def rng(s):
+    v = [float(x) for x in re.findall(r"\d+\.\d+", s)][:2]
+    return min(v), max(v)
 
-def wrap_ra_180(ra_deg):
-    return ra_deg - 360.0 if ra_deg > 180.0 else ra_deg
 
-t1 = cat["table1_zspec_grgs"]
-t2 = cat["table2_zphot_candidates"]
-known = cat["known_redetected"]
+def zval(s):
+    v = [float(x) for x in re.findall(r"\d+\.\d+", s)]
+    return v[0], (v[1] if "±" in s else 0.0)
 
-# Global clean publication style
-plt.rcParams.update({
-    "font.family": "serif",
-    "font.size": 10.5,
-    "axes.linewidth": 0.9,
-    "xtick.direction": "in",
-    "ytick.direction": "in",
-    "xtick.top": True,
-    "ytick.right": True,
-    "savefig.dpi": 240,
-})
 
-# ---- Figure 1: Equatorial Sky Distribution (RA/Dec) ----
-fig, ax = plt.subplots(figsize=(8.6, 4.6))
-t1_ra, t1_dec = zip(*[(wrap_ra_180(parse_radec_from_name(r["name"])[0]), parse_radec_from_name(r["name"])[1]) for r in t1])
-t2_ra, t2_dec = zip(*[(wrap_ra_180(parse_radec_from_name(r["name"])[0]), parse_radec_from_name(r["name"])[1]) for r in t2])
-k_ra, k_dec = zip(*[(wrap_ra_180(parse_radec_from_name(r["name"])[0]), parse_radec_from_name(r["name"])[1]) for r in known])
+t1, t2 = read("table1_zspec_grgs.csv"), read("table2_zphot_candidates.csv")
+colors = {"A": "#1b7837", "B": "#2166ac", "C": "#d95f02"}
+ZS, ZP = r"$z_{\rm spec}$", r"$z_{\rm phot}$"
+tier = lambda t, k: [r for r in t if r["evidence_tier"] == k]
+n = {k: len(tier(t1, k)) + len(tier(t2, k)) for k in "ABC"}
 
-# South Galactic Pole (J2000: RA=12.8595 deg, Dec=-27.1283 deg)
-ax.scatter([12.8595], [-27.1283], marker="*", s=240, color="#E69F00", edgecolor="black", lw=0.7, zorder=4, label="South Galactic Pole (SGP)")
-ax.scatter(t2_ra, t2_dec, s=52, marker="s", facecolors="none", edgecolors="#0072B2", lw=1.4, zorder=5, label=f"Table 2: $z_{{\\rm phot}}$ candidates ($N={len(t2)}$)")
-ax.scatter(t1_ra, t1_dec, s=58, marker="o", color="#D55E00", edgecolor="white", lw=0.5, zorder=6, label=f"Table 1: $z_{{\\rm spec}}$ GRGs ($N={len(t1)}$)")
-ax.scatter(k_ra, k_dec, s=75, marker="D", color="#666666", edgecolor="black", lw=0.6, zorder=5, label=f"Re-detected prior GRG ($N={len(known)}$)")
-
-ax.set_xlim(92, -55)  # Astronomical RA increases to the left
-ax.set_ylim(-42, 4)
-ax.set_xlabel("Right Ascension J2000 (deg)")
-ax.set_ylabel("Declination J2000 (deg)")
-ax.set_title("Sky Distribution of the 44 Candidate ASKAP GRG/GRQ Systems (Catalog v1.6.1-rev3)")
-ax.grid(True, linestyle="--", alpha=0.35)
-ax.legend(loc="lower left", fontsize=8.8, frameon=True, framealpha=0.92)
+# Figure 1: sky distribution
+fig, ax = plt.subplots(figsize=(6.8, 3.8))
+for k, c in colors.items():
+    for t, z, kw in ((t1, ZS, dict(s=36, c=c, marker="o", edgecolors="black", linewidths=0.45, zorder=4)),
+                     (t2, ZP, dict(s=38, marker="s", facecolors="none", edgecolors=c, linewidths=1.1, zorder=3))):
+        r = tier(t, k)
+        if r:
+            ax.scatter([float(x["radio_ra_deg"]) for x in r], [float(x["radio_dec_deg"]) for x in r],
+                       label=f"{z} Tier {k} ({len(r)})", **kw)
+ax.scatter([356.05494], [-11.29818], s=55, c="#b2182b", marker="x", linewidths=1.4, label="B7A_04 (excluded)", zorder=5)
+ax.scatter([55.5333], [-4.59], s=50, c="#6a3d9a", marker="^", linewidths=0.6, edgecolors="black", label="B4_7 (known GRG)", zorder=5)
+ax.scatter([12.85], [-27.13], s=65, c="gold", marker="*", edgecolors="black", linewidths=0.5, label="South Galactic Pole", zorder=6)
+ax.set(xlabel="RA J2000 [deg]", ylabel="Dec J2000 [deg]", xlim=(365, -5), ylim=(-43, 3))
+ax.set_title(f"Sky Distribution: {len(t1) + len(t2)} Candidates ({len(t1)} {ZS} + {len(t2)} {ZP})", fontsize=9.5)
+ax.grid(alpha=0.22)
+ax.legend(fontsize=6.8, ncol=2, loc="lower left", framealpha=0.92)
 fig.tight_layout()
-f1 = os.path.join(OUT_DIR, "fig1_sky_distribution.png")
-fig.savefig(f1, bbox_inches="tight")
-plt.close(fig)
+fig.savefig(a.out_dir / "fig1_sky_distribution.png", dpi=200)
 
-# ---- Figure 2: Projected Linear Size D_proj vs Redshift z ----
-fig, ax = plt.subplots(figsize=(8.0, 4.9))
-t1_z, t1_d, t1_lo, t1_hi = [], [], [], []
-for r in t1:
-    zv, _ = parse_z_val(r["z"])
-    dm, lo, hi = parse_d_mid(r["d_mpc"])
-    t1_z.append(zv); t1_d.append(dm); t1_lo.append(dm - lo); t1_hi.append(hi - dm)
-
-t2_z, t2_ze, t2_d, t2_lo, t2_hi = [], [], [], [], []
-for r in t2:
-    zv, ze = parse_z_val(r["z"])
-    dm, lo, hi = parse_d_mid(r["d_mpc"])
-    t2_z.append(zv); t2_ze.append(ze); t2_d.append(dm); t2_lo.append(dm - lo); t2_hi.append(hi - dm)
-
-ax.axhline(0.7, color="#222222", linestyle="--", lw=1.2, label="Canonical GRG threshold ($0.7\\,\\mathrm{Mpc}$)")
-ax.errorbar(
-    t2_z, t2_d, xerr=t2_ze, yerr=[t2_lo, t2_hi],
-    fmt="s", ms=6.0, mfc="none", mec="#0072B2", ecolor="#0072B2", elinewidth=0.9, capsize=2.2,
-    alpha=0.9, zorder=4, label=f"Table 2: $z_{{\\rm phot}}$ candidates ($N={len(t2)}$)"
-)
-ax.errorbar(
-    t1_z, t1_d, yerr=[t1_lo, t1_hi],
-    fmt="o", ms=6.2, mfc="#D55E00", mec="white", mew=0.4, ecolor="#D55E00", elinewidth=1.0, capsize=2.0,
-    zorder=5, label=f"Table 1: $z_{{\\rm spec}}$ GRGs ($N={len(t1)}$)"
-)
-
-ax.set_xlim(0.05, 2.55)
-ax.set_ylim(0.50, 2.85)
-ax.set_xlabel("Redshift ($z$)")
-ax.set_ylabel("Projected Linear Size $D_{\\rm proj}$ (Mpc)")
-ax.set_title("Projected Linear Size vs. Redshift (Planck 2018 Cosmology)")
-ax.grid(True, linestyle="--", alpha=0.35)
-ax.legend(loc="upper right", fontsize=8.9, frameon=True, framealpha=0.92)
+# Figure 2: projected size versus redshift
+fig, ax = plt.subplots(figsize=(6.8, 3.9))
+for k, c in colors.items():
+    for t, z, kw in ((t1, ZS, dict(fmt="o", ms=5, color=c, elinewidth=0.9, markeredgecolor="black", markeredgewidth=0.4, zorder=4)),
+                     (t2, ZP, dict(fmt="s", ms=4.8, mfc="white", mec=c, elinewidth=0.8, zorder=3))):
+        r = tier(t, k)
+        if r:
+            d = np.array([rng(x["d_mpc"]) for x in r])
+            zz = np.array([zval(x["z"]) for x in r])
+            ax.errorbar(zz[:, 0], d.mean(1), xerr=zz[:, 1] if t is t2 else None, yerr=(d[:, 1] - d[:, 0]) / 2,
+                        ecolor=c, capsize=2, label=f"{z} Tier {k} ({len(r)})", **kw)
+ax.axhline(0.7, color="#333333", ls="--", lw=1.0, label="0.7 Mpc threshold")
+ax.axhline(1.0, color="#777777", ls=":", lw=0.9, label="1.0 Mpc reference")
+ax.set(xlabel="Redshift z", ylabel=r"$D_{\mathrm{proj}}$ [Mpc] (Planck 2018)", xlim=(0.0, 2.2), ylim=(0.55, 2.85))
+ax.set_title(f"Projected Linear Size vs Redshift (Tier A={n['A']}, B={n['B']}, C={n['C']})", fontsize=9.5)
+ax.grid(alpha=0.22)
+ax.legend(fontsize=6.8, ncol=2, loc="upper right", framealpha=0.92)
 fig.tight_layout()
-f2 = os.path.join(OUT_DIR, "fig2_dproj_vs_z.png")
-fig.savefig(f2, bbox_inches="tight")
-plt.close(fig)
+fig.savefig(a.out_dir / "fig2_dproj_vs_z.png", dpi=200)
 
-# ---- Figure 3: Track C Real Pairs vs Null Baselines ----
-bins = [b["bin"] + '"' for b in tc["bins"]]
-real = np.array([b["real"] for b in tc["bins"]], dtype=float)
-perp = np.array([b["perp90_fixed"] for b in tc["bins"]], dtype=float)
-az_m = np.array([b["az_mc20_mean"] for b in tc["bins"]], dtype=float)
-az_s = np.array([b["az_mc20_std"] for b in tc["bins"]], dtype=float)
-
-x = np.arange(len(bins))
-w = 0.27
-fig, ax = plt.subplots(figsize=(7.6, 4.5))
-ax.bar(x - w, real, width=w, color="#D55E00", label="Observed aligned pairs")
-ax.bar(x, perp, width=w, color="#56B4E9", label="Perpendicular ($90^\\circ$) control")
-ax.bar(x + w, az_m, width=w, yerr=az_s, capsize=3, color="#888888", label="Azimuthal MC null ($20\\times$, $\\pm 1\\sigma$)")
-
-# Annotate 60-120" excess
-r_az = tc["bins"][0]["ratio_az"]
-p_az = tc["bins"][0]["p_az"]
-ax.text(x[0] - w, real[0] + 22, f"{r_az:.2f}x\n($p_{{\\rm Pois}}={p_az:.1e}$;\n$p_{{\\rm perm}}\\geq 0.048$)", ha="center", va="bottom", fontsize=7.2, color="#A63603", fontweight="bold")
-
-ax.set_xticks(x)
-ax.set_xticklabels(bins)
-ax.set_xlabel("Angular Separation Bin")
-ax.set_ylabel("Pair Count")
-ax.set_title(f"Track C Candidate Separation vs. Null Controls ({tc['n_cores']:,} cores, {tc['n_groups']:,} groups)")
-ax.grid(True, axis="y", linestyle="--", alpha=0.35)
-ax.legend(loc="upper left", fontsize=8.7, frameon=True, framealpha=0.92)
+# Figure 3: EMU pair counts versus shifted cores
+m = json.loads((a.catalog_dir / "m_trackc_null_stress.json").read_text(encoding="utf-8"))
+bins = ["60-120", "120-180", "180-300", "300-480"]
+x, w = np.arange(4), 0.19
+fig, ax = plt.subplots(figsize=(6.8, 3.8))
+ax.bar(x - 1.5 * w, [m["real_counts"][b] for b in bins], width=w, color="#1f4e79", edgecolor="black", lw=0.4,
+       label=f"Observed (N={sum(m['real_counts'].values()):,})")
+for i, (k, c) in enumerate((("5-10", "#6baed6"), ("10-20", "#fd8d3c"), ("20-30", "#74c476"))):
+    r = m["rings"][k]
+    ax.bar(x + (i - 0.5) * w, [r["bins"][b]["null_mean"] for b in bins], width=w, capsize=2, color=c, edgecolor="black", lw=0.4,
+           yerr=[r["bins"][b]["null_std"] for b in bins], label=f"Cores shifted by {k.replace('-', '–')}′ ({r['n_mc']} realizations)")
+ax.set_xticks(x, [b.replace("-", "–") + "″" for b in bins])
+ax.set(xlabel="Component separation", ylabel="Selected pairs (one per core)", yscale="log", ylim=(5, 1600))
+ax.set_title("EMU Core–Lobe Pairs: Observed vs Shifted Cores", fontsize=9.5)
+ax.grid(axis="y", alpha=0.25)
+ax.legend(fontsize=7.2, loc="upper left", framealpha=0.92)
 fig.tight_layout()
-f3 = os.path.join(OUT_DIR, "fig3_trackc_null.png")
-fig.savefig(f3, bbox_inches="tight")
-plt.close(fig)
-
-print("Generated PASA figures:")
-for fp in (f1, f2, f3):
-    print(f"  {fp} ({os.path.getsize(fp):,} bytes)")
+fig.savefig(a.out_dir / "fig3_trackc_null.png", dpi=200)

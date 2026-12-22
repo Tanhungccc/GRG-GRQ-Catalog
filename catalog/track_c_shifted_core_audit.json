@@ -57,12 +57,19 @@
   },
   "real_total_pairs": 1300,
   "perp90_counts": {
+    "60-120": 72,
+    "120-180": 62,
+    "180-300": 341,
+    "300-480": 790
+  },
+  "perp90_total_pairs": 1265,
+  "perp90_counts_no_radius_cut": {
     "60-120": 71,
     "120-180": 62,
     "180-300": 338,
     "300-480": 1207
   },
-  "perp90_total_pairs": 1678,
+  "perp90_note": "Corrected 2026-12-22: the 6\" < r <= 260\" core-lobe limit is now reapplied to the rotated lobes. The *_no_radius_cut values omit it and are inflated above 347\".",
   "shifted_core_mc": {
     "label": "Shifted-core 10'-30' (footprint+SBID interior, real sky clustering preserved)",
     "n_mc": 100,

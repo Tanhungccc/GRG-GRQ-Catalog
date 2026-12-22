@@ -7,13 +7,14 @@
     {
       "bin": "60-120",
       "real": 93,
-      "perp90_fixed": 71,
+      "perp90_fixed": 72,
       "az_mc20_mean": 55.75,
       "az_mc20_std": 7.61,
-      "ratio_perp90": 1.31,
+      "ratio_perp90": 1.292,
       "ratio_az": 1.668,
-      "p_perp90": 0.007030859864344931,
-      "p_az": 3.2161449172743813e-06
+      "p_perp90": 0.009852460775892271,
+      "p_az": 3.2161449172743813e-06,
+      "perp90_no_radius_cut": 71
     },
     {
       "bin": "120-180",
@@ -24,29 +25,33 @@
       "ratio_perp90": 0.968,
       "ratio_az": 0.649,
       "p_perp90": 0.6172692757591431,
-      "p_az": 0.9998663062686164
+      "p_az": 0.9998663062686164,
+      "perp90_no_radius_cut": 62
     },
     {
       "bin": "180-300",
       "real": 343,
-      "perp90_fixed": 338,
+      "perp90_fixed": 341,
       "az_mc20_mean": 484.45,
       "az_mc20_std": 17.05,
-      "ratio_perp90": 1.015,
+      "ratio_perp90": 1.006,
       "ratio_az": 0.708,
-      "p_perp90": 0.40002739442240093,
-      "p_az": 0.9999999999948549
+      "p_perp90": 0.4640672688120232,
+      "p_az": 0.9999999999948549,
+      "perp90_no_radius_cut": 338
     },
     {
       "bin": "300-480",
       "real": 804,
-      "perp90_fixed": 1207,
+      "perp90_fixed": 790,
       "az_mc20_mean": 1075.45,
       "az_mc20_std": 26.45,
-      "ratio_perp90": 0.666,
+      "ratio_perp90": 1.018,
       "ratio_az": 0.748,
-      "p_perp90": 1.0,
-      "p_az": 1.0
+      "p_perp90": 0.3138864213271718,
+      "p_az": 1.0,
+      "perp90_no_radius_cut": 1207
     }
-  ]
+  ],
+  "perp90_note": "Corrected 2026-12-22: the 6\" < r <= 260\" core-lobe limit is now reapplied to the rotated lobes. The *_no_radius_cut values omit it and are inflated above 347\"."
 }

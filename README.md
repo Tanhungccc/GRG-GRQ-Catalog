@@ -30,7 +30,23 @@ To reproduce Track C core/group/pair counts from scratch with `scripts/reproduce
 python scripts/reproduce_track_c.py --cache-dir /path/to/inputs
 ```
 
-**External large inputs not bundled inside the archive:** `emu79_dedup.npz` (deduplicated from 79 public ASKAP EMU Selavy XML catalogs downloaded from CASDA, `1,631,782` components, `Dec ∈ [-44.5°, +2.6°]`) and `zcat_master.npz` (compiled from public SDSS DR16/DR17, 6dFGS DR3, 2QZ/6QZ, 2dFGRS, and Milliquas v7.2/v8 tables, `634,679` rows / `533,207` spectroscopic). Raw ASKAP FITS cutouts and full measurement/injection scripts are likewise external to this lightweight catalog package.
+To regenerate `m_trackc_null_stress.json` (shifted-core rings, leave-one-SBID-out, SBID bootstrap; about one minute on 16 cores):
+
+```bash
+python scripts/reproduce_track_c_rings.py --cache-dir /path/to/inputs --out-json m_trackc_null_stress.json
+```
+
+To regenerate the injection-recovery tables (seconds):
+
+```bash
+python scripts/reproduce_injection_recovery.py --cache-dir /path/to/inputs --out-dir .
+```
+
+**External large inputs not bundled inside the archive:** `emu79_dedup.npz` (deduplicated from 79 public ASKAP EMU Selavy XML catalogs downloaded from CASDA, `1,631,782` components, `Dec ∈ [-44.5°, +2.6°]`) and `zcat_master.npz` (compiled from public SDSS DR16/DR17, 6dFGS DR3, 2QZ/6QZ, 2dFGRS, and Milliquas v7.2/v8 tables, `634,679` rows / `533,207` spectroscopic). Raw ASKAP FITS cutouts and full measurement scripts are likewise external to this lightweight catalog package.
+
+## Names used in the paper
+
+File and column names keep their working labels. In the paper, `Track C` is the EMU core-lobe search, `Track A` the RACS-mid host-based search, `Track B` the GLEAM-X diffuse-emission search, `Phase4_v2` the pilot search, `perp90` the 90-degree rotation, `HOLD_INTERLOPER` a probable interloper, and `1i/2i/3i` the number of `5σ` islands.
 
 ## Verification Status Summary (Completed vs. Open)
 
@@ -40,10 +56,13 @@ python scripts/reproduce_track_c.py --cache-dir /path/to/inputs
    - **VizieR CfA 11-catalog lobe/core screen (`lobe_screening_results.csv`):** `594/594` completed queries (`46` lobe + `8` core-offset positions).
    - **Archival SIMBAD relational search (`simbad_relational_audit.json`, `simbad_relational_papers.csv`):** Offline `2026-10-28` snapshot (`22,163,492` rows) links `120` searched positions to `950` reference rows (`139` distinct bibcodes) and recovers `[BPM2022] J0340-3113` (`2.09"`). Live SIMBAD TAP, CDS X-Match, and TAPVizieR failed during testing (`SERVICE_ERROR`, not zero matches). Negative matches do not establish novelty.
    - **Parsec-to-megaparsec VLBI jet checks (`gaia_dr3_and_b7a09_vlbi.json`):** `B7A_09` (`ICRF J025323.6-120028`) `PA_VLBI = 153°±3°` (`Plavin+2022`) aligns in projection with VLASS `PA(C->S) = 153.73°` (`|ΔPA| = 0.73°`, all 4 pairs `0.08°–4.41°`, `D_peak ≥ 0.898 Mpc` across `z = 0.758, 1.3, 2.686`). `B7A_13` (`8 GHz`, `PA_VLBI = 153°±5°`) is misaligned by `62.7°` from its `1i` ASKAP axis (`90.31°`).
-   - **Full LaTeX e-print cross-match (`arxiv_full_tex_xmatch.json`, `arxiv_2025_2026_xmatch.json`):** Parsed 5 complete arXiv LaTeX tarballs (`2006.07219` recovers `J034021.6-311352` at `2.09"`; `2612.18340` [Rasakanya et al. 2026], `2504.07314`, `2611.13185` [Manik et al. 2026: abstract reports `2,333` GRGs; HTML parser extracted `2,334` J-name tokens], and `2508.00585` [Zhelenkova & Khoruzhenko 2025] yield `0` hits within search radii).
+   - **Full LaTeX e-print cross-match (`arxiv_full_tex_xmatch.json`, `arxiv_2025_2026_xmatch.json`):** Parsed 5 complete arXiv LaTeX tarballs (`2006.07219` recovers `J034021.6-311352` at `2.09"`; `2612.18340` [Rasakanya et al. 2026], `2504.07314`, `2611.13185` [Manik et al. 2026: abstract reports `2,333` GRGs; HTML parser extracted `2,334` J-name tokens], and `2508.00585` [Zhelenkova & Khoruzhenko 2025] yield `0` hits within search radii). For `2508.00585` only the `28` coordinates printed in the text were checked, not its full list of `197` giants.
+   - **NVGRC cross-match (`nvgrc_crossmatch.csv`):** Proctor (2016, VizieR `J/ApJS/224/18`, `1,616` entries, CfA mirror, 2026-12-22) lists `B4_3` (`J043956.9-112205`, `11.2"`) and `B7A_13` (`J213535.1-182219`, `6.2"`) as giant radio source candidates; no other catalog system matches within `120"`. Zhelenkova & Khoruzhenko (2026, STP 12(2), 89) list `B4_3` among 187 confirmed giant radio sources (`https://www.sao.ru/hq/zhe/ProctorGRSres.txt`, host `0.3"` away, `z_phot = 0.508`), so it is an independent recovery of a published source; no other candidate matches that table. `B7A_13` is a prior candidate. `radio_ra/dec` of `B7A_04` and `B4_7` in this file come from their rounded names.
    - **Gaia DR3 `I/356/qsocand` check:** `4` matched Table 1 objects have `P_QSO ≥ 0.70` (plus `B3_11` at `0.697`), agreeing within `|Δz| = 0.006–0.014`. `8/10` Table 2 matches have `z_gaia` estimates; substituting these at fixed angular extent keeps all `8 ≥ 0.7496 Mpc` (`B4_6R` `z=0.535`, `B7A_17` `z=0.493`, `B7A_18` `z=0.300` flagged for redshift discrepancy).
-   - **Track C null models (`track_c_shifted_core_audit.json`, `m_trackc_null_stress.json`):** Real `[93, 60, 343, 804]` (`1,300`); shifted-core `100×` MC `[13.86, 48.53, 348.05, 779.96]` (`1,190.4`, `91.6%` pre-vetting random expectation); azimuth-shuffle `100×` MC `[57.89, 92.55, 480.85, 1084.30]` (`1,715.59`); `perp90` `[71, 62, 338, 1207]` (`1,678`). `14/23` Track C systems have `LAS_5s > 180"` (`15/23` at `3σ`).
-   - **NASA ADS/SciX full-text screening (`ads_fulltext_45_summary.csv`):** `45/45` completed queries (`B4_7` recovered, `0` GRG discovery hits).
+   - **Track C null models (`track_c_shifted_core_audit.json`, `m_trackc_null_stress.json`):** Real `[93, 60, 343, 804]` (`1,300`); shifted-core `100×` MC `[13.86, 48.53, 348.05, 779.96]` (`1,190.4`, `91.6%` pre-vetting random expectation); azimuth-shuffle `100×` MC `[57.89, 92.55, 480.85, 1084.30]` (`1,715.59`); `perp90` `[72, 62, 341, 790]` (`1,265`; the `r ≤ 260"` core-lobe limit is reapplied after rotation; earlier `[71, 62, 338, 1207]` omitted it). Ring test (`5'-10'`, `10'-20'`, `20'-30'`; `300×` MC each): `60"-120"` excess `6.13–6.30×`; leave-one-SBID-out `5.922–6.263×`; bootstrap median `6.137×` (95% CI `5.060–7.316×`). Ring shifts are confined to the RA/Dec bounding box of the core's SBID (`5'` margin), an approximation because the script behind the archived `100×` run is no longer available. Selected pair separations of the 23 retained Track C systems (`trackc_selected_pairs_23.csv`): `6` in `60"-120"`, `8` in `120"-180"`, `9` above `180"` (component separation, not contour `LAS`).
+   - **Known-GRG recall (`j_known_grg_recall_detail.csv`, `j_known_grg_recall_summary.json`):** `9/62` overall. `35/62` have only photometric published redshifts and cannot enter the spectroscopic Track C sample; `9/27` of the rest, `9/20` with a redshift-index entry within `3"`, `9/11` with an eligible EMU core.
+   - **Injection-recovery (`n_injection_recovery.csv`, `n_injection_summary.json`):** `720/1,000` in the FR-II ensemble. Selection limits use a `1e-6` tolerance, so noiseless pairs placed exactly at a limit are no longer lost to floating-point rounding.
+   - **NASA ADS/SciX full-text screening (`ads_fulltext_45_summary.csv`):** `45/45` completed queries (`B4_7` recovered, `0` GRG discovery hits; a name search, which missed the two NVGRC entries).
    - **50/50 FITS RMS/connectivity check (`fits_rms_connectivity_50.csv`)** and **16 FITS masks (`masks/`)**.
 2. **Open / Future Work:**
    - Live SIMBAD TAP final re-check upon CDS restoration.

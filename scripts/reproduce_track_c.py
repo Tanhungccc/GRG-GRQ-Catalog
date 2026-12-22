@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reproduce Track C core/group/pair counts and quantify pre- vs post-zcat filter differences.
+"""Reproduce Track C core/group/pair counts, the perp90 control, and pre- vs post-zcat filter differences.
 
 Requires local emu79_dedup.npz and zcat_master.npz inside --cache-dir (or GRG_CACHE_DIR).
 """
@@ -31,6 +31,37 @@ def bin_counts(hits):
                 c[bi] += 1
                 break
     return c
+
+
+def eval_perp90_pairs(groups):
+    """Rotate each lobe pair by 90 deg about its midpoint (core fixed) and reapply every pair cut.
+
+    The rotated lobes must also satisfy 6" < r <= 260" from the core. Without that limit the
+    control accepts wide pairs (L > 347") that the real search cannot, and gives 1207 instead
+    of 790 pairs in 300"-480".
+    """
+    hits = []
+    for dx, dy, fl in groups:
+        if len(dx) < 2:
+            continue
+        a, b = np.triu_indices(len(dx), k=1)
+        mx, my = (dx[a] + dx[b]) / 2, (dy[a] + dy[b]) / 2
+        hx, hy = (dx[b] - dx[a]) / 2, (dy[b] - dy[a]) / 2
+        ax, ay, bx, by = mx + hy, my - hx, mx - hy, my + hx
+        ra, rb = np.hypot(ax, ay), np.hypot(bx, by)
+        L = 2 * np.hypot(hx, hy)
+        ok = (L >= 60.0) & (L <= 480.0) & (np.minimum(ra, rb) > 6.0) & (np.maximum(ra, rb) <= 260.0)
+        ok &= np.abs(np.log10(np.maximum(fl[a], 1e-6) / np.maximum(fl[b], 1e-6))) <= 1.0
+        a, b, ax, ay, bx, by, L = (v[ok] for v in (a, b, ax, ay, bx, by, L))
+        ux, uy = (bx - ax) / L, (by - ay) / L
+        t = (-ax * ux - ay * uy) / L
+        perp = np.abs(ax * uy - ay * ux)
+        plim = np.minimum(16.0, np.maximum(6.0, 0.065 * L))
+        ok = (t >= 0.25) & (t <= 0.75) & (perp <= plim)
+        if np.any(ok):
+            score = perp[ok] / plim[ok] + 0.5 * np.abs(t[ok] - 0.5)
+            hits.append(float(L[ok][int(np.argmin(score))]))
+    return hits
 
 
 def eval_real_pairs(groups):
@@ -140,6 +171,7 @@ def main():
         groups.append((dx, dy, fl))
 
     real_counts = bin_counts(eval_real_pairs(groups))
+    perp90_counts = bin_counts(eval_perp90_pairs(groups))
 
     # Post-filter groups
     l_tree = cKDTree(e_xyz[l_idx])
@@ -172,6 +204,8 @@ def main():
         "diff_group_emu_indices": diff_groups,
         "real_pair_counts_60_120_180_300_480": [int(x) for x in real_counts],
         "real_pair_total": int(real_counts.sum()),
+        "perp90_pair_counts_60_120_180_300_480": [int(x) for x in perp90_counts],
+        "perp90_pair_total": int(perp90_counts.sum()),
         "elapsed_sec": round(time.time() - t0, 2),
     }
     print(json.dumps(report, indent=2))

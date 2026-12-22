@@ -67,7 +67,7 @@ def main():
 
     scripts_dest = out_dir / "scripts"
     scripts_dest.mkdir(parents=True, exist_ok=True)
-    for script_name in ("verify_zenodo.py", "reproduce_track_c.py"):
+    for script_name in ("verify_zenodo.py", "reproduce_track_c.py", "reproduce_track_c_rings.py", "reproduce_injection_recovery.py"):
         src = repo_root / "scripts" / script_name
         if src.is_file():
             shutil.copy2(src, scripts_dest / script_name)

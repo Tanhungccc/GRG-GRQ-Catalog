@@ -56,14 +56,16 @@ def main():
 
     # 4. CSV vs TeX alignment (43 rows; Table 1 has 9 cols, Table 2 has 10 cols with z_min)
     tex_tables = (tex_dir / "tables_generated.tex").read_text(encoding="utf-8")
-    tex_plain = tex_tables.replace(r"\_", "_").replace(r"\#", "#").replace(r"$\pm$", "±").replace(r"$\sigma$", "σ")
+    tex_plain = tex_tables.replace(r"\_", "_").replace(r"\#", "#").replace(r"$\pm$", "±").replace(r"$\sigma$", "σ").replace(r"$^{\dagger}$", "")
+    # Table cells may add the redshift source after the size range
+    size = lambda s: s.split(" ")[0]
     matched = 0
     for r in active:
         row_line = next((ln for ln in tex_plain.splitlines() if f"& {r['name']} &" in ln), "")
         cols = [c.strip() for c in row_line.split("&")]
-        if len(cols) == 9 and [cols[3], cols[5], cols[7]] == [r["z"], r["d_mpc"], r["evidence_tier"]]:
+        if len(cols) == 9 and [cols[3], size(cols[5]), cols[7]] == [r["z"], size(r["d_mpc"]), r["evidence_tier"]]:
             matched += 1
-        elif len(cols) == 10 and [cols[3], cols[6], cols[8]] == [r["z"], r["d_mpc"], r["evidence_tier"]]:
+        elif len(cols) == 10 and [cols[3], size(cols[6]), cols[8]] == [r["z"], size(r["d_mpc"]), r["evidence_tier"]]:
             matched += 1
     check("CSV vs TeX (name, z, d_mpc, tier)", matched, 43)
 
@@ -116,6 +118,12 @@ def main():
         "0/29 conflicts",
         "the true host/agn",
         "draft v",
+        "track~c",
+        "phase4",
+        "phase5",
+        "hold\\_int",
+        "recheck\\_",
+        "bridge cliff",
     ]
     for phrase in banned:
         check(f"banned phrase {phrase!r}", article.lower().count(phrase), 0)

@@ -2804,7 +2804,7 @@
       "file": "cutout-2415962-imagecube-511856.fits",
       "note": "D22 z=0.508±0.088 -> 1.625-1.629 Mpc (LAS 256.23-256.74\"); MQ z=0.500 -> 1.612-1.615 Mpc (note: edge4_wide_remeasure.json lists z_ref=0.508 while stored corridor values match MQ z=0.500; Table 2 range 1.462-1.762 Mpc spans combined 1σ D22 + LAS bounds). Unbroken 1i cocoon; #1 z_spec follow-up target.",
       "arxiv_retry_utc": "2026-12-21T11:16:49Z",
-      "prior_morphology_ref": "",
+      "prior_morphology_ref": "Proctor (2016), ApJS 224, 18, DOI:10.3847/0067-0049/224/2/18, VizieR J/ApJS/224/18: NVGRC J043956.9-112205 at 11.2\" (giant radio source candidate, NVSS diameter 5.5'). Confirmed as a giant radio source by Zhelenkova & Khoruzhenko (2026, STP 12(2), 89; https://www.sao.ru/hq/zhe/ProctorGRSres.txt): host 04:39:56.21 -11:22:04.0, z_phot=0.508, 1.94 Mpc (NVSS) / 1.48 Mpc (VLASS).",
       "simbad_offline_z_note": "",
       "radio_ra_deg": "69.98427",
       "radio_dec_deg": "-11.36771",
@@ -2835,7 +2835,7 @@
       "selection_scope": "corridor_wide_8conn_raw",
       "mask_id": "wide_8conn_core_B4",
       "association_flag": "PROVISIONAL_CANDIDATE",
-      "sensitivity_flags": "Z_PHOT_PROVISIONAL;D22_FCLEAN0_FQUAL0;MQ_V72_PROVENANCE",
+      "sensitivity_flags": "Z_PHOT_PROVISIONAL;D22_FCLEAN0_FQUAL0;MQ_V72_PROVENANCE;PRIOR_CANDIDATE_NVGRC2016;PUBLISHED_GRG_ZK2026",
       "measurement_provenance": "edge4_remeasure.json['new'] (LAS) + Planck18 at MQ z=0.500 (D22 z=0.508 yields 1.625-1.629 Mpc)",
       "ned_n120": "76",
       "ned_z_object": "",
@@ -3542,7 +3542,7 @@
       "file": "cutout-2415571-imagecube-249518.fits",
       "note": "1i unbroken FR-II, no apparent DR10/unWISE counterpart",
       "arxiv_retry_utc": "",
-      "prior_morphology_ref": "",
+      "prior_morphology_ref": "Proctor (2016), ApJS 224, 18, DOI:10.3847/0067-0049/224/2/18, VizieR J/ApJS/224/18: NVGRC J213535.1-182219 at 6.2\" (giant radio source candidate, NVSS diameter 5.0').",
       "simbad_offline_z_note": "",
       "radio_ra_deg": "323.89587",
       "radio_dec_deg": "-18.37042",
@@ -3573,7 +3573,7 @@
       "selection_scope": "fullframe_4conn_medsub",
       "mask_id": "std_4conn_median_subtracted_B7",
       "association_flag": "PROVISIONAL_CANDIDATE",
-      "sensitivity_flags": "Z_PHOT_PROVISIONAL;NO_INDIV_SIGMA_Z;MQ_V72_PROVENANCE",
+      "sensitivity_flags": "Z_PHOT_PROVISIONAL;NO_INDIV_SIGMA_Z;MQ_V72_PROVENANCE;PRIOR_CANDIDATE_NVGRC2016",
       "measurement_provenance": "casda_p5_b7_measurements.json",
       "ned_n120": "74",
       "ned_z_object": "",
@@ -4249,13 +4249,14 @@
       {
         "bin": "60-120",
         "real": 93,
-        "perp90_fixed": 71,
+        "perp90_fixed": 72,
         "az_mc20_mean": 55.75,
         "az_mc20_std": 7.61,
-        "ratio_perp90": 1.31,
+        "ratio_perp90": 1.292,
         "ratio_az": 1.668,
-        "p_perp90": 0.007030859864344931,
-        "p_az": 3.2161449172743813e-06
+        "p_perp90": 0.009852460775892271,
+        "p_az": 3.2161449172743813e-06,
+        "perp90_no_radius_cut": 71
       },
       {
         "bin": "120-180",
@@ -4266,31 +4267,35 @@
         "ratio_perp90": 0.968,
         "ratio_az": 0.649,
         "p_perp90": 0.6172692757591431,
-        "p_az": 0.9998663062686164
+        "p_az": 0.9998663062686164,
+        "perp90_no_radius_cut": 62
       },
       {
         "bin": "180-300",
         "real": 343,
-        "perp90_fixed": 338,
+        "perp90_fixed": 341,
         "az_mc20_mean": 484.45,
         "az_mc20_std": 17.05,
-        "ratio_perp90": 1.015,
+        "ratio_perp90": 1.006,
         "ratio_az": 0.708,
-        "p_perp90": 0.40002739442240093,
-        "p_az": 0.9999999999948549
+        "p_perp90": 0.4640672688120232,
+        "p_az": 0.9999999999948549,
+        "perp90_no_radius_cut": 338
       },
       {
         "bin": "300-480",
         "real": 804,
-        "perp90_fixed": 1207,
+        "perp90_fixed": 790,
         "az_mc20_mean": 1075.45,
         "az_mc20_std": 26.45,
-        "ratio_perp90": 0.666,
+        "ratio_perp90": 1.018,
         "ratio_az": 0.748,
-        "p_perp90": 1.0,
-        "p_az": 1.0
+        "p_perp90": 0.3138864213271718,
+        "p_az": 1.0,
+        "perp90_no_radius_cut": 1207
       }
-    ]
+    ],
+    "perp90_note": "Corrected 2026-12-22: the 6\" < r <= 260\" core-lobe limit is now reapplied to the rotated lobes. The *_no_radius_cut values omit it and are inflated above 347\"."
   },
   "open_gates": [
     "SIMBAD live TAP outage (4 tested endpoints returned HTTP 404 or timeout) — retry prior to journal submission",
@@ -4479,7 +4484,7 @@
     "shifted_total_mean": 1190.4,
     "shifted_total_std": 31.72,
     "azimuth_total_mean": 1715.59,
-    "perp90_total": 1678,
+    "perp90_total": 1265,
     "bin_60_120_real": 93,
     "bin_60_120_shifted_mean": 13.86,
     "bin_60_120_shifted_std": 3.46,
@@ -4630,5 +4635,24 @@
     ],
     "diff_groups_explanation": "Exact 3-group difference is strictly these 3 of the 11 excluded cores that possess 3, 2, and 2 eligible lobes in (6\", 260\"]."
   },
-  "manik2026_note": "arXiv:2611.13185 abstract reports 2,333 GRGs; automated HTML parser extracted 2,334 J-name tokens."
+  "manik2026_note": "arXiv:2611.13185 abstract reports 2,333 GRGs; automated HTML parser extracted 2,334 J-name tokens.",
+  "nvgrc_crossmatch": {
+    "catalog": "J/ApJS/224/18",
+    "ref": "Proctor (2016)",
+    "doi": "10.3847/0067-0049/224/2/18",
+    "n_rows": 1616,
+    "source": "VizieR CfA mirror, 2026-12-22",
+    "matches_120as": {
+      "B4_3 J043956-1122": {
+        "nvgrc": "J043956.9-112205",
+        "sep_arcsec": 11.2
+      },
+      "B7A_13 J213535-1822": {
+        "nvgrc": "J213535.1-182219",
+        "sep_arcsec": 6.2
+      }
+    },
+    "file": "nvgrc_crossmatch.csv",
+    "note": "B7A_13 is a prior candidate. B4_3 is listed as a confirmed giant radio source by Zhelenkova & Khoruzhenko (2026), whose published table of 187 sources was cross-matched; no other candidate lies within 38 arcmin of it."
+  }
 }

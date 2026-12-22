@@ -1,20 +1,20 @@
 cff-version: 1.2.0
-message: "If you use this catalog, please cite it using the metadata below."
+message: "If you use this catalog or dataset, please cite it as below."
 title: "A Southern-Sky Catalog of 43 Candidate Giant Radio Galaxy and Quasar Systems from Public ASKAP Archival Data"
 version: 2.3.2
 date-released: "2026-12-22"
+license: "CC-BY-4.0"
 authors:
   - family-names: "Nguyen"
     given-names: "Tan Hung"
     orcid: "https://orcid.org/0009-0005-7802-7881"
-    affiliation: "Department of Physics, International University, Vietnam National University Ho Chi Minh City, Vietnam"
-    email: "nicknguyen123462@gmail.com"
-license: "CC-BY-4.0"
+    affiliation: "Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam"
+    email: "seseiu25010@student.hcmiu.edu.vn"
+    # Permanent contact: nicknguyen123462@gmail.com
 keywords:
-  - giant radio galaxies
-  - giant radio quasars
-  - ASKAP
-  - CASDA
-  - EMU
-  - RACS
-  - radio continuum catalog
+  - "ASKAP"
+  - "giant radio galaxies"
+  - "radio astronomy"
+  - "astronomical catalogs"
+  - "active galactic nuclei"
+  - "CASDA"

@@ -66,5 +66,21 @@
     "rms=0.165>0.15": 1,
     "fi/fp=2.00>1.8,no_zcat_3as": 1,
     "fi/fp=2.13>1.8,no_zcat_3as": 1
+  },
+  "redshift_type_las_60_480": {
+    "photometric": 35,
+    "spectroscopic": 12,
+    "spectroscopic_flagged_s*": 1,
+    "sdss_quasar_catalog": 14,
+    "recovered_of_non_photometric": [
+      9,
+      27
+    ],
+    "non_photometric_without_zcat3as": 7,
+    "recovered_of_eligible_core": [
+      9,
+      11
+    ],
+    "source": "ztype (Andernach2021, Andernach2025); n_z flag of J/ApJS/238/9/table1 (Kuzmicz2018); Kuzmicz2021 GRQs are SDSS quasars and carry no per-object redshift-type column"
   }
 }

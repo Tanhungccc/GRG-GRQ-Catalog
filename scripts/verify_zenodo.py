@@ -101,7 +101,15 @@ def main():
     check("Track C real counts", [tc["real_counts"][k] for k in ("60-120", "120-180", "180-300", "300-480")], [93, 60, 343, 804])
     check("Track C shifted-core total mean", round(tc["shifted_core_mc"]["total_null_mean"], 1), 1190.4)
     check("Track C azimuth-shuffle total mean", round(tc["azimuth_shuffle_mc"]["total_null_mean"], 2), 1715.59)
-    check("Track C perp90 total", tc["perp90_total_pairs"], 1678)
+    check("Track C perp90 total", tc["perp90_total_pairs"], 1265)
+
+    # NVGRC (Proctor 2016) prior candidates
+    nv = read_csv(root / "nvgrc_crossmatch.csv")
+    check("NVGRC rows", len(nv), 45)
+    nv_hit = sorted(r["name"].split()[0] for r in nv if float(r["nvgrc_sep_arcsec"]) <= 120)
+    check("NVGRC matches <=120 arcsec", nv_hit, ["B4_3", "B7A_13"])
+    check("Zhelenkova & Khoruzhenko 2026 matches <=120 arcsec", [r["name"].split()[0] for r in nv if float(r["zk2026_host_sep_arcsec"]) <= 120], ["B4_3"])
+    check("NVGRC flag in Table 2", sorted(r["name"].split()[0] for r in t2 if "PRIOR_CANDIDATE_NVGRC2016" in r["sensitivity_flags"]), nv_hit)
 
     # 9. Optional astropy Planck18 LAS->D check
     try:
