@@ -265,7 +265,7 @@ warnings.simplefilter("ignore", FITSFixedWarning)
 panels = (("B7A_04_wide", "B7A_04 wide (5.5'×5.5', ASKAP east=NaN)", ((356.05494, -11.29818, "Core", "#ffeb3b", 14, 0), (356.038871, -11.310094, "P1", "#ff7043", 12, 0), (356.075121, -11.275615, "P2", "#ff7043", 12, 0))),
           ("B7A_04_P1", 'B7A_04 P1 (45"×45") — AllWISE/D22 z=0.66', ()), ("B7A_04_P2", 'B7A_04 P2 (45"×45") — AllWISE/D22 z=1.03', ()),
           ("B3_4_L1", 'B3_4 L1 (45"×45") — W1-W2=+1.35, zph=1.15', ()), ("num13_L1", '#13 L1 (45"×45") — W1-W2=+0.88, zph=0.42', ()),
-          ("num29_pair", '#29 core vs OUT20 (48"×48")', ((329.81545, -2.19004, "Catalog core", "#ffeb3b", 0, -48), (329.81925, -2.18978, "OUT20", "#ff7043", -36, -28))))
+          ("num29_pair", '#29 core vs OUT20 (48"×48")', ((329.81545, -2.19004, "Catalogue core", "#ffeb3b", 0, -48), (329.81925, -2.18978, "OUT20", "#ff7043", -36, -28))))
 fig, axes = plt.subplots(2, 3, figsize=(13.2, 8.8))
 for ax, (tag, title, marks) in zip(axes.flat, panels):
     pic = np.asarray(Image.open(REPO / f"data/figure_inputs/{tag}_ls-dr10.jpg"))[::-1]

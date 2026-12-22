@@ -1,4 +1,4 @@
-# Southern-Sky Catalog of 42 Candidate Giant Radio Galaxy and Quasar Systems from Public ASKAP Archival Data (v2.3.2)
+# Southern-Sky Catalogue of 42 Candidate Giant Radio Galaxy and Quasar Systems from Public ASKAP Archival Data (v2.3.2)
 
 - **Author:** Tan Hung Nguyen (ORCID: [0009-0005-7802-7881](https://orcid.org/0009-0005-7802-7881))
 - **Affiliation:** Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam
