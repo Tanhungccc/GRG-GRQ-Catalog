@@ -3,8 +3,8 @@
 - **Author:** Tan Hung Nguyen (ORCID: [0009-0005-7802-7881](https://orcid.org/0009-0005-7802-7881))
 - **Affiliation:** Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam
 - **Contact:** `seseiu25010@student.hcmiu.edu.vn` (institutional) / `nicknguyen123462@gmail.com` (permanent)
-- **Last update:** `2026-12-22`
-- **Catalog version:** `2.4.0` (pre-submission version, public on [GitHub](https://github.com/Tanhungccc/GRG-GRQ-Catalog); Zenodo release and DOI pending)
+- **Last update:** `2026-12-23`
+- **Catalog version:** `2.4.0` (pre-submission version, public on [GitHub](https://github.com/Tanhungccc/GRG-GRQ-Catalog); archived on Zenodo, [doi:10.5281/zenodo.25538120](https://doi.org/10.5281/zenodo.25538120))
 - **License:** Creative Commons Attribution 4.0 International (`CC-BY-4.0`)
 
 ## Contents
@@ -110,7 +110,7 @@ File and column names keep their working labels. In the paper, `Track C` is the 
    - Optical spectroscopy for `B7A_07`, `B7A_17`, `B4_6R`, and the object at the `B5C_01` south lobe.
    - Blind second-human Cohen's `κ` classification.
    - `N12` 1D SDSS FITS retry.
-   - Persistent Zenodo DOI upon archival release.
+   - Zenodo archive: [doi:10.5281/zenodo.25538120](https://doi.org/10.5281/zenodo.25538120).
 
 ## Data Interpretation & Provenance
 

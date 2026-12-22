@@ -74,6 +74,11 @@ def main():
     nb = read_csv(cat / "lobe_neighbour_check.csv")
     tier = {r["name"]: r["evidence_tier"] for r in active}
     check("Lobe-neighbour check covers the candidates", {r["name"]: r["evidence_tier"] for r in nb}, tier)
+    joined = {}
+    for r in nb:
+        if r["evidence_tier"] == "A":
+            joined[r["name"].split()[0]] = joined.get(r["name"].split()[0], 0) + int(r["joined_to_core_3s"])
+    check("Tier A lobes joined to the core at 3 sigma", joined, {"J234258.7-292203": 2, "#7": 2, "#12": 2, "M1": 2, "B3_14": 2, "J023435.8-380015": 1, "B4_1": 1, "#31": 0, "B7A_01": 0})
     check("Systems with a doubtful lobe, all in Tier C", sorted((r["name"], tier[r["name"]]) for r in nb if r["doubtful"] == "1"), [("B6C_01 J235053-0632", "C"), ("N12 J015029-0245", "C")])
     check("Lobes [all, joined to the core]", [len(nb), sum(r["joined_to_core_3s"] == "1" for r in nb)], [75, 42])
     cs = read_csv(cat / "catsouth_redshifts.csv")
