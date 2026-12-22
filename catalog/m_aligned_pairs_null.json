@@ -1,0 +1,562 @@
+{
+ "seed": 20261225,
+ "bins": [
+  "60-120",
+  "120-180",
+  "180-300",
+  "300-480"
+ ],
+ "all_pairs": [
+  93,
+  60,
+  343,
+  804
+ ],
+ "adopted_cut": {
+  "min_deconvolved_axis_arcsec": 8,
+  "max_angle_deg": 20
+ },
+ "rings": {
+  "10-30": {
+   "n": 500,
+   "all_mean": [
+    14.072,
+    44.82,
+    324.452,
+    796.794
+   ],
+   "aligned": [
+    25,
+    6,
+    8,
+    5
+   ],
+   "aligned_mean": [
+    0.668,
+    0.562,
+    2.802,
+    5.994
+   ],
+   "aligned_std": [
+    0.794379,
+    0.766375,
+    1.717176,
+    2.451527
+   ],
+   "p_one_sided": [
+    0.001996,
+    0.001996,
+    0.007984,
+    0.716567
+   ],
+   "p_bonferroni4": [
+    0.007984,
+    0.007984,
+    0.031936,
+    1.0
+   ]
+  },
+  "5-10": {
+   "n": 250,
+   "all_mean": [
+    13.524,
+    44.628,
+    318.264,
+    777.076
+   ],
+   "aligned": [
+    25,
+    6,
+    8,
+    5
+   ],
+   "aligned_mean": [
+    0.616,
+    0.528,
+    2.956,
+    6.124
+   ],
+   "aligned_std": [
+    0.799438,
+    0.712211,
+    1.645874,
+    2.689528
+   ],
+   "p_one_sided": [
+    0.003984,
+    0.003984,
+    0.007968,
+    0.7251
+   ],
+   "p_bonferroni4": [
+    0.015936,
+    0.015936,
+    0.031873,
+    1.0
+   ]
+  },
+  "20-30": {
+   "n": 250,
+   "all_mean": [
+    13.824,
+    44.728,
+    325.204,
+    794.268
+   ],
+   "aligned": [
+    25,
+    6,
+    8,
+    5
+   ],
+   "aligned_mean": [
+    0.572,
+    0.548,
+    2.728,
+    5.8
+   ],
+   "aligned_std": [
+    0.725895,
+    0.716764,
+    1.582413,
+    2.469086
+   ],
+   "p_one_sided": [
+    0.003984,
+    0.003984,
+    0.007968,
+    0.669323
+   ],
+   "p_bonferroni4": [
+    0.015936,
+    0.015936,
+    0.031873,
+    1.0
+   ]
+  }
+ },
+ "cuts": {
+  "axis>=8, angle<20": {
+   "observed": [
+    25,
+    6,
+    8,
+    5
+   ],
+   "mean": [
+    0.668,
+    0.562,
+    2.802,
+    5.994
+   ],
+   "p_one_sided": [
+    0.001996,
+    0.001996,
+    0.007984,
+    0.716567
+   ]
+  },
+  "axis>=5, angle<20": {
+   "observed": [
+    26,
+    6,
+    10,
+    10
+   ],
+   "mean": [
+    0.892,
+    1.164,
+    6.612,
+    14.12
+   ],
+   "p_one_sided": [
+    0.001996,
+    0.001996,
+    0.127745,
+    0.906188
+   ]
+  },
+  "axis>=12, angle<20": {
+   "observed": [
+    21,
+    6,
+    8,
+    3
+   ],
+   "mean": [
+    0.434,
+    0.324,
+    1.16,
+    2.624
+   ],
+   "p_one_sided": [
+    0.001996,
+    0.001996,
+    0.001996,
+    0.48503
+   ]
+  },
+  "axis>=8, angle<10": {
+   "observed": [
+    11,
+    0,
+    2,
+    3
+   ],
+   "mean": [
+    0.316,
+    0.136,
+    0.73,
+    1.782
+   ],
+   "p_one_sided": [
+    0.001996,
+    1.0,
+    0.161677,
+    0.259481
+   ]
+  },
+  "axis>=8, angle<30": {
+   "observed": [
+    34,
+    10,
+    13,
+    11
+   ],
+   "mean": [
+    1.044,
+    1.28,
+    5.892,
+    14.06
+   ],
+   "p_one_sided": [
+    0.001996,
+    0.001996,
+    0.005988,
+    0.820359
+   ]
+  }
+ },
+ "aligned_leave_one_sbid_out_min": [
+  22,
+  5,
+  7,
+  4
+ ],
+ "n_sbid_with_aligned_pairs": [
+  18,
+  6,
+  8,
+  5
+ ],
+ "aligned_pairs": [
+  {
+   "core_ra_deg": 32.04009,
+   "core_dec_deg": -5.64415,
+   "sep_arcsec": 62.6,
+   "min_axis_arcsec": 15.6,
+   "max_angle_deg": 4.7
+  },
+  {
+   "core_ra_deg": 66.80935,
+   "core_dec_deg": -7.9402,
+   "sep_arcsec": 63.1,
+   "min_axis_arcsec": 13.1,
+   "max_angle_deg": 14.8
+  },
+  {
+   "core_ra_deg": 332.4886,
+   "core_dec_deg": -9.61548,
+   "sep_arcsec": 66.8,
+   "min_axis_arcsec": 29.4,
+   "max_angle_deg": 3.4
+  },
+  {
+   "core_ra_deg": 5.69035,
+   "core_dec_deg": -38.1146,
+   "sep_arcsec": 67.7,
+   "min_axis_arcsec": 12.3,
+   "max_angle_deg": 10.2
+  },
+  {
+   "core_ra_deg": 70.24733,
+   "core_dec_deg": -10.74422,
+   "sep_arcsec": 70.5,
+   "min_axis_arcsec": 13.2,
+   "max_angle_deg": 9.1
+  },
+  {
+   "core_ra_deg": 40.0743,
+   "core_dec_deg": -3.48366,
+   "sep_arcsec": 73.1,
+   "min_axis_arcsec": 23.6,
+   "max_angle_deg": 18.0
+  },
+  {
+   "core_ra_deg": 44.13904,
+   "core_dec_deg": -5.80851,
+   "sep_arcsec": 74.0,
+   "min_axis_arcsec": 9.6,
+   "max_angle_deg": 13.7
+  },
+  {
+   "core_ra_deg": 333.61702,
+   "core_dec_deg": -3.39701,
+   "sep_arcsec": 75.9,
+   "min_axis_arcsec": 12.9,
+   "max_angle_deg": 9.9
+  },
+  {
+   "core_ra_deg": 43.13986,
+   "core_dec_deg": -2.33601,
+   "sep_arcsec": 79.5,
+   "min_axis_arcsec": 44.9,
+   "max_angle_deg": 14.9
+  },
+  {
+   "core_ra_deg": 1.08277,
+   "core_dec_deg": -3.32675,
+   "sep_arcsec": 79.9,
+   "min_axis_arcsec": 25.2,
+   "max_angle_deg": 11.1
+  },
+  {
+   "core_ra_deg": 35.03534,
+   "core_dec_deg": -3.81489,
+   "sep_arcsec": 80.5,
+   "min_axis_arcsec": 25.6,
+   "max_angle_deg": 12.7
+  },
+  {
+   "core_ra_deg": 325.44838,
+   "core_dec_deg": -8.48009,
+   "sep_arcsec": 80.9,
+   "min_axis_arcsec": 26.3,
+   "max_angle_deg": 18.8
+  },
+  {
+   "core_ra_deg": 318.96833,
+   "core_dec_deg": -7.81857,
+   "sep_arcsec": 81.4,
+   "min_axis_arcsec": 34.8,
+   "max_angle_deg": 9.5
+  },
+  {
+   "core_ra_deg": 52.69811,
+   "core_dec_deg": -7.75012,
+   "sep_arcsec": 91.8,
+   "min_axis_arcsec": 39.6,
+   "max_angle_deg": 7.7
+  },
+  {
+   "core_ra_deg": 5.50764,
+   "core_dec_deg": -4.16192,
+   "sep_arcsec": 92.7,
+   "min_axis_arcsec": 40.1,
+   "max_angle_deg": 7.0
+  },
+  {
+   "core_ra_deg": 48.5572,
+   "core_dec_deg": -7.83908,
+   "sep_arcsec": 93.8,
+   "min_axis_arcsec": 15.1,
+   "max_angle_deg": 10.6
+  },
+  {
+   "core_ra_deg": 22.90154,
+   "core_dec_deg": -4.84973,
+   "sep_arcsec": 94.9,
+   "min_axis_arcsec": 52.4,
+   "max_angle_deg": 11.9
+  },
+  {
+   "core_ra_deg": 30.99735,
+   "core_dec_deg": -26.09937,
+   "sep_arcsec": 95.6,
+   "min_axis_arcsec": 36.1,
+   "max_angle_deg": 16.1
+  },
+  {
+   "core_ra_deg": 21.27059,
+   "core_dec_deg": -27.94663,
+   "sep_arcsec": 96.4,
+   "min_axis_arcsec": 9.8,
+   "max_angle_deg": 18.3
+  },
+  {
+   "core_ra_deg": 334.72611,
+   "core_dec_deg": -3.10547,
+   "sep_arcsec": 100.0,
+   "min_axis_arcsec": 23.0,
+   "max_angle_deg": 14.6
+  },
+  {
+   "core_ra_deg": 331.29725,
+   "core_dec_deg": -4.19162,
+   "sep_arcsec": 104.6,
+   "min_axis_arcsec": 26.7,
+   "max_angle_deg": 5.1
+  },
+  {
+   "core_ra_deg": 31.69889,
+   "core_dec_deg": -6.95052,
+   "sep_arcsec": 110.8,
+   "min_axis_arcsec": 10.1,
+   "max_angle_deg": 6.4
+  },
+  {
+   "core_ra_deg": 31.69808,
+   "core_dec_deg": -6.94998,
+   "sep_arcsec": 110.8,
+   "min_axis_arcsec": 10.1,
+   "max_angle_deg": 6.4
+  },
+  {
+   "core_ra_deg": 0.9111,
+   "core_dec_deg": -2.19629,
+   "sep_arcsec": 111.9,
+   "min_axis_arcsec": 16.9,
+   "max_angle_deg": 19.6
+  },
+  {
+   "core_ra_deg": 52.64507,
+   "core_dec_deg": -7.61053,
+   "sep_arcsec": 112.9,
+   "min_axis_arcsec": 46.3,
+   "max_angle_deg": 4.8
+  },
+  {
+   "core_ra_deg": 322.55423,
+   "core_dec_deg": -3.25448,
+   "sep_arcsec": 121.4,
+   "min_axis_arcsec": 40.2,
+   "max_angle_deg": 18.8
+  },
+  {
+   "core_ra_deg": 32.53184,
+   "core_dec_deg": -27.06969,
+   "sep_arcsec": 130.7,
+   "min_axis_arcsec": 28.0,
+   "max_angle_deg": 18.9
+  },
+  {
+   "core_ra_deg": 0.80016,
+   "core_dec_deg": -7.02893,
+   "sep_arcsec": 134.4,
+   "min_axis_arcsec": 21.0,
+   "max_angle_deg": 12.1
+  },
+  {
+   "core_ra_deg": 13.96545,
+   "core_dec_deg": -9.98553,
+   "sep_arcsec": 147.0,
+   "min_axis_arcsec": 36.7,
+   "max_angle_deg": 10.4
+  },
+  {
+   "core_ra_deg": 18.09331,
+   "core_dec_deg": -28.27476,
+   "sep_arcsec": 148.9,
+   "min_axis_arcsec": 25.3,
+   "max_angle_deg": 12.6
+  },
+  {
+   "core_ra_deg": 14.90877,
+   "core_dec_deg": -14.32406,
+   "sep_arcsec": 170.8,
+   "min_axis_arcsec": 29.4,
+   "max_angle_deg": 19.2
+  },
+  {
+   "core_ra_deg": 318.7509,
+   "core_dec_deg": -7.37679,
+   "sep_arcsec": 203.3,
+   "min_axis_arcsec": 54.5,
+   "max_angle_deg": 12.7
+  },
+  {
+   "core_ra_deg": 45.24625,
+   "core_dec_deg": -7.47522,
+   "sep_arcsec": 237.2,
+   "min_axis_arcsec": 25.2,
+   "max_angle_deg": 2.7
+  },
+  {
+   "core_ra_deg": 326.87969,
+   "core_dec_deg": -36.03093,
+   "sep_arcsec": 249.0,
+   "min_axis_arcsec": 29.9,
+   "max_angle_deg": 12.9
+  },
+  {
+   "core_ra_deg": 4.42629,
+   "core_dec_deg": -36.45952,
+   "sep_arcsec": 265.3,
+   "min_axis_arcsec": 13.7,
+   "max_angle_deg": 11.0
+  },
+  {
+   "core_ra_deg": 33.37591,
+   "core_dec_deg": -7.2192,
+   "sep_arcsec": 277.4,
+   "min_axis_arcsec": 13.4,
+   "max_angle_deg": 14.3
+  },
+  {
+   "core_ra_deg": 8.53462,
+   "core_dec_deg": -21.43535,
+   "sep_arcsec": 277.5,
+   "min_axis_arcsec": 17.0,
+   "max_angle_deg": 19.6
+  },
+  {
+   "core_ra_deg": 72.38456,
+   "core_dec_deg": -30.44365,
+   "sep_arcsec": 286.5,
+   "min_axis_arcsec": 18.9,
+   "max_angle_deg": 8.9
+  },
+  {
+   "core_ra_deg": 14.97986,
+   "core_dec_deg": -33.08733,
+   "sep_arcsec": 294.6,
+   "min_axis_arcsec": 23.9,
+   "max_angle_deg": 11.4
+  },
+  {
+   "core_ra_deg": 20.75148,
+   "core_dec_deg": -28.64929,
+   "sep_arcsec": 307.4,
+   "min_axis_arcsec": 11.7,
+   "max_angle_deg": 4.8
+  },
+  {
+   "core_ra_deg": 326.41576,
+   "core_dec_deg": -1.71704,
+   "sep_arcsec": 331.3,
+   "min_axis_arcsec": 18.7,
+   "max_angle_deg": 18.7
+  },
+  {
+   "core_ra_deg": 66.74604,
+   "core_dec_deg": -29.35075,
+   "sep_arcsec": 332.3,
+   "min_axis_arcsec": 80.1,
+   "max_angle_deg": 7.6
+  },
+  {
+   "core_ra_deg": 337.39352,
+   "core_dec_deg": -0.60368,
+   "sep_arcsec": 375.5,
+   "min_axis_arcsec": 8.3,
+   "max_angle_deg": 16.4
+  },
+  {
+   "core_ra_deg": 352.87408,
+   "core_dec_deg": -30.54146,
+   "sep_arcsec": 440.7,
+   "min_axis_arcsec": 28.1,
+   "max_angle_deg": 1.0
+  }
+ ]
+}

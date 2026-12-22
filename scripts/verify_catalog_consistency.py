@@ -64,6 +64,14 @@ def main():
     isl3 = {r["source_name"]: r["n_isl_3s"] for r in read_csv(cat / "measurements_by_fits.csv") if r["role"] == "primary" and r["n_isl_3s"] and r["catalog_status"].startswith("active")}
     check("Island column equals 3-sigma count", [r["name"] for r in active if r["name"] in isl3 and r["isl"] != isl3[r["name"]] + "i"], [])
 
+    cs = read_csv(cat / "catsouth_redshifts.csv")
+    check("CatSouth matches [z_spec, z_phot]", [sum(r["z_type"] == t and r["matched"] == "1" for r in cs) for t in ("z_spec", "z_phot")], [11, 8])
+    check("CatSouth adopted redshifts equal the catalogue", {r["name"]: r["z_adopted"] for r in cs}, {r["name"]: r["z"] for r in active})
+    check("CatSouth sizes > 0.99 Mpc (Table 2)", min(float(r["d5_catsouth_mpc"]) for r in cs if r["z_type"] == "z_phot" and r["matched"] == "1") > 0.99, True)
+    ap = json.loads((cat / "m_aligned_pairs_null.json").read_text(encoding="utf-8"))
+    check("Aligned-pair run: all pairs as in the EMU search", ap["all_pairs"], [93, 60, 343, 804])
+    check("Aligned-pair list matches the counts", len(ap["aligned_pairs"]), sum(ap["rings"]["10-30"]["aligned"]))
+
     # 3. CFF version parity
     for cff_path in [root / "CITATION.cff", cat / "CITATION.cff"]:
         lines = cff_path.read_text(encoding="utf-8").splitlines()
