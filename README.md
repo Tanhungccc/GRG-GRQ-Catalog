@@ -3,9 +3,20 @@
 - **Author:** Tan Hung Nguyen (ORCID: [0009-0005-7802-7881](https://orcid.org/0009-0005-7802-7881))
 - **Affiliation:** Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam
 - **Contact:** `seseiu25010@student.hcmiu.edu.vn` (institutional) / `nicknguyen123462@gmail.com` (permanent)
-- **Draft date (UTC):** `2026-12-22`
-- **Catalog version:** `2.3.2` (private working draft; Zenodo archival release and DOI pending)
+- **Last update:** `2026-12-22`
+- **Catalog version:** `2.3.2` (pre-submission version, public on [GitHub](https://github.com/Tanhungccc/GRG-GRQ-Catalog); Zenodo release and DOI pending)
 - **License:** Creative Commons Attribution 4.0 International (`CC-BY-4.0`)
+
+## Contents
+
+| Repository | Archive package | Contents |
+| --- | --- | --- |
+| `catalog/` | top directory | Tables 1 and 2, evidence tiers, cross-matches, measurements, and test results |
+| `scripts/` | `scripts/` (four scripts) | Reproduction, verification, figure, and packaging scripts |
+| `scripts/wide_search/` | `supplementary_sample/` | Supplementary sample: code, results, and input cutouts |
+| `paper/pasa_paper1/` | not included | LaTeX source, figures, and image descriptions of the paper |
+
+All sources are candidates. None is confirmed as a giant radio galaxy or quasar by this work.
 
 ## Summary
 
@@ -14,6 +25,7 @@
 - **Ordinal Evidence Tiers (`catalog/tiers_h1_h4_matrix.csv`):** `Tier A = 19` (all `z_spec`, `16/19 ≥ 1.0 Mpc`), `Tier B = 17` (`6 z_spec`, `11 z_phot`), `Tier C = 6` (`4 z_spec`, `2 z_phot`). Across all 42 active systems, `14/42` are three-island (`3i`) at `5σ` (`6` in Tier A: `#31`, `N12`, `N6`, `B6C_10`, `B6C_01`, `B7A_01`).
 - **Known systems recovered (`catalog/known_redetected.csv`, `2` rows):** `B4_7` (`2018arXiv180807178V`) and `B4_3` (Zhelenkova & Khoruzhenko 2026) were published by others and are not counted among the 42 candidates. Screening and cross-match files made before `B4_3` was moved still contain it, sometimes labelled `Table2`.
 - **Excluded sources (`catalog/holds_rejects_ledger.csv`, `54` rows):** Includes `B7A_04` (`CANDIDATE_HOLD_INTERLOPER`). Note `B7A_*` had `10` initially vetted systems (`8` retained in Table 2, `B7A_01` promoted to Table 1, `B7A_04` demoted).
+- **Supplementary sample (`supplementary_sample/` in the archive, `scripts/wide_search/` in the repository):** seven further candidates (`D_sep = 0.71–0.93 Mpc`, `z = 0.727–1.267`) from EMU fields outside the area of the main search, with DESI DR1 redshifts. They are listed separately and are not among the 42 candidates. The search finds `19` pairs with `D_sep ≥ 0.7 Mpc`, against `3.5 ± 1.9` for shifted cores; a relaxed version brings the total to `32`, against `6.7 ± 2.7`. The contamination of the seven selected sources has not been measured.
 
 ## Standalone Verification & Reproducibility
 
@@ -23,7 +35,7 @@ From inside an unpacked `zenodo_v1/` archive directory:
 python scripts/verify_zenodo.py
 ```
 
-`verify_zenodo.py` checks `SHA256SUMS.txt` byte-for-byte, CSV/JSON counts (`29 + 13 = 42`), tier counts (`19/17/6`), `CITATION.cff` parity, `host_sep_arcsec` (`29/29`), Milliquas 1-decimal formatting (`10/10`), DESI distinct `TARGETID`s (`16`), `measurements_by_fits.csv` (`56` rows, `B3_11` split), Track C null totals (`93/60/343/804`, total `1,300`), and—when `astropy` / `numpy` are installed—*Planck* 2018 `LAS -> D` conversions (`37` rows, `≤0.001 Mpc`) and `track_c_realizations.npz`.
+`verify_zenodo.py` checks `SHA256SUMS.txt` byte-for-byte, CSV/JSON counts (`29 + 13 = 42`), tier counts (`19/17/6`), `CITATION.cff` parity, `host_sep_arcsec` (`29/29`), Milliquas 1-decimal formatting (`10/10`), DESI distinct `TARGETID`s (`16`), `measurements_by_fits.csv` (`56` rows, `B3_11` split), Track C null totals (`93/60/343/804`, total `1,300`), the supplementary sample (`7` rows), and—when `astropy` / `numpy` are installed—*Planck* 2018 `LAS -> D` conversions (`37` rows, `≤0.001 Mpc`) and `track_c_realizations.npz`.
 
 To reproduce Track C core/group/pair counts from scratch with `scripts/reproduce_track_c.py`:
 
@@ -45,7 +57,16 @@ To regenerate the injection-recovery tables (seconds):
 python scripts/reproduce_injection_recovery.py --cache-dir /path/to/inputs --out-dir .
 ```
 
-**External large inputs not bundled inside the archive:** `emu79_dedup.npz` (deduplicated from 79 public ASKAP EMU Selavy XML catalogs downloaded from CASDA, `1,631,782` components, `Dec ∈ [-44.5°, +2.6°]`) and `zcat_master.npz` (compiled from public SDSS DR16/DR17, 6dFGS DR3, 2QZ/6QZ, 2dFGRS, and Milliquas v7.2/v8 tables, `634,679` rows / `533,207` spectroscopic). Raw ASKAP FITS cutouts and full measurement scripts are likewise external to this lightweight catalog package.
+To repeat the measurements, Table 8, and Figure 11 of the supplementary sample (needs numpy, scipy, astropy, matplotlib, and Pillow; under a minute):
+
+```bash
+python scripts/wide_search/make_desi_sample.py      # repository
+python supplementary_sample/make_desi_sample.py     # archive package
+```
+
+In the repository, `scripts/make_pasa_figures.py` redraws Figures 1–10 (it also needs the external image cutouts), and `scripts/build_zenodo_v1.py` builds the archive package.
+
+**External large inputs not bundled inside the archive:** `emu79_dedup.npz` (deduplicated from 79 public ASKAP EMU Selavy XML catalogs downloaded from CASDA, `1,631,782` components, `Dec ∈ [-44.5°, +2.6°]`) and `zcat_master.npz` (compiled from public SDSS DR16/DR17, 6dFGS DR3, 2QZ/6QZ, 2dFGRS, and Milliquas v7.2/v8 tables, `634,679` rows / `533,207` spectroscopic). Raw ASKAP FITS cutouts and measurement scripts for the 42 candidates are likewise external; the cutouts and scripts for the supplementary sample are included, but its merged EMU component and DESI redshift tables are not.
 
 ## Names used in the paper
 
@@ -68,7 +89,9 @@ File and column names keep their working labels. In the paper, `Track C` is the 
    - **Injection-recovery (`n_injection_recovery.csv`, `n_injection_summary.json`):** `720/1,000` in the FR-II ensemble. Selection limits use a `1e-6` tolerance, so noiseless pairs placed exactly at a limit are no longer lost to floating-point rounding.
    - **NASA ADS/SciX full-text screening (`ads_fulltext_45_summary.csv`):** `45/45` completed queries (`B4_7` recovered, `0` GRG discovery hits; a name search, which missed the NVGRC and Lao et al. 2026 entries).
    - **50/50 FITS RMS/connectivity check (`fits_rms_connectivity_50.csv`)** and **16 FITS masks (`masks/`)**.
+   - **Supplementary sample (`xcat3.json`, `null_union.json`):** `10` of the `32` pairs are in published giant-source catalogues. None of the `32` matches Ramdhanie et al. (2023), Norris et al. (2025), or Koribalski (2026). One pair that met the first selection, `J093027-073004`, was removed because its southern lobe peaks `0.8"` from another galaxy.
 2. **Open / Future Work:**
+   - False-positive rate of the supplementary selection, by applying the same criteria to shifted cores.
    - Live SIMBAD TAP final re-check upon CDS restoration.
    - Deeper high-resolution radio imaging for `M12`, `B3_4`, `B3_11`, and `B6C_01 FITS_P2` (`0.55"` CatWISE proximity, `W1-W2 = +0.74`).
    - Optical spectroscopy for `#1`, `B7A_07`, `B7A_17`, and `B4_6R`.

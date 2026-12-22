@@ -8,7 +8,7 @@ from matplotlib.lines import Line2D
 from astropy.io import fits; from astropy.wcs import WCS; from astropy.cosmology import Planck18; from astropy.coordinates import SkyCoord
 from scipy import ndimage; from scipy.spatial.distance import pdist,cdist; from scipy.spatial import ConvexHull; from PIL import Image
 warnings.filterwarnings('ignore'); H=Path(__file__).resolve().parent; D=H/'data'
-a=argparse.ArgumentParser(); a.add_argument('--paper',type=Path,default=H.parents[1]/'paper/pasa_paper1'); a=a.parse_args()
+q=H.parents[1]/'paper/pasa_paper1'; a=argparse.ArgumentParser(); a.add_argument('--paper',type=Path,default=q if q.is_dir() else H/'output'); a=a.parse_args(); (a.paper/'figures').mkdir(parents=True,exist_ok=True)
 LINES={'Lya':1215.7,'CIV':1549.1,'CIII]':1908.7,'MgII':2799.1,'[OII]':3728.8,'Hb':4862.7,'[OIII]4959':4960.3,'[OIII]5007':5008.2,'CaK':3934.8,'CaH':3969.6}
 def spectrum(i,z):
     S=np.load(D/f'desi_{i}.npz'); w,f,v=(np.concatenate([S[b+q] for b in 'BRZ']) for q in 'wfi'); o={}

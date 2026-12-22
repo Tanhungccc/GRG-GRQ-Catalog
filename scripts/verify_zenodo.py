@@ -128,6 +128,20 @@ def main():
     for fn in ("tiers_h1_h4_matrix.csv", "p_dproj_sensitivity.csv"):
         check(f"{fn} names", sorted(r["name"] for r in read_csv(root / fn)), sorted(names))
 
+    # Supplementary sample (separate from the 42 candidates)
+    sup = root / "supplementary_sample"
+    if not sup.is_dir():
+        sup = root / "scripts" / "wide_search"
+    if sup.is_dir():
+        ss = json.loads((sup / "desi_sample.json").read_text(encoding="utf-8"))
+        check("Supplementary sample names", [r["name"] for r in ss], ["J083809+010034", "J091404-090323", "J100952-051513", "J102651+041343", "J135324-072045", "J141435-063209", "J142932+061844"])
+        check("Supplementary D_sep range (Mpc)", [round(f(r["D_sep"] for r in ss), 2) for f in (min, max)], [0.71, 0.93])
+        check("Supplementary CSV rows", len(read_csv(sup / "desi_sample.csv")), 7)
+        nu = json.loads((sup / "null_union.json").read_text(encoding="utf-8"))
+        check("Supplementary pairs found (main, relaxed, either)", [nu[k]["real"] for k in ("primary", "relaxed", "union")], [19, 27, 32])
+    else:
+        print("SKIP | supplementary sample (folder not found)")
+
     # 9. Optional astropy Planck18 LAS->D check
     try:
         from astropy.cosmology import Planck18

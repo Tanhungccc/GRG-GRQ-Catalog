@@ -72,6 +72,9 @@ def main():
         if src.is_file():
             shutil.copy2(src, scripts_dest / script_name)
 
+    # Supplementary sample: code, results, and input cutouts
+    shutil.copytree(repo_root / "scripts" / "wide_search", out_dir / "supplementary_sample", ignore=shutil.ignore_patterns("__pycache__", "output"))
+
     normalize_lf(out_dir)
     n_files = write_sha256_manifest(out_dir)
 
