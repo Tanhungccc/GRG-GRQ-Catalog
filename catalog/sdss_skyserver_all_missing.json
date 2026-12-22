@@ -1,0 +1,216 @@
+[
+  {
+    "name": "#12 J000312-0701",
+    "z_cat": 0.6792,
+    "rows": [
+      {
+        "specObjID": 8048112689720088576,
+        "plate": 7148,
+        "mjd": 56591,
+        "fiberID": 655,
+        "z": 0.6791683,
+        "zErr": 7.60827e-05,
+        "zWarning": 0,
+        "class": "QSO",
+        "subClass": "",
+        "snMedian": 3.162755,
+        "sep_arcsec": 0.0245310524268685
+      }
+    ]
+  },
+  {
+    "name": "#7 J000338-0211",
+    "z_cat": 0.793,
+    "rows": [
+      {
+        "specObjID": 4902415407108085760,
+        "plate": 4354,
+        "mjd": 55810,
+        "fiberID": 899,
+        "z": 0.7930261,
+        "zErr": 0.0002013363,
+        "zWarning": 0,
+        "class": "GALAXY",
+        "subClass": "",
+        "snMedian": 1.279965,
+        "sep_arcsec": 0.0218360630084217
+      }
+    ]
+  },
+  {
+    "name": "M11 J215947-0048",
+    "z_cat": 0.7376,
+    "rows": [
+      {
+        "specObjID": 4726582601569294336,
+        "plate": 4198,
+        "mjd": 55480,
+        "fiberID": 199,
+        "z": 0.7376193,
+        "zErr": 0.000247217,
+        "zWarning": 0,
+        "class": "GALAXY",
+        "subClass": "",
+        "snMedian": 1.471334,
+        "sep_arcsec": 0.0500822576851573
+      }
+    ]
+  },
+  {
+    "name": "N12 J015029-0245",
+    "z_cat": 0.8135,
+    "rows": [
+      {
+        "specObjID": 10499216052713707520,
+        "plate": 9325,
+        "mjd": 58042,
+        "fiberID": 725,
+        "z": 0.8134996,
+        "zErr": 7.715389e-05,
+        "zWarning": 0,
+        "class": "GALAXY",
+        "subClass": "",
+        "snMedian": 1.519677,
+        "sep_arcsec": 0.295952858702052
+      }
+    ]
+  },
+  {
+    "name": "#18 J39.76-8.28",
+    "z_cat": 0.4841,
+    "rows": [
+      {
+        "specObjID": 4941580006742841344,
+        "plate": 4389,
+        "mjd": 55539,
+        "fiberID": 19,
+        "z": 0.4840718,
+        "zErr": 0.000105915,
+        "zWarning": 0,
+        "class": "GALAXY",
+        "subClass": "",
+        "snMedian": 3.568276,
+        "sep_arcsec": 0.0178798268129101
+      }
+    ]
+  },
+  {
+    "name": "B4_2 J011012-0310",
+    "z_cat": 0.2084,
+    "rows": [
+      {
+        "specObjID": 4923609318383966208,
+        "plate": 4373,
+        "mjd": 55811,
+        "fiberID": 178,
+        "z": 0.2083822,
+        "zErr": 2.754185e-05,
+        "zWarning": 0,
+        "class": "GALAXY",
+        "subClass": "",
+        "snMedian": 21.72352,
+        "sep_arcsec": 0.03338580536592
+      }
+    ]
+  },
+  {
+    "name": "B5C_04 J024310-0304",
+    "z_cat": 0.4728,
+    "rows": [
+      {
+        "specObjID": 4888771562638170112,
+        "plate": 4342,
+        "mjd": 55531,
+        "fiberID": 415,
+        "z": 0.4728277,
+        "zErr": 8.874038e-05,
+        "zWarning": 0,
+        "class": "GALAXY",
+        "subClass": "",
+        "snMedian": 3.863495,
+        "sep_arcsec": 0.0224380664073752
+      }
+    ]
+  },
+  {
+    "name": "B5C_02 J210806-0016",
+    "z_cat": 0.4923,
+    "rows": [
+      {
+        "specObjID": 4718779916698802176,
+        "plate": 4191,
+        "mjd": 55444,
+        "fiberID": 485,
+        "z": 0.4923016,
+        "zErr": 7.843985e-05,
+        "zWarning": 0,
+        "class": "GALAXY",
+        "subClass": "",
+        "snMedian": 3.98845,
+        "sep_arcsec": 0.0385064706022737
+      }
+    ]
+  },
+  {
+    "name": "B5C_01 J021823-0819",
+    "z_cat": 0.5867,
+    "rows": [
+      {
+        "specObjID": 4948542668974348288,
+        "plate": 4395,
+        "mjd": 55828,
+        "fiberID": 773,
+        "z": 0.5866759,
+        "zErr": 0.0001835747,
+        "zWarning": 0,
+        "class": "GALAXY",
+        "subClass": "",
+        "snMedian": 2.291053,
+        "sep_arcsec": 0.0228127624489486
+      }
+    ]
+  },
+  {
+    "name": "B6C_06 J020318-0356",
+    "z_cat": 0.2931,
+    "rows": [
+      {
+        "specObjID": 4946222976263804928,
+        "plate": 4393,
+        "mjd": 55944,
+        "fiberID": 526,
+        "z": 0.2930542,
+        "zErr": 4.603861e-05,
+        "zWarning": 0,
+        "class": "GALAXY",
+        "subClass": "",
+        "snMedian": 9.053724,
+        "sep_arcsec": 0.0310246104547549
+      }
+    ]
+  },
+  {
+    "name": "B6C_10 J211135-0035",
+    "z_cat": 0.465,
+    "rows": [
+      {
+        "specObjID": 4718724391361599488,
+        "plate": 4191,
+        "mjd": 55444,
+        "fiberID": 283,
+        "z": 0.46475,
+        "zErr": 3.815968e-05,
+        "zWarning": 0,
+        "class": "QSO",
+        "subClass": "AGN BROADLINE",
+        "snMedian": 3.735676,
+        "sep_arcsec": 0.0501917048607103
+      }
+    ]
+  },
+  {
+    "name": "B7A_01 J223259-0200",
+    "z_cat": 1.7202,
+    "rows": []
+  }
+]

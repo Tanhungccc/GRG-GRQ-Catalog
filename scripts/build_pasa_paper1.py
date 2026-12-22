@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate PASA Paper #1 LaTeX manuscript (Draft v1.6), tables (from master v1.6 JSON), and Crossref-verified .bib."""
+"""Generate PASA Paper #1 LaTeX manuscript (Draft v1.6.1-rev3), tables (from master JSON), and Crossref-verified .bib."""
 import json
 import os
 import zipfile
@@ -52,9 +52,10 @@ holds = cat["holds_rejects"]
 
 t1_rows = []
 for i, r in enumerate(t1, 1):
+    z_str = f"{r['z']:.3f}" if r["name"].startswith("B4_1 ") else tex_esc(r["z"])
     t1_rows.append(
         f"{i} & {tex_esc(r['name'])} & {tex_esc(r['batch'])} & "
-        f"{tex_esc(r['z'])} & {tex_esc(r['d_mpc'])} & {tex_esc(r['isl'])} & "
+        f"{z_str} & {tex_esc(r['d_mpc'])} & {tex_esc(r['isl'])} & "
         f"{tex_esc(r['survey'])} \\\\"
     )
 
@@ -71,58 +72,73 @@ t3_rows = []
 for r in known:
     t3_rows.append(
         f"{tex_esc(r['name'])} & {tex_esc(r['batch'])} & PRIOR\\_GRG & "
-        r"Re-detected \citet{VillarrealHernandez2018}, excluded \\"
+        r"Re-detected \citet{VillarrealHernandez2018}; excluded from new candidate count \\"
     )
+# Concise, complete Table 3 summaries (no mid-word truncation)
+t3_concise = {
+    "B6C_30": "L1 peak coincides with a bright blue-white QSO/AGN with a 12.9$\\sigma$ VLASS point core (remaining C+L2 $\\approx 0.5$\\,Mpc).",
+    "B6C_14": "L1 (32.7$\\sigma$ EMU, 4.8$\\sigma$ VLASS) coincides ($r=0.0''$) with a bright warm-orange mid-IR AGN in unWISE-neo7.",
+    "B6C_29": "L2 (114.9$\\sigma$ EMU, 21.7$\\sigma$ VLASS) coincides ($r=0.0''$) with a bright warm-orange mid-IR AGN in unWISE-neo7.",
+    "B7A_05": "Apparent L2 matches PKS~0101$-$025 (SDSS~J010417.17$-$021538.5), an independent $z_{\\rm spec}=2.03184$ quasar (470.9$\\sigma$ VLASS double).",
+    "B6C_08": "Weak 6.7$\\sigma$ core, circular unbridged L1, and bright unWISE-neo7/LS-DR10 counterpart on L2.",
+    "#11": "Downgraded from Table~1: SSW lobe peak P2 ($84''$) lies within $r\\approx 0$--$1''$ of a mid-IR/optical source in unWISE-neo7.",
+    "#23": "Downgraded from Table~1: NW lobe peak P2 ($45''$) coincides ($r=0.0''$) with a mid-IR/optical source in unWISE-neo7.",
+    "N8": "Downgraded from Table~1: NE lobe peak P2 ($84''$, 338$\\sigma$) coincides ($r=0.0''$) with a mid-IR/optical source in unWISE-neo7.",
+    "M14": "Downgraded from Table~1: SE lobe peak P1 ($76''$, 91$\\sigma$) coincides ($r=0.0''$) with a mid-IR/optical source in unWISE-neo7.",
+    "B5C_11": "Downgraded from Table~1: NW lobe peak P2 ($62''$) coincides ($r=0.0''$) with a mid-IR/optical source in unWISE-neo7.",
+}
 for r in holds:
-    if any(r["name"].startswith(k + " ") for k in key_ids):
-        short_note = r.get("note") or r.get("reason", "")
-        if len(short_note) > 105:
-            short_note = short_note[:102] + "..."
+    k = r["name"].split()[0]
+    if k in t3_concise:
+        disp = "HOLD\\_INT" if r["status"] == "CANDIDATE_HOLD_INTERLOPER" else tex_esc(r["status"])
         t3_rows.append(
-            f"{tex_esc(r['name'])} & {tex_esc(r['batch'])} & {tex_esc(r['status'])} & {tex_esc(short_note)} \\\\"
+            f"{tex_esc(r['name'])} & {tex_esc(r['batch'])} & {disp} & {t3_concise[k]} \\\\"
         )
 
-tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v1.6)
+tables_tex = r"""% Auto-generated from paper1_master_grg_catalog.json (v1.6.1-rev3)
 \begin{table*}
 \centering
-\caption{Table 1: Candidate giant radio galaxy and quasar systems with spectroscopic host redshifts ($z_{\rm spec}$; $N = 28$). Zero hosts coincide within $120''$ with the 17,925-row compilation from nine VizieR GRG/GRQ catalogs. Physical lobe--host association and literature completeness remain subject to follow-up (\textsc{SIMBAD} outage and incomplete \textsc{arXiv} JSON logs noted).}
+\caption{Candidate giant radio galaxy and quasar systems with spectroscopic host redshifts ($z_{\rm spec}$; $N = 28$). Zero hosts coincide within $120''$ with the 17,925-row compilation from nine VizieR GRG/GRQ catalogs. Seven \textsc{arXiv} retry queries lacked the exact short-name coordinate substring and require alias re-verification; live \textsc{SIMBAD} checks, exact-coordinate \textsc{NED} re-query, and automated full-text literature audits remain open. For \texttt{B4\_1 J021240-0839}, I provisionally adopt the visually inspected DR16Q redshift $z=0.880$ \citep{Lyke2020} without assigning the DR16 pipeline uncertainty (see text).}
 \label{tab:t1_zspec}
-\small
-\begin{tabular}{r l l r c c l}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{r l l r c c >{\RaggedRight\arraybackslash}X}
 \hline
 \# & Name & Batch & $z_{\rm spec}$ & $D_{\rm proj}$ (Mpc) & Islands & Survey / Tile \\
 \hline
 """ + "\n".join(t1_rows) + r"""
 \hline
-\end{tabular}
+\end{tabularx}
 \end{table*}
 
 \begin{table*}
 \centering
-\caption{Table 2: Candidate giant radio systems with photometric or estimated redshifts ($z_{\rm phot}$; $N = 16$). Zero hosts coincide within $120''$ with the nine VizieR GRG/GRQ datasets searched. Projected linear sizes $D_{\rm proj}$ depend on $z_{\rm phot}$ and are therefore segregated from Table~\ref{tab:t1_zspec}. The 12 entries without $\pm\sigma_z$ come from \textsc{Milliquas~v8} photometric estimates (\texttt{MQ\_PHOT:R/RX/qR}), which do not report individual redshift uncertainties.}
+\caption{Candidate giant radio systems with photometric or estimated redshifts ($z_{\rm phot}$; $N = 16$). Zero hosts coincide within $120''$ with the nine VizieR GRG/GRQ datasets searched. Projected linear sizes $D_{\rm proj}$ depend on $z_{\rm phot}$ and are therefore segregated from Table~\ref{tab:t1_zspec}. The 12 entries without $\pm\sigma_z$ come from \textsc{Milliquas~v8} photometric estimates (\texttt{MQ\_PHOT:R/RX/qR}), which do not report individual redshift uncertainties. \texttt{J034021.6-311352} coincides ($2.09''$) with the unredshifted X-shaped candidate [BPM2022]~J0340$-$3113 \citep{Bhukta2022}.}
 \label{tab:t2_zphot}
-\small
-\begin{tabular}{r l l r c c l}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\textwidth}{r l l r >{\RaggedRight\arraybackslash}p{4.6cm} c >{\RaggedRight\arraybackslash}X}
 \hline
 \# & Name & Batch & $z_{\rm phot}$ & $D_{\rm proj}$ (Mpc) & Islands & Survey / Tile \\
 \hline
 """ + "\n".join(t2_rows) + r"""
 \hline
-\end{tabular}
+\end{tabularx}
 \end{table*}
 
 \begin{table*}
 \centering
-\caption{Table 3: Re-detected prior GRG (excluded from new candidate count) and key interloper rejections/downgrades identified during multi-wavelength vetting. The full 53-entry processing ledger (25 rejections, 20 holds, 5 downgrades, 3 NaN retries) is packaged for Zenodo release v1.6.}
+\caption{Re-detected prior GRG (excluded from new candidate count) and key interloper rejections/downgrades identified during multi-wavelength vetting. \texttt{HOLD\_INT} denotes \texttt{CANDIDATE\_HOLD\_INTERLOPER}. The full 53-entry processing ledger (25 rejections, 20 holds, 5 downgrades, 3 NaN retries) is included in the local v1.6.1-rev3 Zenodo candidate package.}
 \label{tab:t3_interlopers}
-\small
-\begin{tabular}{l l l p{8.5cm}}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{l l l >{\RaggedRight\arraybackslash}X}
 \hline
 Name & Batch & Disposition & Summary of Evidence \\
 \hline
 """ + "\n".join(t3_rows) + r"""
 \hline
-\end{tabular}
+\end{tabularx}
 \end{table*}
 """
 with open(os.path.join(OUT_DIR, "tables_generated.tex"), "w", encoding="utf-8", newline="\n") as f:
@@ -136,12 +152,14 @@ main_tex = r"""\documentclass[10pt,a4paper,twocolumn]{article}
 \usepackage{natbib}
 \usepackage{hyperref}
 \usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{ragged2e}
 \usepackage{url}
 
 \title{A Southern-Sky Catalog of 44 Candidate Giant Radio Galaxy and Quasar Systems from Public ASKAP Archival Data}
 \author{Tan Hung Nguyen\thanks{ORCID: \url{https://orcid.org/0009-0005-7802-7881}. Email: \texttt{seseiu25010@student.hcmiu.edu.vn} (institutional); \texttt{nicknguyen123462@gmail.com} (permanent).}\\[4pt]
-\small Department of Physics, International University, Vietnam National University Ho Chi Minh City, Ho Chi Minh City, Vietnam}
-\date{Draft v1.6 --- Prepared for \textit{Publications of the Astronomical Society of Australia (PASA)}}
+\small Department of Physics, International University, Vietnam National University Ho Chi Minh City, Vietnam}
+\date{Draft v1.6.1-rev3 --- Prepared for \textit{Publications of the Astronomical Society of Australia (PASA)}}
 
 \begin{document}
 \maketitle
@@ -171,7 +189,7 @@ To verify that automated candidate-pair selection captures genuine physical radi
 Each candidate underwent four verification gates prior to admission:
 \begin{enumerate}
     \item \textbf{VizieR GRG/GRQ Cross-Match:} Positional matching ($r \le 120''$) against 17,925 entries compiled from nine public VizieR GRG/GRQ catalogs. All 44 catalog systems return zero matches; one re-detected published giant \citep[\texttt{B4\_7 J034208$-$0435};][]{VillarrealHernandez2018} is explicitly excluded (Table~\ref{tab:t3_interlopers}).
-    \item \textbf{Literature Checks (\textsc{SciX}/NASA ADS \& \textsc{arXiv}):} Saved \textsc{arXiv} API JSON logs cover all 44/44 catalog systems with zero relevant matches (including \texttt{B3\_14} cleared in retry logs, \texttt{B4\_2} with one unrelated coronagraph hit cleared, and all 15 previously throttled/unlogged systems retried at HTTP~200 on 2026-12-21 in \texttt{casda\_p5\_arxiv15\_retry.json}). These exact coordinate-string searches cannot detect sources listed solely inside external VizieR/FITS/PDF supplements or with shifted centroid labels. Manual \textsc{SciX}/NASA ADS checks were performed for candidate vetting, while independent automated full-text ADS audits and \textsc{SIMBAD} checks remain open; negative API hits do not prove absolute novelty.
+    \item \textbf{Literature Checks (\textsc{SciX}/NASA ADS \& \textsc{arXiv}):} Saved \textsc{arXiv} API JSON logs return HTTP~200 for all 44/44 catalog systems (including 15 retried on 2026-12-21 in \texttt{casda\_p5\_arxiv15\_retry.json}), with zero relevant coordinate-string hits. However, post-hoc audit found that 7 of the 15 retry queries (\texttt{\#1}, \texttt{\#31}, \texttt{\#12}, \texttt{\#7}, \texttt{\#3}, \texttt{\#29}, \texttt{\#13}) lacked the exact \texttt{hhmmss-ddmm} short-name substring (truncated rather than rounded coordinates) and therefore require alias re-verification before novelty screening can be considered closed. Coordinate-string queries cannot detect sources listed solely inside external VizieR/FITS/PDF supplements or with shifted centroid labels; manual \textsc{SciX}/NASA ADS checks were performed for candidate vetting, while automated full-text ADS audits and live \textsc{SIMBAD} checks remain open.
     \item \textbf{Multi-Wavelength Anti-Interloper Gate:} Candidate lobe peaks were inspected using matched \textsc{LS-DR10} + \textsc{unWISE-neo7} + \textsc{VLASS} cutouts together with \textsc{Milliquas~v8}, \textsc{SDSS DR16Q}, and \textsc{Gaia DR3} queries. Optical-only blank sky proved insufficient: mid-IR sources in \textsc{unWISE-neo7} and independent AllWISE cross-matches caught several projected radio-loud AGN near candidate lobe peaks (Table~\ref{tab:t3_interlopers}).
     \item \textbf{Conservative Processing Ledger:} All 53 processing records (25 rejections, 20 holds, 5 downgrades, and 3 all-NaN tile retries; not 53 independent extra systems) are retained in the accompanying ledger for transparency.
 \end{enumerate}
@@ -179,7 +197,7 @@ Each candidate underwent four verification gates prior to admission:
 \section{Catalog Results}
 Figures~\ref{fig:sky} and~\ref{fig:dz} summarize the sky distribution and projected linear size versus redshift ($D_{\rm proj}$--$z$) plane of the 44 candidate systems. The sample concentrates around the high-latitude southern sky ($b < -20^\circ$) near the SGP, minimizing Galactic foreground confusion.
 
-Table~\ref{tab:t1_zspec} lists the 28 candidate systems with spectroscopic host redshifts ($z_{\rm spec} \approx 0.21$--$1.92$, $D_{\rm proj} \approx 0.84$--$2.63$\,Mpc), including the corrected redshift of \texttt{J234258.7$-$292203} ($z_{\rm spec} = 0.8157$ from 2QZ \texttt{QUALBEST=11}; correcting a prior transcription typo of $0.964$ while preserving $D_{\rm proj} = 1.262$--$1.308$\,Mpc). Table~\ref{tab:t2_zphot} lists the 16 photometric-redshift candidates ($z_{\rm phot} \approx 0.2$--$2.3$, $D_{\rm proj} \approx 0.87$--$2.61$\,Mpc). Prominent examples of projected-source false positives excluded by the anti-interloper gate include \texttt{B7A\_05 J010410$-$0215}, where the putative second lobe is strongly consistent with PKS~0101$-$025 (SDSS~J010417.17$-$021538.5), an independent $z_{\rm spec} = 2.03184$ radio-loud quasar ($470.9\sigma$ VLASS $14''$ double), and five former Table~1 sources (\texttt{\#11}, \texttt{\#23}, \texttt{N8}, \texttt{M14}, \texttt{B5C\_11}) conservatively downgraded pending higher-resolution VLASS or spectroscopic follow-up.
+Table~\ref{tab:t1_zspec} lists the 28 candidate systems with spectroscopic host redshifts ($z_{\rm spec} \approx 0.21$--$1.92$, $D_{\rm proj} = 0.746$--$2.632$\,Mpc), including the corrected redshift of \texttt{J234258.7$-$292203} ($z_{\rm spec} = 0.8157$ from 2QZ \texttt{QUALBEST=11}; correcting a prior transcription typo of $0.964$ while preserving $D_{\rm proj} = 1.262$--$1.308$\,Mpc). Table~\ref{tab:t2_zphot} lists the 16 photometric-redshift candidates ($z_{\rm phot} \approx 0.2$--$2.3$, $D_{\rm proj} \approx 0.87$--$2.61$\,Mpc). Notably, \texttt{J034021.6$-$311352} lies $2.09''$ from the X-shaped radio candidate [BPM2022]~J0340$-$3113 \citep[][Table~1, row~10a]{Bhukta2022}, which reported angular dimensions ($188.2''/126.5''$) without a redshift or physical size; I retain it in Table~\ref{tab:t2_zphot} pending spectroscopic confirmation. Prominent examples of projected-source false positives excluded by the anti-interloper gate include \texttt{B7A\_05 J010410$-$0215}, where the putative second lobe is strongly consistent with PKS~0101$-$025 (SDSS~J010417.17$-$021538.5), an independent $z_{\rm spec} = 2.03184$ radio-loud quasar ($470.9\sigma$ VLASS $14''$ double), and five former Table~1 sources (\texttt{\#11}, \texttt{\#23}, \texttt{N8}, \texttt{M14}, \texttt{B5C\_11}) conservatively downgraded pending higher-resolution VLASS or spectroscopic follow-up.
 
 \begin{figure}
     \centering
@@ -204,14 +222,17 @@ Table~\ref{tab:t1_zspec} lists the 28 candidate systems with spectroscopic host 
 
 \section{Limitations and Open Checks}
 \begin{itemize}
-    \item \textbf{External service outage:} All four official \textsc{SIMBAD} TAP mirrors returned service errors on 2026-12-21 (CDS Strasbourg primary offline / HTTP~404 following a cybersecurity incident; CfA and IDIA TAP timed out; logged in \texttt{casda\_p5\_simbad\_tap\_44.json}). As an independent cross-check, a live \textsc{NED} TAP $120''$ cone search (\texttt{TOP~50}) succeeded for all 44/44 systems (\texttt{casda\_p5\_ned\_tap\_44.json}): zero spectroscopic redshift discrepancies ($|z_{\rm NED}-z_{\rm cat}|>0.02$), zero PKS/3C/4C/MRC/GRG named hits, and two PMN radio-catalog entries (\texttt{PMN~J0344$-$0154} at $65.1''$ near \texttt{\#31}; \texttt{PMN~J2135$-$1822} at $38.7''$ near \texttt{B7A\_13}) and will be re-queried prior to final journal submission.
-    \item \textbf{Wide-cutout verification and masks:} The four previously edge-clipped fields (\texttt{M11}, \texttt{M1} [FLASH+RACS-mid], \texttt{B4\_2}, \texttt{B4\_3}) were re-extracted as centered $12'\times12'$--$14'\times14'$ CASDA cutouts (v1.2); all five cutouts are now edge-free (\texttt{edge3}=\texttt{edge5}=\texttt{False}), with corridor $D_{\rm proj}$ changing by $\le 0.004$\,Mpc and uncapped $8$-connected anchored $3\sigma$ extents ($291.2''$--$430.1''$) logged in \texttt{edge4\_wide\_remeasure.json} (background RMS dropped $6$--$13\%$). Fields \texttt{\#3} and \texttt{\#18} still exhibit mask-sensitive LAS values.
-    \item \textbf{Proximity to $0.7$\,Mpc and source-specific caveats:} In Table~\ref{tab:t1_zspec}, \texttt{B3\_11} ($0.746$--$1.130$\,Mpc; inner 1i structure only) lies only $0.046$\,Mpc above $0.7$\,Mpc at $5\sigma$; \texttt{J000416.7$-$290235} ($0.841$--$0.944$\,Mpc), \texttt{J034021.6$-$311352} ($0.885$--$0.907$\,Mpc), and \texttt{J003132.1$-$201021} ($0.867$--$1.092$\,Mpc) also lie below $0.90$\,Mpc at their lower bounds. Additional caveats preserved in the catalog include \texttt{M1} (FLASH \texttt{UNCERTAIN} flag; RACS-mid SB72567 independently shows 1i), \texttt{M11} (faint warm galaxies near the inner north knot), \texttt{\#13} (soft galaxy at $r \approx 3.6''$ inside L1; flagged P2 lies $4.71''$ from SDSS QSO $z=2.54731$, detached at $5\sigma$), and \texttt{\#18} (flagged P1 lies $1.45''$ from QSO $z=0.60587$ on a separate island $>80''$ from the main region).
+    \item \textbf{External services and \textsc{NED} query audit:} Four tested \textsc{SIMBAD} TAP endpoints returned service errors on 2026-12-21 (CDS Strasbourg primary offline / HTTP~404 following a cybersecurity incident; CfA and IDIA TAP timed out; logged in \texttt{casda\_p5\_simbad\_tap\_44.json}). In the archived \textsc{NED} TAP $120''$ cone query (\texttt{casda\_p5\_ned\_tap\_44.json}, \texttt{TOP~50}), post-hoc auditing revealed that query centers were derived from rounded source names: 28/44 centers are offset by $>15''$ and 18/44 by $>30''$ (maximum $59.52''$) relative to the input catalog coordinates, and 38/44 queries hit the \texttt{TOP~50} limit. Only 6/44 \texttt{nearest\_host\_15arcsec} entries carry a redshift (all with $|\Delta z| < 0.00024$). Accordingly, population-level \textsc{NED} claims are withheld pending an exact-coordinate, complete re-query prior to submission.
+    \item \textbf{Wide-cutout verification and masks:} The four previously edge-clipped fields (\texttt{M11}, \texttt{M1} [FLASH+RACS-mid], \texttt{B4\_2}, \texttt{B4\_3}) were re-extracted as centered $12'\times12'$--$14'\times14'$ CASDA cutouts (v1.2); all five cutouts are now edge-free (\texttt{edge3}=\texttt{edge5}=\texttt{False}), with background RMS dropping $2.76$--$13.23\%$ across the five cutouts and uncapped $8$-connected anchored $3\sigma$ extents ($291.2''$--$430.1''$) logged in \texttt{edge4\_wide\_remeasure.json}. Core S/N and minimum S/N for \texttt{M11}, \texttt{M1} (FLASH), and \texttt{B4\_2} were re-measured directly on the new wide FITS cutouts in v1.6.1-rev3. For \texttt{B4\_3}, the stored corridor extents ($1.612$--$1.615$\,Mpc) correspond to Milliquas $z=0.500$, whereas Duncan~(2022) $z_{\rm phot}=0.508$ yields $1.625$--$1.629$\,Mpc for the same LAS ($256.23''$--$256.74''$). Fields \texttt{\#3}, \texttt{\#18}, and \texttt{B3\_11} still exhibit mask-sensitive LAS values.
+    \item \textbf{Proximity to $0.7$\,Mpc and source-specific caveats:} In Table~\ref{tab:t1_zspec}, \texttt{B3\_11} ($0.746$--$1.130$\,Mpc; inner 1i structure only) lies only $0.046$\,Mpc above $0.7$\,Mpc at $5\sigma$; \texttt{J000416.7$-$290235} ($0.841$--$0.944$\,Mpc) and \texttt{J003132.1$-$201021} ($0.867$--$1.092$\,Mpc; Table~\ref{tab:t2_zphot}), as well as \texttt{J034021.6$-$311352} ($0.885$--$0.907$\,Mpc; Table~\ref{tab:t2_zphot}), also lie below $0.90$\,Mpc at their lower bounds. Additional caveats preserved in the catalog include \texttt{M1} (FLASH \texttt{UNCERTAIN} flag, 1i at both $3\sigma$ and $5\sigma$; RACS-mid SB72567 independently yields 2i at $3\sigma$ and 3i at $5\sigma$), \texttt{M11} (faint warm galaxies near the inner north knot), \texttt{M12} (flag set to \texttt{RECHECK\_P1}: radio peak P1 lies $10.03''$ from \texttt{mine2} L1 and overlaps a compact orange optical source and diffuse unWISE-neo7 blob on \texttt{t1\_unwise\_sheet3.png}; P2 is clean), \texttt{\#13} (soft galaxy at $r \approx 3.6''$ inside L1; flagged P2 lies $4.71''$ from SDSS QSO $z=2.54731$, detached at $5\sigma$), and \texttt{\#18} (flagged P1 lies $1.45''$ from QSO $z=0.60587$ on a separate island $>80''$ from the main region).
     \item \textbf{Photometric redshifts:} Linear sizes for Table~\ref{tab:t2_zphot} remain provisional pending spectroscopic confirmation. Twelve of the 16 entries (\texttt{B4\_4}, \texttt{B4\_6R}, and all ten \texttt{B7A\_*} sources) rely on \textsc{Milliquas~v8} photometric estimates (\texttt{MQ\_PHOT:R/RX/qR}), which do not report individual $\pm\sigma_z$ uncertainties; their classification relative to the $0.7$\,Mpc threshold therefore carries unquantified redshift uncertainty.
 \end{itemize}
 
+\paragraph{B4\_1: Redshift discrepancy.}
+The proposed host of B4\_1, SDSS J021240.60$-$083911.2, has discrepant spectroscopic redshift estimates across SDSS data releases. I provisionally adopt the visually inspected DR16Q redshift of $z=0.880$ \citep{Lyke2020}, consistent with the DR16 pipeline estimate of $z=0.88570$, which carries a \texttt{ZWARNING=4} flag. The GALEX near-ultraviolet photometry and SDSS optical colours favour the lower-redshift interpretation, subject to uncertainties associated with foreground contamination and intergalactic absorption. The measured angular extent of $126.0''$--$130.2''$ corresponds to a projected linear size of $1.003$--$1.036$\,Mpc at the adopted redshift. Even under the alternative DR12Q redshift of $z=3.316317$, the inferred projected size remains $0.962$--$0.994$\,Mpc, exceeding the adopted giant radio source threshold in both cases, conditional on the proposed host and radio-component association. Independent reinspection of the original one-dimensional spectrum remains desirable.
+
 \section*{Data Availability}
-The machine-readable CSV tables (Tables~1--3, full 53-entry processing ledger, JSON master catalog, wide-cutout re-measurement JSON, and LF-normalized SHA-256 checksums) are packaged for Zenodo release v1.6 (DOI to be minted upon deposit) and staged at \url{https://github.com/Tanhungccc/GRG-GRQ-Catalog}. Native radio cutouts are publicly accessible through CASDA.
+The machine-readable catalog, supporting audit records, and reproducibility materials have been prepared for archival deposition on Zenodo (v1.6.1-rev3 local candidate). A persistent DOI will be provided upon release. Native radio cutouts are publicly accessible through CASDA.
 
 \section*{Acknowledgments}
 This scientific work uses data obtained from Inyarrimanha Ilgari Bundara, the CSIRO Murchison Radio-astronomy Observatory. I acknowledge the Wajarri Yamaji People as the Traditional Owners and native title holders of the Observatory site. CSIRO's ASKAP radio telescope is part of the Australia Telescope National Facility (\url{https://ror.org/05qajvd42}). Operation of ASKAP is funded by the Australian Government with support from the National Collaborative Research Infrastructure Strategy. ASKAP uses the resources of the Pawsey Supercomputing Research Centre. Establishment of ASKAP, Inyarrimanha Ilgari Bundara, the CSIRO Murchison Radio-astronomy Observatory and the Pawsey Supercomputing Research Centre are initiatives of the Australian Government, with support from the Government of Western Australia and the Science and Industry Endowment Fund.
@@ -330,9 +351,19 @@ refs_bib = r"""@article{Planck2020,
   doi = {10.1093/mnras/stac447}
 }
 
+@article{Lyke2020,
+  author = {Lyke, Brad W. and Higley, Alexandra N. and McLane, J. N. and Schurhammer, Danielle P. and Myers, Adam D. and others},
+  title = {The Sloan Digital Sky Survey Quasar Catalog: Sixteenth Data Release},
+  journal = {The Astrophysical Journal Supplement Series},
+  year = {2020},
+  volume = {250},
+  pages = {8},
+  doi = {10.3847/1538-4365/aba623}
+}
+
 @article{VillarrealHernandez2018,
   author = {Villarreal Hern{\'a}ndez, A. C. and Andernach, H.},
-  title = {A search for very large radio galaxies in the southern sky},
+  title = {A Search for Extended Radio Sources in 1.3 sr of the VLA Sky Survey (VLASS)},
   journal = {arXiv e-prints},
   year = {2018},
   pages = {arXiv:1808.07178},
@@ -353,6 +384,6 @@ with zipfile.ZipFile(out_zip, "w", compression=zipfile.ZIP_DEFLATED) as zf:
             rel = os.path.relpath(fp, OUT_DIR)
             zf.write(fp, arcname=rel)
 
-print(f"Built PASA Paper #1 v1.6 package: {OUT_DIR}")
+print(f"Built PASA Paper #1 v1.6.1-rev3 package: {OUT_DIR}")
 print(f"  Table 1 rows: {len(t1)} | Table 2 rows: {len(t2)} | Table 3 rows: {len(t3_rows)}")
 print(f"  Overleaf zip: {out_zip} ({os.path.getsize(out_zip):,} bytes)")

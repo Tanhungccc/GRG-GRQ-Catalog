@@ -1,0 +1,151 @@
+{
+  "papers": [
+    {
+      "arxiv_id": "2006.07219",
+      "files": [
+        {
+          "file": "X2.tex",
+          "bytes": 79249,
+          "raw_coords": 208
+        }
+      ],
+      "coord_counts_by_type": {
+        "HMS": 59,
+        "JNAME": 149
+      },
+      "dec_range": [
+        -52.642,
+        80.925
+      ],
+      "hits_le120": [
+        {
+          "target": "J034021.6-311352",
+          "sep_arcsec": 2.09,
+          "kind": "HMS",
+          "paper_ra": 55.09042,
+          "paper_dec": -31.23,
+          "ctx": "    &FR-II \\\\ %??   10^{a}  &J0340-3113&03 40 21.7  &-31 13 48 &2MASS  &0.71 &0.09 &0.91    "
+        }
+      ],
+      "hits_120_600": []
+    },
+    {
+      "arxiv_id": "2504.07314",
+      "files": [
+        {
+          "file": "grgs-n253field.bbl",
+          "bytes": 58062,
+          "raw_coords": 0
+        },
+        {
+          "file": "grgs-n253field.tex",
+          "bytes": 112048,
+          "raw_coords": 792
+        }
+      ],
+      "coord_counts_by_type": {
+        "HMS": 2,
+        "JNAME": 790
+      },
+      "dec_range": [
+        -81.008,
+        -5.092
+      ],
+      "hits_le120": [],
+      "hits_120_600": []
+    },
+    {
+      "arxiv_id": "2508.00585",
+      "files": [
+        {
+          "file": "GRS.bbl",
+          "bytes": 13135,
+          "raw_coords": 0
+        },
+        {
+          "file": "GRS.bib",
+          "bytes": 160185,
+          "raw_coords": 1
+        },
+        {
+          "file": "GRS.tex",
+          "bytes": 39028,
+          "raw_coords": 27
+        },
+        {
+          "file": "sao_cmd_author.tex",
+          "bytes": 10529,
+          "raw_coords": 0
+        }
+      ],
+      "coord_counts_by_type": {
+        "JNAME": 28
+      },
+      "dec_range": [
+        -39.608,
+        62.409
+      ],
+      "hits_le120": [],
+      "hits_120_600": []
+    },
+    {
+      "arxiv_id": "2611.13185",
+      "files": [
+        {
+          "file": "grg_arxiv.tex",
+          "bytes": 99136,
+          "raw_coords": 2
+        },
+        {
+          "file": "references.bib",
+          "bytes": 83395,
+          "raw_coords": 1
+        },
+        {
+          "file": "table1_grg_properties.tex",
+          "bytes": 372025,
+          "raw_coords": 2441
+        },
+        {
+          "file": "table2_cluster_properties.tex",
+          "bytes": 24625,
+          "raw_coords": 382
+        }
+      ],
+      "coord_counts_by_type": {
+        "JNAME": 2718,
+        "DEC_TBL": 108
+      },
+      "dec_range": [
+        -5.758,
+        83.989
+      ],
+      "hits_le120": [],
+      "hits_120_600": []
+    },
+    {
+      "arxiv_id": "2612.18340",
+      "files": [
+        {
+          "file": "main.tex",
+          "bytes": 88926,
+          "raw_coords": 60
+        },
+        {
+          "file": "references.bib",
+          "bytes": 80561,
+          "raw_coords": 1
+        }
+      ],
+      "coord_counts_by_type": {
+        "JNAME": 61
+      },
+      "dec_range": [
+        -60.925,
+        32.292
+      ],
+      "hits_le120": [],
+      "hits_120_600": []
+    }
+  ]
+}

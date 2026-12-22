@@ -1,0 +1,70 @@
+{
+  "per_catalog": {
+    "Andernach2021_RACS": {
+      "total_cat": 181,
+      "in_emu_fp_60as": 35,
+      "in_fp_with_zcat3as": 0,
+      "recovered_total": 0,
+      "recovered_of_zcat": 0,
+      "stages": {
+        "no_eligible_core": 35
+      }
+    },
+    "Kuzmicz2018_GRG": {
+      "total_cat": 349,
+      "in_emu_fp_60as": 16,
+      "in_fp_with_zcat3as": 12,
+      "recovered_total": 4,
+      "recovered_of_zcat": 4,
+      "stages": {
+        "lt2_lobes": 2,
+        "no_eligible_core": 9,
+        "no_pair_geometry": 1,
+        "RECOVERED": 4
+      }
+    },
+    "Kuzmicz2021_GRQ": {
+      "total_cat": 541,
+      "in_emu_fp_60as": 20,
+      "in_fp_with_zcat3as": 16,
+      "recovered_total": 5,
+      "recovered_of_zcat": 5,
+      "stages": {
+        "RECOVERED": 5,
+        "no_eligible_core": 14,
+        "no_pair_geometry": 1
+      }
+    },
+    "Andernach2025_3Mpc": {
+      "total_cat": 142,
+      "in_emu_fp_60as": 3,
+      "in_fp_with_zcat3as": 0,
+      "recovered_total": 0,
+      "recovered_of_zcat": 0,
+      "stages": {
+        "no_eligible_core": 3
+      }
+    }
+  },
+  "unique_in_emu_fp_60as": 74,
+  "unique_las_60_480": 62,
+  "recovered_las_60_480": 9,
+  "unique_las_60_480_with_zcat3as": 20,
+  "recovered_las_60_480_with_zcat3as": 9,
+  "stage_breakdown_las_60_480": {
+    "no_eligible_core": 51,
+    "no_pair_geometry": 2,
+    "RECOVERED": 9
+  },
+  "core_failure_reasons_las_60_480": {
+    "no_zcat_3as": 23,
+    "outside_10as": 17,
+    "core_>5as": 5,
+    "fi/fp=2.49>1.8,no_zcat_3as": 1,
+    "rms=0.161>0.15,no_zcat_3as": 1,
+    "rms=0.158>0.15": 1,
+    "rms=0.165>0.15": 1,
+    "fi/fp=2.00>1.8,no_zcat_3as": 1,
+    "fi/fp=2.13>1.8,no_zcat_3as": 1
+  }
+}

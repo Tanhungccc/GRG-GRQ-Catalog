@@ -1,0 +1,202 @@
+{
+  "seed": 20261222,
+  "real_counts": {
+    "60-120": 93,
+    "120-180": 60,
+    "180-300": 343,
+    "300-480": 804
+  },
+  "real_n_cores": 23049,
+  "real_n_groups_ge2_lobes": 10979,
+  "real_mean_lobes_per_core": 1.7549,
+  "rings": {
+    "5-10": {
+      "ring_arcmin": [
+        5.0,
+        10.0
+      ],
+      "n_mc": 50,
+      "mean_unshifted_excluded": 4.64,
+      "max_unshifted_excluded": 11,
+      "mean_n_groups": 10642.92,
+      "mean_lobes_per_core": 1.693172761485875,
+      "bins": {
+        "60-120": {
+          "real": 93,
+          "null_mean": 13.44,
+          "null_std": 2.76,
+          "ratio": 6.92,
+          "p_emp_one_sided": 0.01961,
+          "z_score": 28.86
+        },
+        "120-180": {
+          "real": 60,
+          "null_mean": 42.56,
+          "null_std": 5.9,
+          "ratio": 1.41,
+          "p_emp_one_sided": 0.01961,
+          "z_score": 2.96
+        },
+        "180-300": {
+          "real": 343,
+          "null_mean": 315.46,
+          "null_std": 14.01,
+          "ratio": 1.087,
+          "p_emp_one_sided": 0.03922,
+          "z_score": 1.97
+        },
+        "300-480": {
+          "real": 804,
+          "null_mean": 765.56,
+          "null_std": 27.18,
+          "ratio": 1.05,
+          "p_emp_one_sided": 0.11765,
+          "z_score": 1.41
+        }
+      }
+    },
+    "10-20": {
+      "ring_arcmin": [
+        10.0,
+        20.0
+      ],
+      "n_mc": 50,
+      "mean_unshifted_excluded": 12.5,
+      "max_unshifted_excluded": 21,
+      "mean_n_groups": 10611.14,
+      "mean_lobes_per_core": 1.6881209792834702,
+      "bins": {
+        "60-120": {
+          "real": 93,
+          "null_mean": 13.9,
+          "null_std": 3.58,
+          "ratio": 6.691,
+          "p_emp_one_sided": 0.01961,
+          "z_score": 22.12
+        },
+        "120-180": {
+          "real": 60,
+          "null_mean": 40.64,
+          "null_std": 6.12,
+          "ratio": 1.476,
+          "p_emp_one_sided": 0.01961,
+          "z_score": 3.16
+        },
+        "180-300": {
+          "real": 343,
+          "null_mean": 313.98,
+          "null_std": 17.87,
+          "ratio": 1.092,
+          "p_emp_one_sided": 0.07843,
+          "z_score": 1.62
+        },
+        "300-480": {
+          "real": 804,
+          "null_mean": 761.88,
+          "null_std": 29.34,
+          "ratio": 1.055,
+          "p_emp_one_sided": 0.13725,
+          "z_score": 1.44
+        }
+      }
+    },
+    "20-30": {
+      "ring_arcmin": [
+        20.0,
+        30.0
+      ],
+      "n_mc": 50,
+      "mean_unshifted_excluded": 25.1,
+      "max_unshifted_excluded": 36,
+      "mean_n_groups": 10528.52,
+      "mean_lobes_per_core": 1.6764818563129458,
+      "bins": {
+        "60-120": {
+          "real": 93,
+          "null_mean": 13.14,
+          "null_std": 4.11,
+          "ratio": 7.078,
+          "p_emp_one_sided": 0.01961,
+          "z_score": 19.43
+        },
+        "120-180": {
+          "real": 60,
+          "null_mean": 41.56,
+          "null_std": 6.2,
+          "ratio": 1.444,
+          "p_emp_one_sided": 0.01961,
+          "z_score": 2.97
+        },
+        "180-300": {
+          "real": 343,
+          "null_mean": 304.78,
+          "null_std": 13.77,
+          "ratio": 1.125,
+          "p_emp_one_sided": 0.01961,
+          "z_score": 2.78
+        },
+        "300-480": {
+          "real": 804,
+          "null_mean": 749.72,
+          "null_std": 28.9,
+          "ratio": 1.072,
+          "p_emp_one_sided": 0.03922,
+          "z_score": 1.88
+        }
+      }
+    }
+  },
+  "leave_one_sbid_out_and_bootstrap_60_120": {
+    "n_sbids": 79,
+    "n_sbids_with_ge1_real_60_120": 39,
+    "max_real_60_120_in_single_sbid": 6,
+    "min_leave_one_out_ratio": 6.471,
+    "min_leave_one_out_sbid": 62559,
+    "max_leave_one_out_ratio": 6.828,
+    "top5_contributing_sbids": [
+      [
+        64929,
+        6,
+        0.54,
+        6.512
+      ],
+      [
+        85722,
+        6,
+        0.48,
+        6.483
+      ],
+      [
+        59253,
+        5,
+        0.42,
+        6.528
+      ],
+      [
+        62559,
+        5,
+        0.3,
+        6.471
+      ],
+      [
+        62507,
+        4,
+        0.48,
+        6.632
+      ]
+    ],
+    "bootstrap_n": 2000,
+    "bootstrap_ratio_median": 6.695,
+    "bootstrap_ratio_ci95": [
+      5.391,
+      8.075
+    ],
+    "bootstrap_diff_median": 78.7,
+    "bootstrap_diff_ci95": [
+      55.08,
+      105.18
+    ],
+    "bootstrap_p_ratio_le_1": 0.0
+  },
+  "runtime_sec": 89.8
+}

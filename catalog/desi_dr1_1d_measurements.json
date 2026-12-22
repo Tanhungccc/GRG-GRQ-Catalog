@@ -1,0 +1,125 @@
+{
+  "B4_1": {
+    "targetid": 39627574581659219,
+    "healpix": 17666,
+    "survey": "main",
+    "program": "dark",
+    "z": 0.886562,
+    "zerr": 0.000126,
+    "zwarn": 0,
+    "deltachi2": 754.66,
+    "spectype": "QSO",
+    "subtype": "LOZ",
+    "sep_radio_arcsec": 1.136,
+    "median_flux_3800_5100": 0.972,
+    "lines": {
+      "MgII": {
+        "lobs_A": 5280.0,
+        "int_snr": 31.77,
+        "peak_snr": 9.58,
+        "peak_A": 5284.0
+      },
+      "[OII]": {
+        "lobs_A": 7031.4,
+        "int_snr": 0.9,
+        "peak_snr": 3.67,
+        "peak_A": 7028.0
+      },
+      "H\u03b2": {
+        "lobs_A": 9171.2,
+        "int_snr": 1.86,
+        "peak_snr": 3.32,
+        "peak_A": 9160.0
+      },
+      "[OIII]": {
+        "lobs_A": 9445.7,
+        "int_snr": 9.94,
+        "peak_snr": 9.63,
+        "peak_A": 9448.0
+      }
+    },
+    "source_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/176/17666/coadd-main-dark-17666.fits",
+    "coadd_size_bytes": 197956800,
+    "compact_note": "Raw coadd FITS deleted after measurement to keep D:\\tmp clean; re-fetchable from source_url."
+  },
+  "B7A_01": {
+    "targetid": 39627742081194976,
+    "healpix": 18678,
+    "survey": "main",
+    "program": "dark",
+    "z": 1.720203,
+    "zerr": 0.00039,
+    "zwarn": 0,
+    "deltachi2": 8361.38,
+    "spectype": "QSO",
+    "subtype": "HIZ",
+    "sep_radio_arcsec": 0.217,
+    "median_flux_3800_5100": 11.214,
+    "lines": {
+      "SiIV": {
+        "lobs_A": 3799.5,
+        "int_snr": 7.69,
+        "peak_snr": 3.32,
+        "peak_A": 3820.0
+      },
+      "CIV": {
+        "lobs_A": 4213.8,
+        "int_snr": 45.72,
+        "peak_snr": 14.32,
+        "peak_A": 4216.0
+      },
+      "CIII]": {
+        "lobs_A": 5192.1,
+        "int_snr": 24.16,
+        "peak_snr": 8.69,
+        "peak_A": 5164.0
+      },
+      "MgII": {
+        "lobs_A": 7613.2,
+        "int_snr": 24.65,
+        "peak_snr": 9.22,
+        "peak_A": 7580.0
+      }
+    },
+    "source_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/186/18678/coadd-main-dark-18678.fits",
+    "coadd_size_bytes": 321966720,
+    "compact_note": "Raw coadd FITS deleted after measurement to keep D:\\tmp clean; re-fetchable from source_url."
+  },
+  "B7A_07": {
+    "targetid": 39627658308359094,
+    "healpix": 17640,
+    "survey": "main",
+    "program": "dark",
+    "z": 1.057754,
+    "zerr": 0.000599,
+    "zwarn": 4,
+    "deltachi2": 8.47,
+    "spectype": "QSO",
+    "subtype": "LOZ",
+    "sep_radio_arcsec": 0.367,
+    "median_flux_3800_5100": 0.742,
+    "lines": {
+      "CIII]": {
+        "lobs_A": 3927.7,
+        "int_snr": 2.04,
+        "peak_snr": 2.39,
+        "peak_A": 3944.0
+      },
+      "MgII": {
+        "lobs_A": 5759.1,
+        "int_snr": 10.11,
+        "peak_snr": 4.2,
+        "peak_A": 5736.0
+      },
+      "[OII]": {
+        "lobs_A": 7669.4,
+        "int_snr": 1.04,
+        "peak_snr": 1.89,
+        "peak_A": 7660.0
+      }
+    },
+    "source_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/176/17640/coadd-main-dark-17640.fits",
+    "coadd_size_bytes": 673750080,
+    "compact_note": "Raw coadd FITS deleted after measurement to keep D:\\tmp clean; re-fetchable from source_url."
+  }
+}

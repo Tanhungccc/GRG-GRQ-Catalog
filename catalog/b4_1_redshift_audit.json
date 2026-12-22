@@ -4,56 +4,160 @@
   "ra_deg": 33.169185,
   "dec_deg": -8.653137,
   "spectrum_id": "4395-55828-0500 (Plate=4395, MJD=55828, Fiber=500)",
-  "generated_utc": "2026-12-21T11:52:17Z",
+  "catalog_version": "v1.6.1",
+  "updated_utc": "2026-12-21T12:08:45Z",
+  "adopted_redshift": {
+    "z": 0.88,
+    "z_type": "z_spec",
+    "z_err": null,
+    "z_err_note": "Pipeline uncertainty (±0.00028 from DR16) is NOT assigned to the visually inspected DR16Q value.",
+    "primary_reference": "SDSS DR16Q — Lyke et al. (2020), ApJS, 250, 8, DOI:10.3847/1538-4365/aba623 (VizieR VII/289/dr16q)",
+    "method": "Visual Inspection (SOURCE_Z / r_z = VI)",
+    "disposition": "KEEP_TABLE_1_WITH_CAVEAT"
+  },
   "raw_1d_fits_download": "SERVICE_ERROR (SDSS SAS DR12-DR17 WinError 10054/timeout; DR16 PNG HTTP 403; SPARCL HTTP 404/closed)",
-  "catalog_redshifts": {
-    "DR12Q_Paris2017_VII_279": {
-      "z": 3.316317,
-      "z_err": 0.000692,
-      "note": "Source of SIMBAD snapshot 2017A&A...597A..79P entry (older DR12 pipeline)"
+  "evidence_layers": {
+    "layer_1_spectroscopic_shared_fiber": {
+      "independence_note": "DR12, DR12Q, DR16, DR16Q, and Milliquas v8 all trace back to the SAME SDSS fiber (4395-55828-0500); agreement among them is NOT multiple independent spectroscopic observations.",
+      "SDSS_DR16Q_Lyke2020_VII_289": {
+        "z": 0.88,
+        "r_z": "VI",
+        "QSO": 1,
+        "Class": 3,
+        "note": "Visually inspected redshift in DR16Q (adopted provisionally in v1.6.1); verified directly from VizieR VII/289/dr16q."
+      },
+      "SDSS_DR16_V_154": {
+        "z": 0.8857,
+        "z_err": 0.00028,
+        "f_zsp_zWarning": 4,
+        "zWarning_meaning": "SMALL_DELTA_CHI2 (bit 2 = 4): indicates competing automated fit solutions, but does NOT by itself prove the competing solution is z=3.316317.",
+        "note": "VizieR V/154/sdss16 reports zsp=0.88570; VII/289/dr16q reports zPipe=0.885701; SIMBAD snapshot rvz_redshift=3.316317."
+      },
+      "Milliquas_v8_VII_294": {
+        "z": 0.88,
+        "Type": "QR",
+        "rName": "DR16Q",
+        "rz": "DR16Q",
+        "RName": "VLAJ021240.60-083910.8",
+        "Lobe1": "FIRST J021240.5-083911",
+        "note": "Inherits DR16Q redshift directly (rz=DR16Q); NOT an independent spectroscopic measurement."
+      },
+      "SDSS_DR12Q_Paris2017_VII_279": {
+        "z": 3.316317,
+        "z_err": 0.000692,
+        "note": "Historical conflicting redshift from older DR12 pipeline (source of SIMBAD snapshot 2017A&A...597A..79P entry)."
+      },
+      "prior_catalog_historical_entry": {
+        "z": 0.8858,
+        "recorded_in": "casda_p5_b4_measurements.json (preserved unchanged) / prior note 'NEDz=0.8858(SLS)'",
+        "note": "Historical catalog value retained for provenance. The origin of the small numerical discrepancy remains unverified. Superseded by DR16Q VI z=0.880 in v1.6.1."
+      }
     },
-    "SDSS_DR12_V_147": {
-      "z": 3.31632,
-      "note": "Older DR12 pipeline"
+    "layer_2_independent_photometry": {
+      "GALEX_AIS_II_335": {
+        "name": "GALEX J021240.6-083910",
+        "offset_arcsec_approx": 0.9,
+        "flags": "Fafl=0, Nafl=0, Fexf=0, Nexf=0",
+        "NUV_mag": "21.5183 +/- 0.2330",
+        "NUV_approx_SNR": 4.66,
+        "NUV_bandpass_A": "1771-2831",
+        "FUV_mag": "22.8737 +/- 0.4855",
+        "FUV_approx_SNR": 2.24,
+        "FUV_bandpass_A": "1344-1786",
+        "caveat": "GALEX PSF FWHM is ~4-6 arcsec; foreground contamination, IGM transmission variance, and non-zero ionizing escape fraction cannot be excluded from broadband photometry alone."
+      },
+      "SDSS_optical_colors": {
+        "V_154": {
+          "umag": 21.723,
+          "gmag": 21.024,
+          "rmag": 21.002,
+          "u_minus_g": 0.699,
+          "g_minus_r": 0.022
+        },
+        "VII_289": {
+          "umag": 21.7973,
+          "gmag": 21.1482,
+          "rmag": 21.1726,
+          "u_minus_g": 0.649,
+          "g_minus_r": -0.024
+        },
+        "dereddened_note": "u0-g0=+0.63, g0-r0=-0.05 (supporting only)."
+      },
+      "Duncan2022_VII_292": {
+        "z_phot": 1.619,
+        "e_zphot": 0.393,
+        "note": "Supporting evidence only; AGN photometric redshift errors can be non-Gaussian and include catastrophic outliers, so this is NOT treated as an absolute refutation of z=3.316317."
+      }
     },
-    "SDSS_DR16_V_154": {
-      "z": 0.8857,
-      "z_err": 0.00028,
-      "f_zsp": 4,
-      "note": "Newer DR16 pipeline"
-    },
-    "SDSS_DR16Q_Lyke2020_VII_289": {
-      "z": 0.88,
-      "r_z": "VI",
-      "QSO": 1,
-      "note": "Human visual inspection redshift in DR16Q"
-    },
-    "Milliquas_v7_v8": {
-      "z": 0.88,
-      "Qpct": 99,
-      "Type": "QR",
-      "RName": "VLAJ021240.60-083910.8"
-    },
-    "Duncan2022_VII_292": {
-      "z_phot": 1.619,
-      "e_zphot": 0.393,
-      "note": "Inconsistent with z=3.32 at >4.3 sigma"
+    "layer_3_physical_consistency_checks": {
+      "lyman_limit_rest_A": 911.75,
+      "lambda_LL_at_z0p880_A": 1714.09,
+      "lambda_LL_at_z0p8857_A": 1719.29,
+      "lambda_LL_at_z3p3163_A": 3935.4,
+      "bandpass_interpretation": "At z=3.3163, lambda_LL=3935.4 A places both GALEX FUV and NUV below the Lyman limit, so the ~4.7-sigma NUV detection disfavours high-z conditionally. At z=0.880-0.8857, lambda_LL=1714-1719 A ALREADY lies near the upper edge of GALEX FUV (1344-1786 A), so the weak ~2.2-sigma FUV signal is NOT used as strong low-z evidence.",
+      "mgii_lya_aliasing_hypothesis": {
+        "ratio_1plusz_DR12_over_DR16": 2.28897,
+        "ratio_2798_over_1216": 2.30099,
+        "MgII_2798_at_z0p8857_A": 5276.19,
+        "MgII_2798_at_z0p8800_A": 5260.24,
+        "Lya_1216_at_z3p3163_A": 5248.64,
+        "status": "HYPOTHESIS_UNVERIFIED (difference ~11.6-30.4 A depending on z/doublet center; requires direct inspection of the 1D spectrum to test)."
+      }
     }
   },
-  "line_aliasing_check": {
-    "ratio_1plusz": 2.289,
-    "mgii_over_lya": 2.301,
-    "interpretation": "0.5% match: classic Ly-alpha vs Mg II broad-line aliasing in DR12"
+  "giant_size_robustness_planck18": {
+    "las_5s_arcsec": 126.0,
+    "las_3s_arcsec": 130.2,
+    "solutions": {
+      "DR16Q_VI_adopted": {
+        "z": 0.88,
+        "d_5s_mpc": 1.0029,
+        "d_3s_mpc": 1.0363,
+        "exceeds_0p7_mpc": true
+      },
+      "DR16_pipeline_V154": {
+        "z": 0.8857,
+        "d_5s_mpc": 1.0048,
+        "d_3s_mpc": 1.0383,
+        "exceeds_0p7_mpc": true
+      },
+      "prior_catalog_historical": {
+        "z": 0.8858,
+        "d_5s_mpc": 1.0048,
+        "d_3s_mpc": 1.0383,
+        "exceeds_0p7_mpc": true
+      },
+      "DR12Q_conflicting_historical": {
+        "z": 3.316317,
+        "d_5s_mpc": 0.9618,
+        "d_3s_mpc": 0.9939,
+        "exceeds_0p7_mpc": true
+      }
+    },
+    "status": "ROBUST_TO_TESTED_REDSHIFTS",
+    "condition": "Conditional on proposed host identification and radio-component association."
   },
-  "uv_optical_physics_check": {
-    "galex_ais_name": "GALEX J021240.6-083910 (~0.9\" offset, Fafl=0, Nafl=0)",
-    "galex_fuv_mag": "22.87 +/- 0.49",
-    "galex_nuv_mag": "21.52 +/- 0.23 (~4.7 sigma detection)",
-    "sdss_dered_u_minus_g": 0.63,
-    "sdss_dered_g_minus_r": -0.046,
-    "lyman_limit_obs_at_z3p316_A": 3936.5,
-    "verdict": "Strong NUV=21.52 (4.7s) + FUV=22.87 + u0-g0=+0.63 disfavors z=3.3163 (Lyman limit at 3936 A makes GALEX FUV/NUV and SDSS u opaque), supporting DR16Q VI z=0.880 / DR16 pipe z=0.88570."
+  "status_summary": {
+    "redshift_status": "PROVISIONAL_LOW_Z",
+    "independent_spectral_verification": "PENDING_1D_SPEC",
+    "giant_size_classification": "ROBUST_TO_TESTED_REDSHIFTS",
+    "catalog_disposition": "KEEP_TABLE_1_WITH_CAVEAT"
   },
-  "resolution_status": "SUPPORTED_LOW_Z (z=0.880-0.886; DR12 z=3.3163 superseded by DR16Q VI and UV photometry; raw 1D spectrum visual check still recommended)",
-  "caveat": "Raw 1D FITS spectrum could not be retrieved from this network; a ~0.9\" foreground UV interloper cannot be ruled out solely from broadband GALEX photometry."
+  "caveat": "DR12Q/DR16/DR16Q/Milliquas share the same SDSS fiber (4395-55828-0500). Raw 1D FITS spectrum could not be retrieved from this network; broadband GALEX NUV photometry cannot rule out foreground contamination, IGM transmission variance, or ionizing-photon escape. Reinspection of the original 1D spectrum remains desirable.",
+  "v20_resolution": {
+    "status": "RESOLVED_BY_INDEPENDENT_DESI_DR1",
+    "adopted_z": 0.88656,
+    "adopted_z_err": 0.00013,
+    "desi_targetid": 39627574581659219,
+    "desi_healpix": 17666,
+    "desi_zwarn": 0,
+    "desi_deltachi2": 754.66,
+    "desi_sep_host_arcsec": 0.09,
+    "sdss_1d_sn_all": 2.81,
+    "sdss_1d_mgii_peak_A": "5272.3-5273.6",
+    "desi_1d_mgii_int_snr": 31.77,
+    "desi_1d_oiii_note": "Ambiguous — comparable sky/telluric residuals in 9300-9500 A",
+    "historical_dr16q_vi_preserved": 0.88,
+    "historical_dr12q_preserved": 3.316317
+  }
 }

@@ -1,0 +1,1493 @@
+{
+  "endpoint": "https://api.adsabs.harvard.edu/v1/search/query",
+  "utc": "2026-12-21T18:09:10Z",
+  "token_stored": false,
+  "recent_2024_2026_southern_grg_papers": [
+    {
+      "bibcode": "2026arXiv261218340R",
+      "year": "2026",
+      "first_author": "Rasakanya, William",
+      "title": "X-shaped Radio Galaxies in the MeerKAT - South Pole Telescope survey",
+      "doi": "10.48550/arXiv.2612.18340"
+    },
+    {
+      "bibcode": "2026MNRAS.tmp.2147R",
+      "year": "2026",
+      "first_author": "Rasakanya, William",
+      "title": "X-shaped Radio Galaxies in the MeerKAT - South Pole Telescope survey",
+      "doi": "10.1093/mnras/stag2335"
+    },
+    {
+      "bibcode": "2026ApJ..1011..135B",
+      "year": "2026",
+      "first_author": "Ball, B. D.",
+      "title": "An Exploration of In-band Spectral Index Techniques for Extended Radio Sources with EMU",
+      "doi": "10.3847/1538-4357/aeacde"
+    },
+    {
+      "bibcode": "2026ApJ..1009...37G",
+      "year": "2026",
+      "first_author": "Giacintucci, S.",
+      "title": "Extended Radio Emission in and around the Merging Cluster A520 as Seen by MeerKAT",
+      "doi": "10.3847/1538-4357/ae986a"
+    },
+    {
+      "bibcode": "2026A&A...711A.132B",
+      "year": "2026",
+      "first_author": "Boxelaar, J. M.",
+      "title": "The ultra low-frequency spectral properties of bright extended radio galaxies in the 3CRR catalogue",
+      "doi": "10.1051/0004-6361/202659503"
+    },
+    {
+      "bibcode": "2026MNRAS.549ag850O",
+      "year": "2026",
+      "first_author": "Oozeer, Nadeem",
+      "title": "MeerKAT view of serendipitously detected giant radio galaxies (GRGs) from the MGCLS",
+      "doi": "10.1093/mnras/stag850"
+    },
+    {
+      "bibcode": "2026ApJ..1004...10B",
+      "year": "2026",
+      "first_author": "Biswas, Pralay",
+      "title": "uGMRT and MeerKAT Observation of RXCJ0232−4420: A Quiet Cluster with a Giant Radio Halo",
+      "doi": "10.3847/1538-4357/ae64e6"
+    },
+    {
+      "bibcode": "2026STP....12b..89Z",
+      "year": "2026",
+      "first_author": "Zhelenkova, Olga",
+      "title": "Analysis of giant radio source candidates based on multiwavelength data",
+      "doi": "10.12737/stp-122202610"
+    },
+    {
+      "bibcode": "2026PASA...43...42B",
+      "year": "2026",
+      "first_author": "Barnes, Lachlan J.",
+      "title": "Extended radio galaxies in EMU: A comparative look at source-finding techniques",
+      "doi": "10.1017/pasa.2026.10178"
+    },
+    {
+      "bibcode": "2026PASA...43...12K",
+      "year": "2026",
+      "first_author": "Koribalski, Bärbel Silvia",
+      "title": "Discoveries of Giant Radio Galaxies demonstrating the power of low surface brightness, wide-field imaging at high resolution",
+      "doi": "10.1017/pasa.2026.10144"
+    },
+    {
+      "bibcode": "2025ApJ...990...71G",
+      "year": "2025",
+      "first_author": "Giacintucci, S.",
+      "title": "The Structure of the Giant Radio Fossil in the Ophiuchus Galaxy Cluster",
+      "doi": "10.3847/1538-4357/adef4a"
+    },
+    {
+      "bibcode": "2025ApJ...989...36P",
+      "year": "2025",
+      "first_author": "Paliya, Vaidehi S.",
+      "title": "Radio Morphology of Gamma-Ray Sources. II. Giant Radio Galaxies",
+      "doi": "10.3847/1538-4357/adef0c"
+    },
+    {
+      "bibcode": "2025arXiv250800585Z",
+      "year": "2025",
+      "first_author": "Zhelenkova, Olga",
+      "title": "A sample of giant radio sources from the NVGRC catalog",
+      "doi": "10.48550/arXiv.2508.00585"
+    },
+    {
+      "bibcode": "2025afas.confE..11M",
+      "year": "2025",
+      "first_author": "Mthembu, Banele",
+      "title": "The study of extended radio galaxies in MERGHERS fields",
+      "doi": ""
+    },
+    {
+      "bibcode": "2025MNRAS.537..272C",
+      "year": "2025",
+      "first_author": "Charlton, K. K. L.",
+      "title": "A spatially resolved spectral analysis of giant radio galaxies with MeerKAT",
+      "doi": "10.1093/mnras/stae2543"
+    },
+    {
+      "bibcode": "2024IAUGA..32P.601D",
+      "year": "2024",
+      "first_author": "de beer, Gideon",
+      "title": "A Citizen science approach to finding extended radio sources in the Small Magellanic Cloud",
+      "doi": ""
+    },
+    {
+      "bibcode": "2024PASA...41....1G",
+      "year": "2024",
+      "first_author": "Gupta, Nikhel",
+      "title": "RadioGalaxyNET: Dataset and novel computer vision algorithms for the detection of extended radio galaxies and infrared hosts",
+      "doi": "10.1017/pasa.2023.64"
+    }
+  ],
+  "html_xmatches_2025_2026": [
+    {
+      "aid": "2612.18340",
+      "label": "Rasakanya2026_MeerKAT_SPT_Xshaped",
+      "status": "HTML_200_CHECKED",
+      "n_jnames_parsed": 1,
+      "dec_range": [
+        32.28,
+        32.28
+      ],
+      "hits": []
+    },
+    {
+      "aid": "2508.00585",
+      "label": "2025arXiv250800585Z_A sample of giant radio s",
+      "status": "HTML_200_CHECKED",
+      "n_jnames_parsed": 21,
+      "dec_range": [
+        -28.95,
+        62.41
+      ],
+      "hits": []
+    }
+  ],
+  "phrase_adjacency_45": [
+    {
+      "name": "J234258.7-292203",
+      "hhmmss": "234259",
+      "ddmm": "2922",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "J023435.8-380015",
+      "hhmmss": "023436",
+      "ddmm": "3800",
+      "http_status": 200,
+      "numFound": 1,
+      "docs": [
+        {
+          "bibcode": "2026arXiv261201044Y",
+          "year": "2026",
+          "first_author": "Yu, Emma E.",
+          "title": "The DESI Transients Survey. II: Convolutional Neural Networks and Transformers for the Automated Classification of Transients (CoNNTACT)",
+          "doi": "10.48550/arXiv.2612.01044"
+        }
+      ]
+    },
+    {
+      "name": "J000416.7-290235",
+      "hhmmss": "000417",
+      "ddmm": "2902",
+      "http_status": 200,
+      "numFound": 6,
+      "docs": [
+        {
+          "bibcode": "2018PNAS..11510920S",
+          "year": "2018",
+          "first_author": "Sossi, Paolo A.",
+          "title": "Volatile loss following cooling and accretion of the Moon revealed by chromium isotopes",
+          "doi": "10.1073/pnas.1809060115"
+        },
+        {
+          "bibcode": "2013PhDT.......485B",
+          "year": "2013",
+          "first_author": "Brunsden, Emily",
+          "title": "The music of the stars: Spectroscopy of pulsations in γ Doradus stars",
+          "doi": "10.5281/zenodo.50874"
+        },
+        {
+          "bibcode": "2012MNRAS.423..962M",
+          "year": "2012",
+          "first_author": "Morelli, L.",
+          "title": "Structure and dynamics of galaxies with a low surface-brightness disc - II. Stellar populations of bulges",
+          "doi": "10.1111/j.1365-2966.2012.20938.x"
+        },
+        {
+          "bibcode": "2006A&A...450..979M",
+          "year": "2006",
+          "first_author": "Marín-Franch, A.",
+          "title": "Surface-brightness fluctuations in stellar populations. IAC-star models for the optical and near-IR wavelengths",
+          "doi": "10.1051/0004-6361:20053865"
+        },
+        {
+          "bibcode": "1998MNRAS.300.1105K",
+          "year": "1998",
+          "first_author": "Koen, C.",
+          "title": "The EC 14026 stars - XI. Feige 48: a link in its class",
+          "doi": "10.1046/j.1365-8711.1998.01983.x"
+        },
+        {
+          "bibcode": "1972P&SS...20.1213H",
+          "year": "1972",
+          "first_author": "Hiller, H.",
+          "title": "Equations for 15th-order geopotential coefficients from the orbit of Transit 1B",
+          "doi": "10.1016/0032-0633(72)90009-8"
+        }
+      ]
+    },
+    {
+      "name": "#1 J213644-0027",
+      "hhmmss": "213645",
+      "ddmm": "0027",
+      "http_status": 200,
+      "numFound": 3,
+      "docs": [
+        {
+          "bibcode": "2026JCAP...06..019U",
+          "year": "2026",
+          "first_author": "Upadhyay, Ujjwal",
+          "title": "Updated constraints on infrared cutoff models and implications for large-scale CMB anomalies",
+          "doi": "10.1088/1475-7516/2026/06/019"
+        },
+        {
+          "bibcode": "2000IBVS.4891....1S",
+          "year": "2000",
+          "first_author": "Skiff, Brian A.",
+          "title": "Photometry of Stars in the Field of BF Cygni",
+          "doi": ""
+        },
+        {
+          "bibcode": "1994ApJS...94..221N",
+          "year": "1994",
+          "first_author": "Nave, G.",
+          "title": "A New Multiplet Table for Fe i",
+          "doi": "10.1086/192079"
+        }
+      ]
+    },
+    {
+      "name": "#31 J034443-0155",
+      "hhmmss": "034444",
+      "ddmm": "0155",
+      "http_status": 200,
+      "numFound": 3,
+      "docs": [
+        {
+          "bibcode": "2018JCAP...10..020A",
+          "year": "2018",
+          "first_author": "Aoki, Mayumi",
+          "title": "Boosted self-interacting dark matter in a multi-component dark matter model",
+          "doi": "10.1088/1475-7516/2018/10/020"
+        },
+        {
+          "bibcode": "2016AstL...42..277K",
+          "year": "2016",
+          "first_author": "Khorunzhev, G. A.",
+          "title": "Catalog of candidates for quasars at 3 &lt; z &lt; 5.5 selected among X-Ray sources from the 3XMM-DR4 survey of the XMM-Newton observatory",
+          "doi": "10.1134/S1063773716050042"
+        },
+        {
+          "bibcode": "1988ApJS...67..403B",
+          "year": "1988",
+          "first_author": "Barnes, Thomas G., III",
+          "title": "Contemporaneous Photometry and Radial Velocities of RR Lyrae Stars",
+          "doi": "10.1086/191277"
+        }
+      ]
+    },
+    {
+      "name": "#12 J000312-0701",
+      "hhmmss": "000312",
+      "ddmm": "0701",
+      "http_status": 200,
+      "numFound": 9,
+      "docs": [
+        {
+          "bibcode": "2026arXiv260627356O",
+          "year": "2026",
+          "first_author": "Osano, Bob",
+          "title": "Beyond the equation of state: a second-order diagnostic for dynamical dark energy",
+          "doi": "10.48550/arXiv.2606.27356"
+        },
+        {
+          "bibcode": "2022RSPSA.47820109L",
+          "year": "2022",
+          "first_author": "Lockwood, Michael",
+          "title": "Reviewers in 2021",
+          "doi": "10.1098/rspa.2022.0109"
+        },
+        {
+          "bibcode": "2015NPPP..265...99C",
+          "year": "2015",
+          "first_author": "Crespo-Anadón, J. I.",
+          "title": "Double Chooz: Latest results",
+          "doi": "10.1016/j.nuclphysbps.2015.06.025"
+        },
+        {
+          "bibcode": "2014GeCoA.143..303A",
+          "year": "2014",
+          "first_author": "Affek, Hagit P.",
+          "title": "Accounting for kinetic isotope effects in Soreq Cave (Israel) speleothems",
+          "doi": "10.1016/j.gca.2014.08.008"
+        },
+        {
+          "bibcode": "2010SCPMA..53.1631L",
+          "year": "2010",
+          "first_author": "Li, Miao",
+          "title": "Comparison of dark energy models: A perspective from the latest observational data",
+          "doi": "10.1007/s11433-010-4083-1"
+        },
+        {
+          "bibcode": "2006A&A...450..979M",
+          "year": "2006",
+          "first_author": "Marín-Franch, A.",
+          "title": "Surface-brightness fluctuations in stellar populations. IAC-star models for the optical and near-IR wavelengths",
+          "doi": "10.1051/0004-6361:20053865"
+        },
+        {
+          "bibcode": "1998A&A...331.1059C",
+          "year": "1998",
+          "first_author": "Clarke, D.",
+          "title": "On the polarization of phi Persei",
+          "doi": ""
+        },
+        {
+          "bibcode": "1995GeCoA..59.5113K",
+          "year": "1995",
+          "first_author": "Koschinsky, Andrea",
+          "title": "Sequential leaching of marine ferromanganese precipitates: Genetic implications",
+          "doi": "10.1016/0016-7037(95)00358-4"
+        },
+        {
+          "bibcode": "1989ApJ...341..847J",
+          "year": "1989",
+          "first_author": "Johnston, K. J.",
+          "title": "The Spatial Distribution of the OH Masers in Orion-KL",
+          "doi": "10.1086/167543"
+        }
+      ]
+    },
+    {
+      "name": "#7 J000338-0211",
+      "hhmmss": "000339",
+      "ddmm": "0211",
+      "http_status": 200,
+      "numFound": 34,
+      "docs": [
+        {
+          "bibcode": "2024M&PS...59.1577M",
+          "year": "2024",
+          "first_author": "Mendes, Bruno Daniel Leite",
+          "title": "Ries magnetic mineralogy: Exploring impact and post-impact evolution of crater magnetism",
+          "doi": "10.1111/maps.14170"
+        },
+        {
+          "bibcode": "2021JGRE..12606764A",
+          "year": "2021",
+          "first_author": "Arp, Gernot",
+          "title": "A Volcanic Ash Layer in the Nördlinger Ries Impact Structure (Miocene, Germany): Indication of Crater Fill Geometry and Origins of Long Term Crater Floor Sagging",
+          "doi": "10.1029/2020JE006764"
+        },
+        {
+          "bibcode": "2012MNRAS.427.1801R",
+          "year": "2012",
+          "first_author": "Rodríguez Hidalgo, Paola",
+          "title": "Evolution of the population of very strong Mg II absorbers",
+          "doi": "10.1111/j.1365-2966.2012.21586.x"
+        },
+        {
+          "bibcode": "2009CoSka..39...25N",
+          "year": "2009",
+          "first_author": "Novotný, P.",
+          "title": "The density of the Galactic matter in the solar neighbourhood derived from the dynamical characteristics of observed new comets",
+          "doi": ""
+        },
+        {
+          "bibcode": "2007PASJ...59..983L",
+          "year": "2007",
+          "first_author": "Li, Qi-Xiu",
+          "title": "Low-Dimensional Chaos of High-Latitude Solar Activity",
+          "doi": "10.1093/pasj/59.5.983"
+        },
+        {
+          "bibcode": "2007A&A...470..585B",
+          "year": "2007",
+          "first_author": "Balaguer-Núñez, L.",
+          "title": "uvby - H<SUB>β</SUB> CCD photometry and membership segregation of the open cluster NGC 2682 (M 67)",
+          "doi": "10.1051/0004-6361:20067003"
+        },
+        {
+          "bibcode": "2006GeoRL..3323602C",
+          "year": "2006",
+          "first_author": "Cai, Pinghe",
+          "title": "On the importance of the decay of <SUP>234</SUP>Th in determining size-fractionated C/<SUP>234</SUP>Th ratio on marine particles",
+          "doi": "10.1029/2006GL027792"
+        },
+        {
+          "bibcode": "2005A&A...434.1191P",
+          "year": "2005",
+          "first_author": "Preusse, S.",
+          "title": "Stellar wind regimes of close-in extrasolar planets",
+          "doi": "10.1051/0004-6361:20041680"
+        },
+        {
+          "bibcode": "2004astro.ph..6314T",
+          "year": "2004",
+          "first_author": "Tantalo, R.",
+          "title": "New response functions for absorption-line indices from high-resolution spectra",
+          "doi": "10.48550/arXiv.astro-ph/0406314"
+        },
+        {
+          "bibcode": "2004PASJ...56S.163N",
+          "year": "2004",
+          "first_author": "Nogami, Daisaku",
+          "title": "Dramatic Spectral Evolution of WZ Sagittae during the 2001 Superoutburst",
+          "doi": "10.1093/pasj/56.sp1.S163"
+        }
+      ]
+    },
+    {
+      "name": "#3 J021152-2922",
+      "hhmmss": "021152",
+      "ddmm": "2922",
+      "http_status": 200,
+      "numFound": 1,
+      "docs": [
+        {
+          "bibcode": "1989AJ.....97..510M",
+          "year": "1989",
+          "first_author": "McAlister, Harold A.",
+          "title": "ICCD Speckle Observations of Binary Stars. IV. Measurements During 1986-1988 from the Kitt Peak 4-m Telescope",
+          "doi": "10.1086/115001"
+        }
+      ]
+    },
+    {
+      "name": "#29 J215915-0211",
+      "hhmmss": "215916",
+      "ddmm": "0211",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "#13 J023749-0314",
+      "hhmmss": "023750",
+      "ddmm": "0314",
+      "http_status": 200,
+      "numFound": 11,
+      "docs": [
+        {
+          "bibcode": "2026arXiv261217537C",
+          "year": "2026",
+          "first_author": "Chiti, Federica",
+          "title": "Do K-Dwarfs Really Stop Spinning Down? Insights from Zeeman Doppler Imaging of Hyades Stars",
+          "doi": "10.48550/arXiv.2612.17537"
+        },
+        {
+          "bibcode": "2026JCAP...09..103N",
+          "year": "2026",
+          "first_author": "Nandi, Gourab",
+          "title": "Gaussian process reconstruction of cosmological parameters with gravitational wave sirens using machine learning",
+          "doi": "10.1088/1475-7516/2026/09/103"
+        },
+        {
+          "bibcode": "2025GeoRL..5219119L",
+          "year": "2025",
+          "first_author": "Lee, Yoonjin",
+          "title": "Machine Learning-Based Turbulence Intensity Estimation Near Convective Clouds in East Asia Using GK-2A Satellite Observations",
+          "doi": "10.1029/2025GL119119"
+        },
+        {
+          "bibcode": "2013arXiv1308.5199C",
+          "year": "2013",
+          "first_author": "Coughlin, Jeffrey L.",
+          "title": "Fundamental Parameters of Exoplanets and Their Host Stars",
+          "doi": "10.48550/arXiv.1308.5199"
+        },
+        {
+          "bibcode": "2007AN....328..953C",
+          "year": "2007",
+          "first_author": "Contini, M.",
+          "title": "Comparison of dust-to-gas ratios in luminous, ultraluminous, and  hyperluminous infrared galaxies",
+          "doi": "10.1002/asna.200710782"
+        },
+        {
+          "bibcode": "1997MNRAS.291..461S",
+          "year": "1997",
+          "first_author": "Smith, R. J.",
+          "title": "Galaxy clusters in the Perseus-Pisces region - I. Spectroscopic and photometric data for early-type galaxies",
+          "doi": "10.1093/mnras/291.3.461"
+        },
+        {
+          "bibcode": "1994PASP..106..452T",
+          "year": "1994",
+          "first_author": "Taylor, Benjamin J.",
+          "title": "Analyses of Archival Data for Cool Dwarfs. II. A Catalog of Temperatures",
+          "doi": "10.1086/133400"
+        },
+        {
+          "bibcode": "1984ApJS...56..325H",
+          "year": "1984",
+          "first_author": "Hernquist, L.",
+          "title": "Relativistic electron transport in a quantizing magnetic field",
+          "doi": "10.1086/190988"
+        },
+        {
+          "bibcode": "1979ApJS...40....1K",
+          "year": "1979",
+          "first_author": "Kurucz, R. L.",
+          "title": "Model atmospheres for G, F, A, B, and O stars.",
+          "doi": "10.1086/190589"
+        },
+        {
+          "bibcode": "1966AJ.....71..536M",
+          "year": "1966",
+          "first_author": "McCluskey, G. E.",
+          "title": "Eclipsing system UV Leonis.",
+          "doi": "10.1086/109958"
+        }
+      ]
+    },
+    {
+      "name": "M11 J215947-0048",
+      "hhmmss": "215947",
+      "ddmm": "0048",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "M12 J002909-0404",
+      "hhmmss": "002909",
+      "ddmm": "0404",
+      "http_status": 200,
+      "numFound": 3,
+      "docs": [
+        {
+          "bibcode": "2026arXiv261139439Z",
+          "year": "2026",
+          "first_author": "Zhao, Bi-Xuan",
+          "title": "Magnetospheres, Habitability and the Radio Sky: A Kinetic Radiometric Bode's Law Forecast for Giant Exoplanets",
+          "doi": "10.48550/arXiv.2611.39439"
+        },
+        {
+          "bibcode": "2026arXiv260619518B",
+          "year": "2026",
+          "first_author": "Brown, Zachery",
+          "title": "Increasing the sensitivity of full-shape galaxy clustering measurements in configuration-space with three-point statistics",
+          "doi": "10.48550/arXiv.2606.19518"
+        },
+        {
+          "bibcode": "2010ESASP.677E..22Y",
+          "year": "2010",
+          "first_author": "Yan, Y.",
+          "title": "Combination of Differential Interferometry and Sub-Pixel Image Correlation in Measurement of the 2005 Kashmir Earthquake Displacement Field",
+          "doi": ""
+        }
+      ]
+    },
+    {
+      "name": "M1 J004059-0651",
+      "hhmmss": "004100",
+      "ddmm": "0651",
+      "http_status": 200,
+      "numFound": 2,
+      "docs": [
+        {
+          "bibcode": "2026arXiv260315872M",
+          "year": "2026",
+          "first_author": "Moskovitz, Nicholas",
+          "title": "NEO Colors from The Mission Accessible Near-Earth Object Survey (MANOS)",
+          "doi": "10.48550/arXiv.2603.15872"
+        },
+        {
+          "bibcode": "1982AJ.....87..419D",
+          "year": "1982",
+          "first_author": "Dahn, C. C.",
+          "title": "U.S. Naval Observatory parallaxes of faint stars. List VI.",
+          "doi": "10.1086/113115"
+        }
+      ]
+    },
+    {
+      "name": "N12 J015029-0245",
+      "hhmmss": "015030",
+      "ddmm": "0245",
+      "http_status": 200,
+      "numFound": 25,
+      "docs": [
+        {
+          "bibcode": "2026MNRAS.553g2091A",
+          "year": "2026",
+          "first_author": "An, Ruqiao",
+          "title": "Image-catalogue complementarity in quasar-galaxy ambiguous regimes of photometric source classification",
+          "doi": "10.1093/mnras/stag2091"
+        },
+        {
+          "bibcode": "2026arXiv261032537B",
+          "year": "2026",
+          "first_author": "Berlanas, S. R.",
+          "title": "The Galactic rotation curve from the ALS III catalogue of OB Stars",
+          "doi": "10.48550/arXiv.2610.32537"
+        },
+        {
+          "bibcode": "2019MNRAS.489.2525A",
+          "year": "2019",
+          "first_author": "Agnello, Adriano",
+          "title": "Quasar lenses in the south: searches over the DES public footprint",
+          "doi": "10.1093/mnras/stz2200"
+        },
+        {
+          "bibcode": "2015EP&S...67..182T",
+          "year": "2015",
+          "first_author": "Tanaka, Yoshimasa",
+          "title": "Eastward-expanding auroral surges observed in the post-midnight sector during a multiple-onset substorm",
+          "doi": "10.1186/s40623-015-0350-8"
+        },
+        {
+          "bibcode": "2015ICRC...34..495M",
+          "year": "2015",
+          "first_author": "Moskalenko, I.",
+          "title": "New Calculation of Secondary Antiprotons in Cosmic Rays",
+          "doi": "10.22323/1.236.0495"
+        },
+        {
+          "bibcode": "2011arXiv1107.5325L",
+          "year": "2011",
+          "first_author": "Lovis, C.",
+          "title": "The HARPS search for southern extra-solar planets. XXXI. Magnetic activity cycles in solar-type stars: statistics and impact on precise radial velocities",
+          "doi": "10.48550/arXiv.1107.5325"
+        },
+        {
+          "bibcode": "2011JGRE..116.0G15H",
+          "year": "2011",
+          "first_author": "Hicks, M. D.",
+          "title": "A photometric function for analysis of lunar images in the visual and infrared based on Moon Mineralogy Mapper observations",
+          "doi": "10.1029/2010JE003733"
+        },
+        {
+          "bibcode": "2010SoPh..263..185K",
+          "year": "2010",
+          "first_author": "Klein, K.-L.",
+          "title": "Energetic Particle Acceleration and Propagation in Strong CME-Less Flares",
+          "doi": "10.1007/s11207-010-9540-5"
+        },
+        {
+          "bibcode": "2009A&A...506..999R",
+          "year": "2009",
+          "first_author": "Regnault, N.",
+          "title": "Photometric calibration of the Supernova Legacy Survey fields",
+          "doi": "10.1051/0004-6361/200912446"
+        },
+        {
+          "bibcode": "2007AJ....133.2898F",
+          "year": "2007",
+          "first_author": "Finch, Charlie T.",
+          "title": "The Solar Neighborhood. XVIII. Discovery of New Proper-Motion Stars with 0.40\" yr<SUP>-1</SUP> &gt; μ &gt;= 0.18\" yr<SUP>-1</SUP> between Declinations -90° and -47°",
+          "doi": "10.1086/518164"
+        }
+      ]
+    },
+    {
+      "name": "#18 J39.76-8.28",
+      "hhmmss": "023901",
+      "ddmm": "0816",
+      "http_status": 200,
+      "numFound": 1,
+      "docs": [
+        {
+          "bibcode": "1999MNRAS.310..677S",
+          "year": "1999",
+          "first_author": "Saxton, Curtis J.",
+          "title": "Perturbative analysis of two-temperature radiative shocks with multiple cooling processes",
+          "doi": "10.1046/j.1365-8711.1999.02967.x"
+        }
+      ]
+    },
+    {
+      "name": "N6 J020702-2718",
+      "hhmmss": "020703",
+      "ddmm": "2718",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "M5R J050416-3428",
+      "hhmmss": "050416",
+      "ddmm": "3428",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "B3_4 J021813-2829",
+      "hhmmss": "021813",
+      "ddmm": "2829",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "B3_14 J010200-0921",
+      "hhmmss": "010200",
+      "ddmm": "0921",
+      "http_status": 200,
+      "numFound": 3,
+      "docs": [
+        {
+          "bibcode": "2026arXiv261135404X",
+          "year": "2026",
+          "first_author": "Xia, Zi-Qing",
+          "title": "Tight bound on nanohertz Gravitational-Wave Background with 17.6 years of Fermi-LAT data",
+          "doi": "10.48550/arXiv.2611.35404"
+        },
+        {
+          "bibcode": "2022Sci...376..521F",
+          "year": "2022",
+          "first_author": "FERMI-LAT Collaboration",
+          "title": "A gamma-ray pulsar timing array constrains the nanohertz gravitational wave background",
+          "doi": "10.1126/science.abm3231"
+        },
+        {
+          "bibcode": "2003A&A...407..791M",
+          "year": "2003",
+          "first_author": "Metcalfe, L.",
+          "title": "An ISOCAM survey through gravitationally lensing galaxy clusters.  I. Source lists and source counts for A370, A2218 and A2390",
+          "doi": "10.1051/0004-6361:20030621-1"
+        }
+      ]
+    },
+    {
+      "name": "B3_11 J024505-0842",
+      "hhmmss": "024506",
+      "ddmm": "0842",
+      "http_status": 200,
+      "numFound": 2,
+      "docs": [
+        {
+          "bibcode": "1994MNRAS.267.1071B",
+          "year": "1994",
+          "first_author": "Balona, L. A.",
+          "title": "The Open Cluster NGC4755 and its Shortperiod B-Type Variables",
+          "doi": "10.1093/mnras/267.4.1071"
+        },
+        {
+          "bibcode": "1979ApJS...40....1K",
+          "year": "1979",
+          "first_author": "Kurucz, R. L.",
+          "title": "Model atmospheres for G, F, A, B, and O stars.",
+          "doi": "10.1086/190589"
+        }
+      ]
+    },
+    {
+      "name": "B4_1 J021240-0839",
+      "hhmmss": "021241",
+      "ddmm": "0839",
+      "http_status": 200,
+      "numFound": 1,
+      "docs": [
+        {
+          "bibcode": "2009AIPC.1170..423F",
+          "year": "2009",
+          "first_author": "Fox Machado, L.",
+          "title": "Strömgren Photometry of the Delta Scuti Stars 7 Aql and 8 Aql",
+          "doi": "10.1063/1.3246533"
+        }
+      ]
+    },
+    {
+      "name": "B4_2 J011012-0310",
+      "hhmmss": "011012",
+      "ddmm": "0310",
+      "http_status": 200,
+      "numFound": 29,
+      "docs": [
+        {
+          "bibcode": "2026arXiv261225297D",
+          "year": "2026",
+          "first_author": "Dillamore, Adam M.",
+          "title": "Tuning the Milky Way with bar resonances in Gaia DR4",
+          "doi": "10.48550/arXiv.2612.25297"
+        },
+        {
+          "bibcode": "2026OJAp....973391F",
+          "year": "2026",
+          "first_author": "Ferrara, A.",
+          "title": "No Blue without Red: Evolutionary Properties of Super-Early Galaxies",
+          "doi": "10.33232/001c.173391"
+        },
+        {
+          "bibcode": "2026arXiv260813269J",
+          "year": "2026",
+          "first_author": "Jiang, Qunfeng",
+          "title": "Stellar tidal systematics in apsidal-motion searches for circumbinary planets: CH Ind and SW CMa",
+          "doi": "10.48550/arXiv.2608.13269"
+        },
+        {
+          "bibcode": "2025arXiv251005239T",
+          "year": "2025",
+          "first_author": "Tiwari, P.",
+          "title": "From X-rays to High-Energy Gamma-rays: A Comprehensive Multi-Wavelength Study of Early Gamma-Ray Burst Afterglows",
+          "doi": "10.48550/arXiv.2510.05239"
+        },
+        {
+          "bibcode": "2024arXiv240110457R",
+          "year": "2024",
+          "first_author": "Ran, Hao",
+          "title": "The Alpha-Proton Differential Flow in the Alfvénic Young Solar Wind: From Sub-Alfvénic to Super-Alfvénic",
+          "doi": "10.48550/arXiv.2401.10457"
+        },
+        {
+          "bibcode": "2022JGRE..12707294C",
+          "year": "2022",
+          "first_author": "Carberry Mogan, Shane R.",
+          "title": "Callisto's Atmosphere: First Evidence for H<SUB>2</SUB> and Constraints on H<SUB>2</SUB>O",
+          "doi": "10.1029/2022JE007294"
+        },
+        {
+          "bibcode": "2022arXiv220406118K",
+          "year": "2022",
+          "first_author": "Khadka, Narayan",
+          "title": "Using quasar and gamma-ray burst measurements to constrain cosmological dark energy models",
+          "doi": "10.48550/arXiv.2204.06118"
+        },
+        {
+          "bibcode": "2020oeps.book..145L",
+          "year": "2020",
+          "first_author": "Lodders, Katharina",
+          "title": "Solar Elemental Abundances",
+          "doi": "10.1093/acrefore/9780190647926.013.145"
+        },
+        {
+          "bibcode": "2017SPIE10565E..0SH",
+          "year": "2017",
+          "first_author": "Halain, J.-P.",
+          "title": "Performances of swap on-board PROBA-2",
+          "doi": "10.1117/12.2309237"
+        },
+        {
+          "bibcode": "2013JGRA..118.2639A",
+          "year": "2013",
+          "first_author": "Abdu, M. A.",
+          "title": "Sporadic E layer development and disruption at low latitudes by prompt penetration electric fields during magnetic storms",
+          "doi": "10.1002/jgra.50271"
+        }
+      ]
+    },
+    {
+      "name": "B5C_04 J024310-0304",
+      "hhmmss": "024311",
+      "ddmm": "0304",
+      "http_status": 200,
+      "numFound": 11,
+      "docs": [
+        {
+          "bibcode": "2000A&AS..147..361M",
+          "year": "2000",
+          "first_author": "Moro, D.",
+          "title": "The Asiago Database on Photometric Systems (ADPS). I. Census parameters for 167 photometric systems",
+          "doi": "10.1051/aas:2000370"
+        },
+        {
+          "bibcode": "2000MNRAS.313..469S",
+          "year": "2000",
+          "first_author": "Smith, Russell J.",
+          "title": "Streaming motions of galaxy clusters within 12000kms<SUP>-1</SUP> - I. New spectroscopic data",
+          "doi": "10.1046/j.1365-8711.2000.03251.x"
+        },
+        {
+          "bibcode": "1999MNRAS.302..391C",
+          "year": "1999",
+          "first_author": "Clements, D. L.",
+          "title": "Towards completing a large-area ultraluminous infrared galaxy survey",
+          "doi": "10.1046/j.1365-8711.1999.02131.x"
+        },
+        {
+          "bibcode": "1998astro.ph..8311C",
+          "year": "1998",
+          "first_author": "Clements, D. L.",
+          "title": "Towards Completing a Large Area ULIRG Survey",
+          "doi": "10.48550/arXiv.astro-ph/9808311"
+        },
+        {
+          "bibcode": "1996PEPI...93..239H",
+          "year": "1996",
+          "first_author": "Heider, Franz",
+          "title": "Magnetic susceptibility and remanent coercive force in grown magnetite crystals from 0.1 μm to 6 mm",
+          "doi": "10.1016/0031-9201(95)03071-9"
+        },
+        {
+          "bibcode": "1993AJ....106.2096V",
+          "year": "1993",
+          "first_author": "van Hamme, W.",
+          "title": "New Limb-Darkening Coefficients for Modeling Binary Star Light Curves",
+          "doi": "10.1086/116788"
+        },
+        {
+          "bibcode": "1991ApJ...383..135K",
+          "year": "1991",
+          "first_author": "Keel, William C.",
+          "title": "The Ultraviolet Spectra of Nearby Radio Galaxies",
+          "doi": "10.1086/170770"
+        },
+        {
+          "bibcode": "1989AJ.....97..363T",
+          "year": "1989",
+          "first_author": "Thronson, Harley A., Jr.",
+          "title": "The Components of Mid- and Far-Infrared Emission from S0 and Early-Type Shell Galaxies",
+          "doi": "10.1086/114987"
+        },
+        {
+          "bibcode": "1972AJ.....77..625W",
+          "year": "1972",
+          "first_author": "Webber, J. C.",
+          "title": "Observations at 750, 1400, and 2700 MHz of Radio Sources in the Vermilion River Observatory Survey",
+          "doi": "10.1086/111328"
+        },
+        {
+          "bibcode": "1969AJ.....74.1197B",
+          "year": "1969",
+          "first_author": "Bookmyer, B. B.",
+          "title": "A study of V566 Ophiuchi.",
+          "doi": "10.1086/110923"
+        }
+      ]
+    },
+    {
+      "name": "B5C_02 J210806-0016",
+      "hhmmss": "210806",
+      "ddmm": "0016",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "B5C_01 J021823-0819",
+      "hhmmss": "021824",
+      "ddmm": "0819",
+      "http_status": 200,
+      "numFound": 1,
+      "docs": [
+        {
+          "bibcode": "1920PUSNO...9P...7.",
+          "year": "1920",
+          "first_author": "",
+          "title": "Introduction.",
+          "doi": "10.5479/ADS/bib/1920PUSNO.9P.7"
+        }
+      ]
+    },
+    {
+      "name": "B6C_06 J020318-0356",
+      "hhmmss": "020319",
+      "ddmm": "0356",
+      "http_status": 200,
+      "numFound": 7,
+      "docs": [
+        {
+          "bibcode": "2026arXiv260814265N",
+          "year": "2026",
+          "first_author": "Nusser, Adi",
+          "title": "Cosmicflows-4 and the Cosmological Consistency of Large-Scale Motions",
+          "doi": "10.48550/arXiv.2608.14265"
+        },
+        {
+          "bibcode": "2026arXiv260626223O",
+          "year": "2026",
+          "first_author": "Ouellette, A.",
+          "title": "Cross-correlation of SPT-3G D1 CMB lensing and DES Y3 galaxy lensing",
+          "doi": "10.48550/arXiv.2606.26223"
+        },
+        {
+          "bibcode": "2013JGRA..118.6627D",
+          "year": "2013",
+          "first_author": "Dou, X. K.",
+          "title": "Sporadic and thermospheric enhanced sodium layers observed by a lidar chain over China",
+          "doi": "10.1002/jgra.50579"
+        },
+        {
+          "bibcode": "2012MNRAS.419.2173J",
+          "year": "2012",
+          "first_author": "Jurcsik, J.",
+          "title": "Long-term photometric monitoring of RR Lyrae stars in Messier 3",
+          "doi": "10.1111/j.1365-2966.2011.19868.x"
+        },
+        {
+          "bibcode": "1994ApJS...94..221N",
+          "year": "1994",
+          "first_author": "Nave, G.",
+          "title": "A New Multiplet Table for Fe i",
+          "doi": "10.1086/192079"
+        },
+        {
+          "bibcode": "1990ApJ...349...97S",
+          "year": "1990",
+          "first_author": "Simonetti, J. H.",
+          "title": "Flicker of Extragalactic Radio Sources at Two Epochs",
+          "doi": "10.1086/168297"
+        },
+        {
+          "bibcode": "1977MNRAS.180..401C",
+          "year": "1977",
+          "first_author": "Connolly, L. P.",
+          "title": "Magellanic Cloud investigations - V. The LMC blue cluster NGC 1854.",
+          "doi": "10.1093/mnras/180.3.401"
+        }
+      ]
+    },
+    {
+      "name": "B6C_10 J211135-0035",
+      "hhmmss": "211135",
+      "ddmm": "0035",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "B6C_01 J235053-0632",
+      "hhmmss": "235053",
+      "ddmm": "0632",
+      "http_status": 200,
+      "numFound": 1,
+      "docs": [
+        {
+          "bibcode": "1991ApJS...75....1B",
+          "year": "1991",
+          "first_author": "Becker, Robert H.",
+          "title": "A New Catalog of 53,522 4.85 GHz Sources",
+          "doi": "10.1086/191529"
+        }
+      ]
+    },
+    {
+      "name": "B7A_01 J223259-0200",
+      "hhmmss": "223259",
+      "ddmm": "0200",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "J034021.6-311352",
+      "hhmmss": "034022",
+      "ddmm": "3113",
+      "http_status": 200,
+      "numFound": 3,
+      "docs": [
+        {
+          "bibcode": "2014OptL...39.1286L",
+          "year": "2014",
+          "first_author": "Lee, Hanshin",
+          "title": "Error analysis of moment-based modal wavefront sensing",
+          "doi": "10.1364/OL.39.001286"
+        },
+        {
+          "bibcode": "2012MNRAS.427.2905B",
+          "year": "2012",
+          "first_author": "Biazzo, K.",
+          "title": "Elemental abundances of low-mass stars in nearby young associations: AB Doradus, Carina Near and Ursa Major",
+          "doi": "10.1111/j.1365-2966.2012.22132.x"
+        },
+        {
+          "bibcode": "2011MNRAS.417.2624E",
+          "year": "2011",
+          "first_author": "Elabidi, H.",
+          "title": "Quantum Stark broadening data for the C IV, N V, O VI, F VII and Ne VIII resonance doublets",
+          "doi": "10.1111/j.1365-2966.2011.19434.x"
+        }
+      ]
+    },
+    {
+      "name": "J003132.1-201021",
+      "hhmmss": "003132",
+      "ddmm": "2010",
+      "http_status": 200,
+      "numFound": 36,
+      "docs": [
+        {
+          "bibcode": "2026arXiv260909151X",
+          "year": "2026",
+          "first_author": "Xu, Kun",
+          "title": "Sizing the Universe with DESI Galaxy Sizes: Plain Fundamentals of Fundamental-Plane Lensing",
+          "doi": "10.48550/arXiv.2609.09151"
+        },
+        {
+          "bibcode": "2025arXiv251224319B",
+          "year": "2025",
+          "first_author": "Bakirova, Diana",
+          "title": "The Likelihood of Hosting Undetected Brown Dwarfs in the Solar Vicinity",
+          "doi": "10.48550/arXiv.2512.24319"
+        },
+        {
+          "bibcode": "2025arXiv251209725E",
+          "year": "2025",
+          "first_author": "Elias-López, Albert",
+          "title": "Numerical simulations of astrophysical dynamos and applications to giant planets",
+          "doi": "10.48550/arXiv.2512.09725"
+        },
+        {
+          "bibcode": "2025JCAP...01..043C",
+          "year": "2025",
+          "first_author": "Christiansen, Ø.",
+          "title": "Environmental cosmic acceleration from a phase transition in the dark sector",
+          "doi": "10.1088/1475-7516/2025/01/043"
+        },
+        {
+          "bibcode": "2024RvMG...90..259G",
+          "year": "2024",
+          "first_author": "Guimond, Claire Marie",
+          "title": "From Stars to Diverse Mantles, Melts, Crusts, and Atmospheres of Rocky Exoplanets",
+          "doi": "10.2138/rmg.2024.90.08"
+        },
+        {
+          "bibcode": "2022arXiv220111633J",
+          "year": "2022",
+          "first_author": "Jiang, Ning",
+          "title": "Tick-Tock: The Imminent Merger of a Supermassive Black Hole Binary",
+          "doi": "10.48550/arXiv.2201.11633"
+        },
+        {
+          "bibcode": "2021JOSS....6.2807P",
+          "year": "2021",
+          "first_author": "Pencil Code Collaboration",
+          "title": "The Pencil Code, a modular MPI code for partial differential equations and particles: multipurpose and multiuser-maintained",
+          "doi": "10.21105/joss.02807"
+        },
+        {
+          "bibcode": "2019MNRAS.489.4347O",
+          "year": "2019",
+          "first_author": "Oikonomou, Foteini",
+          "title": "High-energy neutrino flux from individual blazar flares",
+          "doi": "10.1093/mnras/stz2246"
+        },
+        {
+          "bibcode": "2019ICRC...36..971O",
+          "year": "2019",
+          "first_author": "Oikonomou, F.",
+          "title": "High-energy neutrinos from individual blazar flares",
+          "doi": "10.22323/1.358.0971"
+        },
+        {
+          "bibcode": "2018arXiv181208860P",
+          "year": "2018",
+          "first_author": "Pearce, Logan A.",
+          "title": "Orbital Motion of the Wide Planetary-Mass Companion GSC 6214-210 b: No Evidence for Dynamical Scattering",
+          "doi": "10.48550/arXiv.1812.08860"
+        }
+      ]
+    },
+    {
+      "name": "B4_3 J043956-1122",
+      "hhmmss": "043956",
+      "ddmm": "1122",
+      "http_status": 200,
+      "numFound": 3,
+      "docs": [
+        {
+          "bibcode": "2026OJAp....965032H",
+          "year": "2026",
+          "first_author": "Hogg, Natalie B.",
+          "title": "Line-of-sight shear in SLACS strong lenses II: validation tests with an extended sample",
+          "doi": "10.33232/001c.165032"
+        },
+        {
+          "bibcode": "2003ApJ...597..706C",
+          "year": "2003",
+          "first_author": "Chen, Hsiao-Wen",
+          "title": "The Nature of Damped Lyα Absorbing Galaxies at z &lt;= 1: A Photometric Redshift Survey of Damped Lyα Absorbers",
+          "doi": "10.1086/378635"
+        },
+        {
+          "bibcode": "1926PUSNO..10B...1.",
+          "year": "1926",
+          "first_author": "",
+          "title": "Part II. Total solar eclipses of August 30,1905, and June 8, 1918.",
+          "doi": "10.5479/ADS/bib/1926PUSNO.10B.1"
+        }
+      ]
+    },
+    {
+      "name": "B4_4 J053301-0912",
+      "hhmmss": "053301",
+      "ddmm": "0912",
+      "http_status": 200,
+      "numFound": 3,
+      "docs": [
+        {
+          "bibcode": "2006JAD....12....2B",
+          "year": "2006",
+          "first_author": "Bouzid, M. Y.",
+          "title": "Time-series photometry of the open cluster NGC1817",
+          "doi": ""
+        },
+        {
+          "bibcode": "2001MNRAS.327..249S",
+          "year": "2001",
+          "first_author": "Smith, Russell J.",
+          "title": "Streaming motions of galaxy clusters within 12 000 km s<SUP>-1</SUP> - II. New photometric data for the Fundamental Plane",
+          "doi": "10.1046/j.1365-8711.2001.04734.x"
+        },
+        {
+          "bibcode": "1990MNRAS.246..523L",
+          "year": "1990",
+          "first_author": "Lewis, B. M.",
+          "title": "Accurate positions of OH/IR stars.",
+          "doi": ""
+        }
+      ]
+    },
+    {
+      "name": "B4_5 J022133-1357",
+      "hhmmss": "022133",
+      "ddmm": "1357",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "B4_6R J015516-1448",
+      "hhmmss": "015516",
+      "ddmm": "1448",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "B7A_17 J053116-2405",
+      "hhmmss": "053116",
+      "ddmm": "2405",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "B7A_07 J011348-0510",
+      "hhmmss": "011349",
+      "ddmm": "0510",
+      "http_status": 200,
+      "numFound": 6,
+      "docs": [
+        {
+          "bibcode": "2020ApJ...898...84K",
+          "year": "2020",
+          "first_author": "Kilic, Mukremin",
+          "title": "The 100 pc White Dwarf Sample in the SDSS Footprint",
+          "doi": "10.3847/1538-4357/ab9b8d"
+        },
+        {
+          "bibcode": "2001A&A...370.1017V",
+          "year": "2001",
+          "first_author": "Viti, S.",
+          "title": "Chemical signatures of shocks in hot cores",
+          "doi": "10.1051/0004-6361:20010300"
+        },
+        {
+          "bibcode": "1998A&AS..132..341M",
+          "year": "1998",
+          "first_author": "Motch, C.",
+          "title": "Identification of selected sources from the ROSAT Galactic Plane Survey. I.",
+          "doi": "10.1051/aas:1998299"
+        },
+        {
+          "bibcode": "1993AJ....106.2524M",
+          "year": "1993",
+          "first_author": "Mendoza V., Eugenio E.",
+          "title": "A Photometric and Spectroscopic Search for Luminous High Latitude Stars",
+          "doi": "10.1086/116821"
+        },
+        {
+          "bibcode": "1976PASP...88..135L",
+          "year": "1976",
+          "first_author": "Lee, P.",
+          "title": "Photometry of some southern metal-poor stars.",
+          "doi": "10.1086/129911"
+        },
+        {
+          "bibcode": "1975ADNDT..16....1G",
+          "year": "1975",
+          "first_author": "Glendenning, N. K.",
+          "title": "Tables of Nuclear Structure Amplitudes for Two-Nucleon Transfer Involving Light Projectiles (A &lt;= 4)",
+          "doi": "10.1016/0092-640X(75)90031-5"
+        }
+      ]
+    },
+    {
+      "name": "B7A_18 J212553-3108",
+      "hhmmss": "212554",
+      "ddmm": "3108",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "B7A_19 J214848-3715",
+      "hhmmss": "214848",
+      "ddmm": "3715",
+      "http_status": 200,
+      "numFound": 1,
+      "docs": [
+        {
+          "bibcode": "2006IAUC.8741....1P",
+          "year": "2006",
+          "first_author": "Puckett, T.",
+          "title": "Supernovae 2006ed-2006en",
+          "doi": ""
+        }
+      ]
+    },
+    {
+      "name": "B7A_09 J025323-1200",
+      "hhmmss": "025324",
+      "ddmm": "1200",
+      "http_status": 200,
+      "numFound": 5,
+      "docs": [
+        {
+          "bibcode": "2022ApJ...931L..19S",
+          "year": "2022",
+          "first_author": "Salafia, Om Sharan",
+          "title": "Multiwavelength View of the Close-by GRB 190829A Sheds Light on Gamma-Ray Burst Physics",
+          "doi": "10.3847/2041-8213/ac6c28"
+        },
+        {
+          "bibcode": "2015MNRAS.454.3082W",
+          "year": "2015",
+          "first_author": "Wilczynska, Michael R.",
+          "title": "A new analysis of fine-structure constant measurements and modelling errors from quasar absorption lines",
+          "doi": "10.1093/mnras/stv2148"
+        },
+        {
+          "bibcode": "1993IAUC.5834....1G",
+          "year": "1993",
+          "first_author": "Green, D. W. E.",
+          "title": "1993 MF",
+          "doi": ""
+        },
+        {
+          "bibcode": "1989E&PSL..92...11P",
+          "year": "1989",
+          "first_author": "Palmer, M. R.",
+          "title": "The strontium isotope budget of the modern ocean",
+          "doi": "10.1016/0012-821X(89)90017-4"
+        },
+        {
+          "bibcode": "1973MNRAS.162..207C",
+          "year": "1973",
+          "first_author": "Cannon, R. D.",
+          "title": "Photometry of Southern globular clusters. I. Bright stars in OME Cen.",
+          "doi": "10.1093/mnras/162.3.207"
+        }
+      ]
+    },
+    {
+      "name": "B7A_13 J213535-1822",
+      "hhmmss": "213535",
+      "ddmm": "1822",
+      "http_status": 200,
+      "numFound": 2,
+      "docs": [
+        {
+          "bibcode": "2013ASPC..472...53D",
+          "year": "2013",
+          "first_author": "del Burgo, C.",
+          "title": "Extracting the Physical Parameters of a Sample of M-dwarfs from High-resolution Near-infrared Spectra",
+          "doi": ""
+        },
+        {
+          "bibcode": "2006A&A...446..791R",
+          "year": "2006",
+          "first_author": "Rodríguez, E.",
+          "title": "Relative abundance pattern along the profile of high redshift Damped Lyman-α systems",
+          "doi": "10.1051/0004-6361:20042504"
+        }
+      ]
+    },
+    {
+      "name": "B7A_08 J014920-1135",
+      "hhmmss": "014920",
+      "ddmm": "1135",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "B7A_12 J052546-1339",
+      "hhmmss": "052546",
+      "ddmm": "1339",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "B7A_04 J234413-1117",
+      "hhmmss": "234413",
+      "ddmm": "1117",
+      "http_status": 200,
+      "numFound": 0,
+      "docs": []
+    },
+    {
+      "name": "B4_7 J034208-0435",
+      "hhmmss": "034208",
+      "ddmm": "0435",
+      "http_status": 200,
+      "numFound": 9,
+      "docs": [
+        {
+          "bibcode": "2023E&SS...1002911V",
+          "year": "2023",
+          "first_author": "Vignesh, P. Preetham",
+          "title": "Predicting PM<SUB>2.5</SUB> Concentrations Across USA Using Machine Learning",
+          "doi": "10.1029/2023EA002911"
+        },
+        {
+          "bibcode": "2019arXiv190513197G",
+          "year": "2019",
+          "first_author": "Graham, John F.",
+          "title": "Supernovae SDSS Host Metallicity Catalog and Resulting Metallicity Distributions by SNe Type",
+          "doi": "10.48550/arXiv.1905.13197"
+        },
+        {
+          "bibcode": "2018arXiv180807178V",
+          "year": "2018",
+          "first_author": "Villarreal Hernández, Agueda C.",
+          "title": "A Search for Extended Radio Sources in 1.3 sr of the VLA Sky Survey (VLASS)",
+          "doi": "10.48550/arXiv.1808.07178"
+        },
+        {
+          "bibcode": "2001A&A...377..801H",
+          "year": "2001",
+          "first_author": "Huchtmeier, W. K.",
+          "title": "HI observations of nearby galaxies. IV. More dwarf galaxies in the southern sky",
+          "doi": "10.1051/0004-6361:20011138"
+        },
+        {
+          "bibcode": "1996ApJS..104....1P",
+          "year": "1996",
+          "first_author": "Pinkney, Jason",
+          "title": "Evaluation of Statistical Tests for Substructure in Clusters of Galaxies",
+          "doi": "10.1086/192290"
+        },
+        {
+          "bibcode": "1989ApJ...339..558A",
+          "year": "1989",
+          "first_author": "Anderson, Lawrence S.",
+          "title": "Line Blanketing without Local Thermodynamic Equilibrium. II. A Solar-Type Model in Radiative Equilibrium",
+          "doi": "10.1086/167317"
+        },
+        {
+          "bibcode": "1984ApJ...278..874A",
+          "year": "1984",
+          "first_author": "Aggarwal, K. M.",
+          "title": "Electron Excitation Rate Coefficients for Transitions from the IS21S Ground State to the 1S2S1,3S and 1S2P1,3P0 Excited States of Helium",
+          "doi": "10.1086/161856"
+        },
+        {
+          "bibcode": "1963ApJS....7..411S",
+          "year": "1963",
+          "first_author": "Sobouti, Yousef",
+          "title": "Chandrasekhar S - - and Related Functions.",
+          "doi": "10.1086/190082"
+        },
+        {
+          "bibcode": "1962AJ.....67...86B",
+          "year": "1962",
+          "first_author": "Binnendijk, L.",
+          "title": "The light variation and orbital elements of ER Orionis.",
+          "doi": "10.1086/108604"
+        }
+      ]
+    }
+  ]
+}

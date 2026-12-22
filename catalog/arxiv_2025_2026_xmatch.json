@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-21T17:43:48Z",
+  "papers": [
+    {
+      "aid": "2504.07314",
+      "label": "ASKAP_Sculptor_GRGs_2025",
+      "status": "HTML_200_VERIFIED",
+      "n_jnames_raw": 5,
+      "n_jnames_parsed": 5,
+      "n_south_dec_lt0": 5,
+      "dec_range": [
+        -24.17,
+        -22.12
+      ],
+      "hits_tight": [],
+      "hits_loose_le10am": []
+    },
+    {
+      "aid": "2611.13185",
+      "label": "LoTSS_DR3_GRGs_2026",
+      "status": "HTML_200_VERIFIED",
+      "n_jnames_raw": 2334,
+      "n_jnames_parsed": 2334,
+      "n_south_dec_lt0": 108,
+      "dec_range": [
+        -5.75,
+        83.99
+      ],
+      "hits_tight": [],
+      "hits_loose_le10am": []
+    }
+  ]
+}

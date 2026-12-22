@@ -1,0 +1,44 @@
+name,table,evidence_tier,z_ref,las_5s_as,d5_nominal_mpc,ge_1p0_nominal,P_D5_ge_0p7_note,d5_p05,d5_p50,d5_p95,P_D5_ge_0p7_gauss,P_D5_ge_1p0_gauss
+J234258.7-292203,T1_zspec,A,0.8157,,1.262,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+J023435.8-380015,T1_zspec,A,1.423,,1.556,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+J000416.7-290235,T1_zspec,B,0.5584,,0.841,NO,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+#1 J213644-0027,T1_zspec,C,1.83,207.6,1.796,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+#31 J034443-0155,T1_zspec,A,0.942,221.4,1.796,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+#12 J000312-0701,T1_zspec,A,0.6792,189.4,1.376,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+#7 J000338-0211,T1_zspec,A,0.793,158.0,1.217,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+#3 J021152-2922,T1_zspec,B,1.0539,132.4,1.102,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+#29 J215915-0211,T1_zspec,A,0.3057,225.4,1.05,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+#13 J023749-0314,T1_zspec,B,0.3713,174.2,0.922,NO,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+M11 J215947-0048,T1_zspec,B,0.7376,340.76,2.557,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+M12 J002909-0404,T1_zspec,C,1.918,268.1,2.31,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+M1 J004059-0651,T1_zspec,A,0.351,377.78,1.929,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+N12 J015029-0245,T1_zspec,A,0.8135,218.3,1.696,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+#18 J39.76-8.28,T1_zspec,B,0.4841,196.3,1.214,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+N6 J020702-2718,T1_zspec,A,0.2087,305.0,1.074,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+M5R J050416-3428,T1_zspec,A,0.3096,335.5,1.576,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+B3_4 J021813-2829,T1_zspec,C,0.894,254.9,2.038,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+B3_14 J010200-0921,T1_zspec,A,1.2739,115.0,0.987,NO,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+B3_11 J024505-0842,T1_zspec,C,1.2384,87.39,0.747,NO,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+B4_1 J021240-0839,T1_zspec,A,0.88656,126.0,1.005,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+B4_2 J011012-0310,T1_zspec,A,0.2084,267.62,0.942,NO,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+B5C_04 J024310-0304,T1_zspec,A,0.4728,192.7,1.176,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+B5C_02 J210806-0016,T1_zspec,A,0.4923,167.7,1.047,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+B5C_01 J021823-0819,T1_zspec,A,0.5867,132.2,0.901,NO,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+B6C_06 J020318-0356,T1_zspec,B,0.2931,293.8,1.329,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+B6C_10 J211135-0035,T1_zspec,A,0.465,178.5,1.08,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+B6C_01 J235053-0632,T1_zspec,A,0.6854,254.4,1.856,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+B7A_01 J223259-0200,T1_zspec,A,1.72020,188.0,1.631,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+J034021.6-311352,T2_zphot,B,0.336±0.027,,0.885,NO,No D22 error — sensitivity scenario only (no Gaussian P),,,,UNAVAILABLE,UNAVAILABLE
+J003132.1-201021,T2_zphot,B,0.694±0.065,,0.867,NO,No D22 error — sensitivity scenario only (no Gaussian P),,,,UNAVAILABLE,UNAVAILABLE
+B4_3 J043956-1122,T2_zphot,C,0.508±0.088,256.23,1.612,YES,Gaussian D22=0.508±0.088 (non-Gaussian outlier caveat),1.337,1.624,1.829,1.0000,0.9988
+B4_4 J053301-0912,T2_zphot,B,0.300,290.7,1.336,YES,No D22 error — sensitivity scenario only (no Gaussian P),,,,UNAVAILABLE,UNAVAILABLE
+B4_5 J022133-1357,T2_zphot,B,1.396±0.289,127.7,1.098,YES,Gaussian D22=1.396±0.289 (non-Gaussian outlier caveat),1.029,1.103,1.110,0.9997,0.9733
+B4_6R J015516-1448,T2_zphot,B,1.800,115.1,0.997,NO,Gaussian D22=1.426±0.416 (non-Gaussian outlier caveat),0.869,0.991,1.000,0.9894,0.0863
+B7A_17 J053116-2405,T2_zphot,C,1.8,192.4,1.665,YES,Gaussian D22=0.442±0.340 (non-Gaussian outlier caveat),0.312,1.187,1.592,0.8270,0.6565
+B7A_07 J011348-0510,T2_zphot,C,1.0,284.2,2.339,YES,Gaussian D22=1.228±0.222 (non-Gaussian outlier caveat),2.250,2.428,2.469,1.0000,1.0000
+B7A_18 J212553-3108,T2_zphot,B,1.0,311.1,2.561,YES,No D22 error — sensitivity scenario only (no Gaussian P),,,,UNAVAILABLE,UNAVAILABLE
+B7A_19 J214848-3715,T2_zphot,B,1.3,233.7,2.01,YES,No D22 error — sensitivity scenario only (no Gaussian P),,,,UNAVAILABLE,UNAVAILABLE
+B7A_09 J025323-1200,T2_zphot,B,1.3,161.3,1.387,YES,Gaussian D22=0.758±0.298 (non-Gaussian outlier caveat),0.715,1.225,1.381,0.9534,0.8272
+B7A_13 J213535-1822,T2_zphot,B,0.4,231.1,1.281,YES,No D22 error — sensitivity scenario only (no Gaussian P),,,,UNAVAILABLE,UNAVAILABLE
+B7A_08 J014920-1135,T2_zphot,B,0.6,144.9,0.998,NO,Gaussian D22=0.829±0.352 (non-Gaussian outlier caveat),0.640,1.136,1.254,0.9347,0.7490
+B7A_12 J052546-1339,T2_zphot,B,0.2,305.0,1.04,YES,No D22 error — sensitivity scenario only (no Gaussian P),,,,UNAVAILABLE,UNAVAILABLE

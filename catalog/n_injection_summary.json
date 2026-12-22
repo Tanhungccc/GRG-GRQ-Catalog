@@ -1,0 +1,10 @@
+{
+  "seed": 20261223,
+  "n_ensemble": 1000,
+  "exact_completeness": 0.72,
+  "hijack_rate": 0.102,
+  "fail_thr_rate": 0.079,
+  "fail_geo_rate": 0.099,
+  "note": "Catalog-level Track C completeness given an eligible z_spec core in EMU-79; does NOT measure purity, host-ID error, optical spectroscopic completeness, or pixel-bridge morphology.",
+  "runtime_sec": 1.4
+}

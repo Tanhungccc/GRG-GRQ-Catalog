@@ -1,0 +1,1078 @@
+{
+  "endpoint": "https://api.adsabs.harvard.edu/v1/search/query",
+  "utc": "2026-12-21T18:02:10Z",
+  "n_targets": 45,
+  "n_http_200": 45,
+  "n_with_any_hit": 12,
+  "n_with_radio_kw_hit": 5,
+  "token_stored": false,
+  "results": [
+    {
+      "name": "J234258.7-292203",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"2342 -2922\" OR full:\"2342-2922\" OR full:\"234259-2922\" OR full:\"J2342-2922\" OR full:\"J234259-2922\")",
+      "aliases": [
+        "\"2342 -2922\"",
+        "\"2342-2922\"",
+        "\"234259-2922\"",
+        "\"J2342-2922\"",
+        "\"J234259-2922\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "J023435.8-380015",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"0234 -3800\" OR full:\"0234-3800\" OR full:\"023436-3800\" OR full:\"6dFGS gJ023435.8-380015\" OR full:\"J0234-3800\" OR full:\"J023436-3800\")",
+      "aliases": [
+        "\"0234 -3800\"",
+        "\"0234-3800\"",
+        "\"023436-3800\"",
+        "\"6dFGS gJ023435.8-380015\"",
+        "\"J0234-3800\"",
+        "\"J023436-3800\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "J000416.7-290235",
+      "group": "T1_zspec",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"0004 -2902\" OR full:\"0004-2902\" OR full:\"000417-2902\" OR full:\"J0004-2902\" OR full:\"J000417-2902\")",
+      "aliases": [
+        "\"0004 -2902\"",
+        "\"0004-2902\"",
+        "\"000417-2902\"",
+        "\"J0004-2902\"",
+        "\"J000417-2902\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "#1 J213644-0027",
+      "group": "T1_zspec",
+      "tier": "C",
+      "query": "collection:astronomy (full:\"2136 -0027\" OR full:\"2136-0027\" OR full:\"213644-0027\" OR full:\"213645-0027\" OR full:\"J2136-0027\" OR full:\"J213644-0027\" OR full:\"J213645-0027\" OR full:\"SDSS J213644.52-002752.1\")",
+      "aliases": [
+        "\"2136 -0027\"",
+        "\"2136-0027\"",
+        "\"213644-0027\"",
+        "\"213645-0027\"",
+        "\"J2136-0027\"",
+        "\"J213644-0027\"",
+        "\"J213645-0027\"",
+        "\"SDSS J213644.52-002752.1\""
+      ],
+      "http_status": 200,
+      "numFound": 1,
+      "n_returned": 1,
+      "n_radio_kw": 0,
+      "docs": [
+        {
+          "bibcode": "2000IBVS.4891....1S",
+          "year": "2000",
+          "doctype": "article",
+          "pub": "Information Bulletin on Variable Stars",
+          "doi": "",
+          "first_author": "Skiff, Brian A.",
+          "title": "Photometry of Stars in the Field of BF Cygni",
+          "radio_kw_hit": false
+        }
+      ]
+    },
+    {
+      "name": "#31 J034443-0155",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"0344 -0155\" OR full:\"0344-0155\" OR full:\"034443-0155\" OR full:\"034444-0155\" OR full:\"6dFGS gJ034443.6-015525\" OR full:\"J0344-0155\" OR full:\"J034443-0155\" OR full:\"J034444-0155\")",
+      "aliases": [
+        "\"0344 -0155\"",
+        "\"0344-0155\"",
+        "\"034443-0155\"",
+        "\"034444-0155\"",
+        "\"6dFGS gJ034443.6-015525\"",
+        "\"J0344-0155\"",
+        "\"J034443-0155\"",
+        "\"J034444-0155\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "#12 J000312-0701",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"0003 -0701\" OR full:\"0003-0701\" OR full:\"000312-0701\" OR full:\"J0003-0701\" OR full:\"J000312-0701\")",
+      "aliases": [
+        "\"0003 -0701\"",
+        "\"0003-0701\"",
+        "\"000312-0701\"",
+        "\"J0003-0701\"",
+        "\"J000312-0701\""
+      ],
+      "http_status": 200,
+      "numFound": 1,
+      "n_returned": 1,
+      "n_radio_kw": 0,
+      "docs": [
+        {
+          "bibcode": "2022RSPSA.47820109L",
+          "year": "2022",
+          "doctype": "article",
+          "pub": "Proceedings of the Royal Society of London Series A",
+          "doi": "10.1098/rspa.2022.0109",
+          "first_author": "Lockwood, Michael",
+          "title": "Reviewers in 2021",
+          "radio_kw_hit": false
+        }
+      ]
+    },
+    {
+      "name": "#7 J000338-0211",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"0003 -0211\" OR full:\"0003-0211\" OR full:\"000338-0211\" OR full:\"000339-0211\" OR full:\"J0003-0211\" OR full:\"J000338-0211\" OR full:\"J000339-0211\")",
+      "aliases": [
+        "\"0003 -0211\"",
+        "\"0003-0211\"",
+        "\"000338-0211\"",
+        "\"000339-0211\"",
+        "\"J0003-0211\"",
+        "\"J000338-0211\"",
+        "\"J000339-0211\""
+      ],
+      "http_status": 200,
+      "numFound": 1,
+      "n_returned": 1,
+      "n_radio_kw": 0,
+      "docs": [
+        {
+          "bibcode": "1972AD......4..301F",
+          "year": "1972",
+          "doctype": "article",
+          "pub": "Atomic Data",
+          "doi": "10.1016/S0092-640X(72)80008-1",
+          "first_author": "Fischer, C. F.",
+          "title": "Average-Energy-of-Configuration Hartree-Fock Result for the Atoms Helium to Radon",
+          "radio_kw_hit": false
+        }
+      ]
+    },
+    {
+      "name": "#3 J021152-2922",
+      "group": "T1_zspec",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"0211 -2922\" OR full:\"0211-2922\" OR full:\"021152-2922\" OR full:\"J0211-2922\" OR full:\"J021152-2922\")",
+      "aliases": [
+        "\"0211 -2922\"",
+        "\"0211-2922\"",
+        "\"021152-2922\"",
+        "\"J0211-2922\"",
+        "\"J021152-2922\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "#29 J215915-0211",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"2159 -0211\" OR full:\"2159-0211\" OR full:\"215915-0211\" OR full:\"215916-0211\" OR full:\"J2159-0211\" OR full:\"J215915-0211\" OR full:\"J215916-0211\")",
+      "aliases": [
+        "\"2159 -0211\"",
+        "\"2159-0211\"",
+        "\"215915-0211\"",
+        "\"215916-0211\"",
+        "\"J2159-0211\"",
+        "\"J215915-0211\"",
+        "\"J215916-0211\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "#13 J023749-0314",
+      "group": "T1_zspec",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"0237 -0314\" OR full:\"0237-0314\" OR full:\"023749-0314\" OR full:\"023750-0314\" OR full:\"J0237-0314\" OR full:\"J023749-0314\" OR full:\"J023750-0314\")",
+      "aliases": [
+        "\"0237 -0314\"",
+        "\"0237-0314\"",
+        "\"023749-0314\"",
+        "\"023750-0314\"",
+        "\"J0237-0314\"",
+        "\"J023749-0314\"",
+        "\"J023750-0314\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "M11 J215947-0048",
+      "group": "T1_zspec",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"2159 -0048\" OR full:\"2159-0048\" OR full:\"215947-0048\" OR full:\"J2159-0048\" OR full:\"J215947-0048\")",
+      "aliases": [
+        "\"2159 -0048\"",
+        "\"2159-0048\"",
+        "\"215947-0048\"",
+        "\"J2159-0048\"",
+        "\"J215947-0048\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "M12 J002909-0404",
+      "group": "T1_zspec",
+      "tier": "C",
+      "query": "collection:astronomy (full:\"0029 -0404\" OR full:\"0029-0404\" OR full:\"002909-0404\" OR full:\"J0029-0404\" OR full:\"J002909-0404\" OR full:\"SDSS J002909.15-040436.6\")",
+      "aliases": [
+        "\"0029 -0404\"",
+        "\"0029-0404\"",
+        "\"002909-0404\"",
+        "\"J0029-0404\"",
+        "\"J002909-0404\"",
+        "\"SDSS J002909.15-040436.6\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "M1 J004059-0651",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"004059-0651\" OR full:\"0041 -0651\" OR full:\"0041-0651\" OR full:\"004100-0651\" OR full:\"J0040-0651\" OR full:\"J004059-0651\" OR full:\"J0041-0651\" OR full:\"J004100-0651\" OR full:\"SDSS J004059.51-065101.5\")",
+      "aliases": [
+        "\"004059-0651\"",
+        "\"0041 -0651\"",
+        "\"0041-0651\"",
+        "\"004100-0651\"",
+        "\"J0040-0651\"",
+        "\"J004059-0651\"",
+        "\"J0041-0651\"",
+        "\"J004100-0651\"",
+        "\"SDSS J004059.51-065101.5\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "N12 J015029-0245",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"0150 -0245\" OR full:\"0150-0245\" OR full:\"015029-0245\" OR full:\"015030-0245\" OR full:\"J0150-0245\" OR full:\"J015029-0245\" OR full:\"J015030-0245\")",
+      "aliases": [
+        "\"0150 -0245\"",
+        "\"0150-0245\"",
+        "\"015029-0245\"",
+        "\"015030-0245\"",
+        "\"J0150-0245\"",
+        "\"J015029-0245\"",
+        "\"J015030-0245\""
+      ],
+      "http_status": 200,
+      "numFound": 2,
+      "n_returned": 2,
+      "n_radio_kw": 0,
+      "docs": [
+        {
+          "bibcode": "2016MNRAS.462S..45E",
+          "year": "2016",
+          "doctype": "article",
+          "pub": "Monthly Notices of the Royal Astronomical Society",
+          "doi": "10.1093/mnras/stw2112",
+          "first_author": "Edberg, Niklas J. T.",
+          "title": "CME impact on comet 67P/Churyumov-Gerasimenko",
+          "radio_kw_hit": false
+        },
+        {
+          "bibcode": "1963ApJS....7..411S",
+          "year": "1963",
+          "doctype": "article",
+          "pub": "The Astrophysical Journal Supplement Series",
+          "doi": "10.1086/190082",
+          "first_author": "Sobouti, Yousef",
+          "title": "Chandrasekhar S - - and Related Functions.",
+          "radio_kw_hit": false
+        }
+      ]
+    },
+    {
+      "name": "#18 J39.76-8.28",
+      "group": "T1_zspec",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"0239 -0816\" OR full:\"0239-0816\" OR full:\"023901-0816\" OR full:\"J0239-0816\" OR full:\"J023901-0816\")",
+      "aliases": [
+        "\"0239 -0816\"",
+        "\"0239-0816\"",
+        "\"023901-0816\"",
+        "\"J0239-0816\"",
+        "\"J023901-0816\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "N6 J020702-2718",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"0207 -2718\" OR full:\"0207-2718\" OR full:\"020702-2718\" OR full:\"020703-2718\" OR full:\"J0207-2718\" OR full:\"J020702-2718\" OR full:\"J020703-2718\")",
+      "aliases": [
+        "\"0207 -2718\"",
+        "\"0207-2718\"",
+        "\"020702-2718\"",
+        "\"020703-2718\"",
+        "\"J0207-2718\"",
+        "\"J020702-2718\"",
+        "\"J020703-2718\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "M5R J050416-3428",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"0504 -3428\" OR full:\"0504-3428\" OR full:\"050416-3428\" OR full:\"6dFGS gJ050416.2-342844\" OR full:\"J0504-3428\" OR full:\"J050416-3428\")",
+      "aliases": [
+        "\"0504 -3428\"",
+        "\"0504-3428\"",
+        "\"050416-3428\"",
+        "\"6dFGS gJ050416.2-342844\"",
+        "\"J0504-3428\"",
+        "\"J050416-3428\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B3_4 J021813-2829",
+      "group": "T1_zspec",
+      "tier": "C",
+      "query": "collection:astronomy (full:\"0218 -2829\" OR full:\"0218-2829\" OR full:\"021813-2829\" OR full:\"J0218-2829\" OR full:\"J021813-2829\")",
+      "aliases": [
+        "\"0218 -2829\"",
+        "\"0218-2829\"",
+        "\"021813-2829\"",
+        "\"J0218-2829\"",
+        "\"J021813-2829\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B3_14 J010200-0921",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"0102 -0921\" OR full:\"0102-0921\" OR full:\"010200-0921\" OR full:\"J0102-0921\" OR full:\"J010200-0921\")",
+      "aliases": [
+        "\"0102 -0921\"",
+        "\"0102-0921\"",
+        "\"010200-0921\"",
+        "\"J0102-0921\"",
+        "\"J010200-0921\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B3_11 J024505-0842",
+      "group": "T1_zspec",
+      "tier": "C",
+      "query": "collection:astronomy (full:\"0245 -0842\" OR full:\"0245-0842\" OR full:\"024505-0842\" OR full:\"024506-0842\" OR full:\"J0245-0842\" OR full:\"J024505-0842\" OR full:\"J024506-0842\")",
+      "aliases": [
+        "\"0245 -0842\"",
+        "\"0245-0842\"",
+        "\"024505-0842\"",
+        "\"024506-0842\"",
+        "\"J0245-0842\"",
+        "\"J024505-0842\"",
+        "\"J024506-0842\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B4_1 J021240-0839",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"0212 -0839\" OR full:\"0212-0839\" OR full:\"021240-0839\" OR full:\"021241-0839\" OR full:\"J0212-0839\" OR full:\"J021240-0839\" OR full:\"J021241-0839\" OR full:\"SDSS J021240.60-083911.2\")",
+      "aliases": [
+        "\"0212 -0839\"",
+        "\"0212-0839\"",
+        "\"021240-0839\"",
+        "\"021241-0839\"",
+        "\"J0212-0839\"",
+        "\"J021240-0839\"",
+        "\"J021241-0839\"",
+        "\"SDSS J021240.60-083911.2\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B4_2 J011012-0310",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"0110 -0310\" OR full:\"0110-0310\" OR full:\"011012-0310\" OR full:\"J0110-0310\" OR full:\"J011012-0310\")",
+      "aliases": [
+        "\"0110 -0310\"",
+        "\"0110-0310\"",
+        "\"011012-0310\"",
+        "\"J0110-0310\"",
+        "\"J011012-0310\""
+      ],
+      "http_status": 200,
+      "numFound": 5,
+      "n_returned": 5,
+      "n_radio_kw": 1,
+      "docs": [
+        {
+          "bibcode": "2026A&A...707A..12L",
+          "year": "2026",
+          "doctype": "article",
+          "pub": "Astronomy and Astrophysics",
+          "doi": "10.1051/0004-6361/202558094",
+          "first_author": "Lavasa, E.",
+          "title": "Multi-spacecraft constraints on relativistic solar energetic particle transport in the widespread 28 October 2021 event",
+          "radio_kw_hit": false
+        },
+        {
+          "bibcode": "2018JATIS...4a1003T",
+          "year": "2018",
+          "doctype": "article",
+          "pub": "Journal of Astronomical Telescopes, Instruments, and Systems",
+          "doi": "10.1117/1.JATIS.4.1.011003",
+          "first_author": "Tatischeff, Vincent",
+          "title": "e-ASTROGAM mission: a major step forward for gamma-ray polarimetry",
+          "radio_kw_hit": false
+        },
+        {
+          "bibcode": "2016JATIS...2a1003K",
+          "year": "2016",
+          "doctype": "article",
+          "pub": "Journal of Astronomical Telescopes, Instruments, and Systems",
+          "doi": "10.1117/1.JATIS.2.1.011003",
+          "first_author": "Krist, John",
+          "title": "Numerical modeling of the proposed WFIRST-AFTA coronagraphs and their predicted performances",
+          "radio_kw_hit": false
+        },
+        {
+          "bibcode": "2015PhRvD..91b4001I",
+          "year": "2015",
+          "doctype": "article",
+          "pub": "Physical Review D",
+          "doi": "10.1103/PhysRevD.91.024001",
+          "first_author": "Idrisy, Ashikuzzaman",
+          "title": "R -mode frequencies of slowly rotating relativistic neutron stars with realistic equations of state",
+          "radio_kw_hit": false
+        },
+        {
+          "bibcode": "1987JMoSp.121...75C",
+          "year": "1987",
+          "doctype": "article",
+          "pub": "Journal of Molecular Spectroscopy",
+          "doi": "10.1016/0022-2852(87)90172-X",
+          "first_author": "Choe, J.-I.",
+          "title": "Fourier transform spectra of the 2100-cm<SUP>-1</SUP> bands of HCN",
+          "radio_kw_hit": true
+        }
+      ]
+    },
+    {
+      "name": "B5C_04 J024310-0304",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"0243 -0304\" OR full:\"0243-0304\" OR full:\"024310-0304\" OR full:\"024311-0304\" OR full:\"J0243-0304\" OR full:\"J024310-0304\" OR full:\"J024311-0304\")",
+      "aliases": [
+        "\"0243 -0304\"",
+        "\"0243-0304\"",
+        "\"024310-0304\"",
+        "\"024311-0304\"",
+        "\"J0243-0304\"",
+        "\"J024310-0304\"",
+        "\"J024311-0304\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B5C_02 J210806-0016",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"2108 -0016\" OR full:\"2108-0016\" OR full:\"210806-0016\" OR full:\"J2108-0016\" OR full:\"J210806-0016\")",
+      "aliases": [
+        "\"2108 -0016\"",
+        "\"2108-0016\"",
+        "\"210806-0016\"",
+        "\"J2108-0016\"",
+        "\"J210806-0016\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B5C_01 J021823-0819",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"0218 -0819\" OR full:\"0218-0819\" OR full:\"021823-0819\" OR full:\"021824-0819\" OR full:\"J0218-0819\" OR full:\"J021823-0819\" OR full:\"J021824-0819\")",
+      "aliases": [
+        "\"0218 -0819\"",
+        "\"0218-0819\"",
+        "\"021823-0819\"",
+        "\"021824-0819\"",
+        "\"J0218-0819\"",
+        "\"J021823-0819\"",
+        "\"J021824-0819\""
+      ],
+      "http_status": 200,
+      "numFound": 1,
+      "n_returned": 1,
+      "n_radio_kw": 0,
+      "docs": [
+        {
+          "bibcode": "2012MNRAS.427.1666B",
+          "year": "2012",
+          "doctype": "article",
+          "pub": "Monthly Notices of the Royal Astronomical Society",
+          "doi": "10.1111/j.1365-2966.2012.22087.x",
+          "first_author": "Bruce, V. A.",
+          "title": "The morphologies of massive galaxies at 1 &lt; z &lt; 3 in the CANDELS-UDS field: compact bulges, and the rise and fall of massive discs",
+          "radio_kw_hit": false
+        }
+      ]
+    },
+    {
+      "name": "B6C_06 J020318-0356",
+      "group": "T1_zspec",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"0203 -0356\" OR full:\"0203-0356\" OR full:\"020318-0356\" OR full:\"020319-0356\" OR full:\"J0203-0356\" OR full:\"J020318-0356\" OR full:\"J020319-0356\" OR full:\"SDSS J020318.94-035618.7\")",
+      "aliases": [
+        "\"0203 -0356\"",
+        "\"0203-0356\"",
+        "\"020318-0356\"",
+        "\"020319-0356\"",
+        "\"J0203-0356\"",
+        "\"J020318-0356\"",
+        "\"J020319-0356\"",
+        "\"SDSS J020318.94-035618.7\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B6C_10 J211135-0035",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"2111 -0035\" OR full:\"2111-0035\" OR full:\"211135-0035\" OR full:\"J2111-0035\" OR full:\"J211135-0035\" OR full:\"SDSS J211135.45-003506.5\")",
+      "aliases": [
+        "\"2111 -0035\"",
+        "\"2111-0035\"",
+        "\"211135-0035\"",
+        "\"J2111-0035\"",
+        "\"J211135-0035\"",
+        "\"SDSS J211135.45-003506.5\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B6C_01 J235053-0632",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"2350 -0632\" OR full:\"2350-0632\" OR full:\"235053-0632\" OR full:\"J2350-0632\" OR full:\"J235053-0632\")",
+      "aliases": [
+        "\"2350 -0632\"",
+        "\"2350-0632\"",
+        "\"235053-0632\"",
+        "\"J2350-0632\"",
+        "\"J235053-0632\""
+      ],
+      "http_status": 200,
+      "numFound": 1,
+      "n_returned": 1,
+      "n_radio_kw": 0,
+      "docs": [
+        {
+          "bibcode": "1991ApJS...75....1B",
+          "year": "1991",
+          "doctype": "article",
+          "pub": "The Astrophysical Journal Supplement Series",
+          "doi": "10.1086/191529",
+          "first_author": "Becker, Robert H.",
+          "title": "A New Catalog of 53,522 4.85 GHz Sources",
+          "radio_kw_hit": false
+        }
+      ]
+    },
+    {
+      "name": "B7A_01 J223259-0200",
+      "group": "T1_zspec",
+      "tier": "A",
+      "query": "collection:astronomy (full:\"2232 -0200\" OR full:\"2232-0200\" OR full:\"223259-0200\" OR full:\"J2232-0200\" OR full:\"J223259-0200\")",
+      "aliases": [
+        "\"2232 -0200\"",
+        "\"2232-0200\"",
+        "\"223259-0200\"",
+        "\"J2232-0200\"",
+        "\"J223259-0200\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "J034021.6-311352",
+      "group": "T2_zphot",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"0340 -3113\" OR full:\"0340-3113\" OR full:\"034022-3113\" OR full:\"BPM2022\" OR full:\"J0340-3113\" OR full:\"J034022-3113\")",
+      "aliases": [
+        "\"0340 -3113\"",
+        "\"0340-3113\"",
+        "\"034022-3113\"",
+        "\"BPM2022\"",
+        "\"J0340-3113\"",
+        "\"J034022-3113\""
+      ],
+      "http_status": 200,
+      "numFound": 1,
+      "n_returned": 1,
+      "n_radio_kw": 0,
+      "docs": [
+        {
+          "bibcode": "2022zndo...6396859S",
+          "year": "2022",
+          "doctype": "software",
+          "pub": "Zenodo",
+          "doi": "10.5281/zenodo.6396859",
+          "first_author": "Stessaris",
+          "title": "stessaris/negdis-experiments: BPM2022 code",
+          "radio_kw_hit": false
+        }
+      ]
+    },
+    {
+      "name": "J003132.1-201021",
+      "group": "T2_zphot",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"0031 -2010\" OR full:\"0031-2010\" OR full:\"003132-2010\" OR full:\"J0031-2010\" OR full:\"J003132-2010\")",
+      "aliases": [
+        "\"0031 -2010\"",
+        "\"0031-2010\"",
+        "\"003132-2010\"",
+        "\"J0031-2010\"",
+        "\"J003132-2010\""
+      ],
+      "http_status": 200,
+      "numFound": 2,
+      "n_returned": 2,
+      "n_radio_kw": 1,
+      "docs": [
+        {
+          "bibcode": "2014JPlPh..80..147W",
+          "year": "2014",
+          "doctype": "article",
+          "pub": "Journal of Plasma Physics",
+          "doi": "10.1017/S0022377813001013",
+          "first_author": "Webb, G. M.",
+          "title": "Ion acoustic traveling waves",
+          "radio_kw_hit": true
+        },
+        {
+          "bibcode": "2014MNRAS.438.2395W",
+          "year": "2014",
+          "doctype": "article",
+          "pub": "Monthly Notices of the Royal Astronomical Society",
+          "doi": "10.1093/mnras/stt2356",
+          "first_author": "Wilson, P. A.",
+          "title": "A search for methane in the atmosphere of GJ 1214b via GTC narrow-band transmission spectrophotometry",
+          "radio_kw_hit": false
+        }
+      ]
+    },
+    {
+      "name": "B4_3 J043956-1122",
+      "group": "T2_zphot",
+      "tier": "C",
+      "query": "collection:astronomy (full:\"0439 -1122\" OR full:\"0439-1122\" OR full:\"043956-1122\" OR full:\"J0439-1122\" OR full:\"J043956-1122\")",
+      "aliases": [
+        "\"0439 -1122\"",
+        "\"0439-1122\"",
+        "\"043956-1122\"",
+        "\"J0439-1122\"",
+        "\"J043956-1122\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B4_4 J053301-0912",
+      "group": "T2_zphot",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"0533 -0912\" OR full:\"0533-0912\" OR full:\"053301-0912\" OR full:\"J0533-0912\" OR full:\"J053301-0912\")",
+      "aliases": [
+        "\"0533 -0912\"",
+        "\"0533-0912\"",
+        "\"053301-0912\"",
+        "\"J0533-0912\"",
+        "\"J053301-0912\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B4_5 J022133-1357",
+      "group": "T2_zphot",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"0221 -1357\" OR full:\"0221-1357\" OR full:\"022133-1357\" OR full:\"J0221-1357\" OR full:\"J022133-1357\")",
+      "aliases": [
+        "\"0221 -1357\"",
+        "\"0221-1357\"",
+        "\"022133-1357\"",
+        "\"J0221-1357\"",
+        "\"J022133-1357\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B4_6R J015516-1448",
+      "group": "T2_zphot",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"0155 -1448\" OR full:\"0155-1448\" OR full:\"015516-1448\" OR full:\"J0155-1448\" OR full:\"J015516-1448\")",
+      "aliases": [
+        "\"0155 -1448\"",
+        "\"0155-1448\"",
+        "\"015516-1448\"",
+        "\"J0155-1448\"",
+        "\"J015516-1448\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B7A_17 J053116-2405",
+      "group": "T2_zphot",
+      "tier": "C",
+      "query": "collection:astronomy (full:\"0531 -2405\" OR full:\"0531-2405\" OR full:\"053116-2405\" OR full:\"J0531-2405\" OR full:\"J053116-2405\")",
+      "aliases": [
+        "\"0531 -2405\"",
+        "\"0531-2405\"",
+        "\"053116-2405\"",
+        "\"J0531-2405\"",
+        "\"J053116-2405\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B7A_07 J011348-0510",
+      "group": "T2_zphot",
+      "tier": "C",
+      "query": "collection:astronomy (full:\"0113 -0510\" OR full:\"0113-0510\" OR full:\"011348-0510\" OR full:\"011349-0510\" OR full:\"J0113-0510\" OR full:\"J011348-0510\" OR full:\"J011349-0510\")",
+      "aliases": [
+        "\"0113 -0510\"",
+        "\"0113-0510\"",
+        "\"011348-0510\"",
+        "\"011349-0510\"",
+        "\"J0113-0510\"",
+        "\"J011348-0510\"",
+        "\"J011349-0510\""
+      ],
+      "http_status": 200,
+      "numFound": 2,
+      "n_returned": 2,
+      "n_radio_kw": 1,
+      "docs": [
+        {
+          "bibcode": "2020ApJ...898...84K",
+          "year": "2020",
+          "doctype": "article",
+          "pub": "The Astrophysical Journal",
+          "doi": "10.3847/1538-4357/ab9b8d",
+          "first_author": "Kilic, Mukremin",
+          "title": "The 100 pc White Dwarf Sample in the SDSS Footprint",
+          "radio_kw_hit": true
+        },
+        {
+          "bibcode": "2006A&A...455..659A",
+          "year": "2006",
+          "doctype": "article",
+          "pub": "Astronomy and Astrophysics",
+          "doi": "10.1051/0004-6361:20065049",
+          "first_author": "Aungwerojwit, A.",
+          "title": "Dwarf novae in the Hamburg quasar survey: rarer than expected",
+          "radio_kw_hit": false
+        }
+      ]
+    },
+    {
+      "name": "B7A_18 J212553-3108",
+      "group": "T2_zphot",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"2125 -3108\" OR full:\"2125-3108\" OR full:\"212553-3108\" OR full:\"212554-3108\" OR full:\"J2125-3108\" OR full:\"J212553-3108\" OR full:\"J212554-3108\")",
+      "aliases": [
+        "\"2125 -3108\"",
+        "\"2125-3108\"",
+        "\"212553-3108\"",
+        "\"212554-3108\"",
+        "\"J2125-3108\"",
+        "\"J212553-3108\"",
+        "\"J212554-3108\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B7A_19 J214848-3715",
+      "group": "T2_zphot",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"2148 -3715\" OR full:\"2148-3715\" OR full:\"214848-3715\" OR full:\"J2148-3715\" OR full:\"J214848-3715\")",
+      "aliases": [
+        "\"2148 -3715\"",
+        "\"2148-3715\"",
+        "\"214848-3715\"",
+        "\"J2148-3715\"",
+        "\"J214848-3715\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B7A_09 J025323-1200",
+      "group": "T2_zphot",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"0253 -1200\" OR full:\"0253-1200\" OR full:\"025323-1200\" OR full:\"025324-1200\" OR full:\"J0253-1200\" OR full:\"J025323-1200\" OR full:\"J025324-1200\" OR full:\"NVSS J025323-120028\")",
+      "aliases": [
+        "\"0253 -1200\"",
+        "\"0253-1200\"",
+        "\"025323-1200\"",
+        "\"025324-1200\"",
+        "\"J0253-1200\"",
+        "\"J025323-1200\"",
+        "\"J025324-1200\"",
+        "\"NVSS J025323-120028\""
+      ],
+      "http_status": 200,
+      "numFound": 2,
+      "n_returned": 2,
+      "n_radio_kw": 1,
+      "docs": [
+        {
+          "bibcode": "2022ApJ...931L..19S",
+          "year": "2022",
+          "doctype": "article",
+          "pub": "The Astrophysical Journal Letters",
+          "doi": "10.3847/2041-8213/ac6c28",
+          "first_author": "Salafia, Om Sharan",
+          "title": "Multiwavelength View of the Close-by GRB 190829A Sheds Light on Gamma-Ray Burst Physics",
+          "radio_kw_hit": true
+        },
+        {
+          "bibcode": "1973MNRAS.162..207C",
+          "year": "1973",
+          "doctype": "article",
+          "pub": "Monthly Notices of the Royal Astronomical Society",
+          "doi": "10.1093/mnras/162.3.207",
+          "first_author": "Cannon, R. D.",
+          "title": "Photometry of Southern globular clusters. I. Bright stars in OME Cen.",
+          "radio_kw_hit": false
+        }
+      ]
+    },
+    {
+      "name": "B7A_13 J213535-1822",
+      "group": "T2_zphot",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"2135 -1822\" OR full:\"2135-1822\" OR full:\"213535-1822\" OR full:\"J2135-1822\" OR full:\"J213535-1822\")",
+      "aliases": [
+        "\"2135 -1822\"",
+        "\"2135-1822\"",
+        "\"213535-1822\"",
+        "\"J2135-1822\"",
+        "\"J213535-1822\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B7A_08 J014920-1135",
+      "group": "T2_zphot",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"0149 -1135\" OR full:\"0149-1135\" OR full:\"014920-1135\" OR full:\"J0149-1135\" OR full:\"J014920-1135\")",
+      "aliases": [
+        "\"0149 -1135\"",
+        "\"0149-1135\"",
+        "\"014920-1135\"",
+        "\"J0149-1135\"",
+        "\"J014920-1135\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B7A_12 J052546-1339",
+      "group": "T2_zphot",
+      "tier": "B",
+      "query": "collection:astronomy (full:\"0525 -1339\" OR full:\"0525-1339\" OR full:\"052546-1339\" OR full:\"J0525-1339\" OR full:\"J052546-1339\")",
+      "aliases": [
+        "\"0525 -1339\"",
+        "\"0525-1339\"",
+        "\"052546-1339\"",
+        "\"J0525-1339\"",
+        "\"J052546-1339\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B7A_04 J234413-1117",
+      "group": "DEMOTED_HOLD",
+      "tier": "HOLD",
+      "query": "collection:astronomy (full:\"2344 -1117\" OR full:\"2344-1117\" OR full:\"234413-1117\" OR full:\"J2344-1117\" OR full:\"J234413-1117\")",
+      "aliases": [
+        "\"2344 -1117\"",
+        "\"2344-1117\"",
+        "\"234413-1117\"",
+        "\"J2344-1117\"",
+        "\"J234413-1117\""
+      ],
+      "http_status": 200,
+      "numFound": 0,
+      "n_returned": 0,
+      "n_radio_kw": 0,
+      "docs": []
+    },
+    {
+      "name": "B4_7 J034208-0435",
+      "group": "POS_CONTROL",
+      "tier": "PRIOR_GRG",
+      "query": "collection:astronomy (full:\"0342 -0435\" OR full:\"0342-0435\" OR full:\"034208-0435\" OR full:\"J0342-0435\" OR full:\"J034208-0435\")",
+      "aliases": [
+        "\"0342 -0435\"",
+        "\"0342-0435\"",
+        "\"034208-0435\"",
+        "\"J0342-0435\"",
+        "\"J034208-0435\""
+      ],
+      "http_status": 200,
+      "numFound": 1,
+      "n_returned": 1,
+      "n_radio_kw": 1,
+      "docs": [
+        {
+          "bibcode": "2018arXiv180807178V",
+          "year": "2018",
+          "doctype": "eprint",
+          "pub": "arXiv e-prints",
+          "doi": "10.48550/arXiv.1808.07178",
+          "first_author": "Villarreal Hernández, Agueda C.",
+          "title": "A Search for Extended Radio Sources in 1.3 sr of the VLA Sky Survey (VLASS)",
+          "radio_kw_hit": true
+        }
+      ]
+    }
+  ],
+  "extra_j0340_3113": []
+}

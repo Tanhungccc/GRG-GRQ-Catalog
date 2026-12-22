@@ -1,0 +1,134 @@
+{
+  "source": "B3_11 J024505-0842",
+  "fits_file": "cutout-2382068-imagecube-658836.fits",
+  "z_spec": 1.2384,
+  "core_emu_component": {
+    "idx": 1421544,
+    "ra": 41.274362,
+    "dec": -8.709453,
+    "fp_mJy": 25.261,
+    "fi_mJy": 27.466,
+    "maj_arcsec": 15.8,
+    "min_arcsec": 15.49,
+    "sbid": 90028,
+    "alpha": -0.42
+  },
+  "inner_E_peak_nearest_emu_component": {
+    "idx": 1443756,
+    "ra": 41.287705,
+    "dec": -8.713573,
+    "sep_from_e_peak_arcsec": 2.981,
+    "fp_mJy": 0.804,
+    "fi_mJy": 1.737,
+    "maj_arcsec": 25.17,
+    "min_arcsec": 19.32,
+    "sbid": 90028,
+    "fi_over_fp": 2.16
+  },
+  "pairs": [
+    {
+      "pair": "legacy_track_c_L1_L2",
+      "p_east_ra_deg": 41.308366,
+      "p_east_dec_deg": -8.705259,
+      "p_west_ra_deg": 41.262803,
+      "p_west_dec_deg": -8.713707,
+      "L_arcsec": 164.96,
+      "t_projection": 0.738,
+      "perp_offset_arcsec": 7.47,
+      "perp_limit_arcsec": 10.72,
+      "passes_track_c_geometry": true,
+      "D_peak_mpc_p18_z1p2384": 1.411,
+      "east_to_nearest_screen_arcsec": 1.06,
+      "west_to_nearest_screen_arcsec": 0.33,
+      "east_to_original_L1_arcsec": 0.0,
+      "west_to_original_L2_arcsec": 0.0
+    },
+    {
+      "pair": "interloper_audit_P2_P1",
+      "p_east_ra_deg": 41.308303,
+      "p_east_dec_deg": -8.705547,
+      "p_west_ra_deg": 41.262721,
+      "p_west_dec_deg": -8.713664,
+      "L_arcsec": 164.81,
+      "t_projection": 0.736,
+      "perp_offset_arcsec": 7.58,
+      "perp_limit_arcsec": 10.71,
+      "passes_track_c_geometry": true,
+      "D_peak_mpc_p18_z1p2384": 1.41,
+      "east_to_nearest_screen_arcsec": 0.0,
+      "west_to_nearest_screen_arcsec": 0.0,
+      "east_to_original_L1_arcsec": 1.06,
+      "west_to_original_L2_arcsec": 0.33
+    },
+    {
+      "pair": "retained_inner_E_W",
+      "p_east_ra_deg": 41.286899,
+      "p_east_dec_deg": -8.713779,
+      "p_west_ra_deg": 41.262721,
+      "p_west_dec_deg": -8.713664,
+      "L_arcsec": 86.04,
+      "t_projection": 0.519,
+      "perp_offset_arcsec": 15.36,
+      "perp_limit_arcsec": 6.0,
+      "passes_track_c_geometry": false,
+      "D_peak_mpc_p18_z1p2384": 0.736,
+      "east_to_nearest_screen_arcsec": 81.73,
+      "west_to_nearest_screen_arcsec": 0.0,
+      "east_to_original_L1_arcsec": 82.32,
+      "west_to_original_L2_arcsec": 0.33
+    }
+  ],
+  "rms_fragility": {
+    "rms_cat_uJy": 39.9,
+    "bridge_w_8conn_uJy": 202.133,
+    "bridge_w_4conn_uJy": 191.393,
+    "critical_rms_8conn_uJy": 40.427,
+    "critical_rms_delta_pct": 1.32,
+    "d_at_plus_1p3pct_mpc": 0.747,
+    "d_at_plus_1p4pct_mpc": 0.428,
+    "note": "Outer L1/P2 contour is truncated near the eastern cutout boundary (~+138 arcsec). Inner E peak is a genuine resolved EMU component (fi/fp=2.16) 81.75\" from the nearest checked interloper position P1/P2 and fails the Track C straightness limit (perp 15.36\" > 6.00\")."
+  },
+  "disposition": "RETAINED_PROVISIONALLY_WITH_EXPLICIT_PAIR_SWITCH_AND_UNCHECKED_E_CAVEAT",
+  "flags": [
+    "MASK_SENSITIVE",
+    "CONNECTIVITY_SENSITIVE",
+    "NEAR_SIZE_THRESHOLD",
+    "PHYSICAL_ASSOCIATION_PROVISIONAL",
+    "INNER_PAIR_FAILS_TRACKC_PERP",
+    "RMS_FRAGILE_1P3PCT",
+    "INNER_E_0OF8_OPT_IR_NEEDS_DEEPER_RADIO",
+    "OUTER_L1_OPTICAL_0P2AS_LOWQUAL_ZPHOT"
+  ],
+  "multiwave_peak_screening_20261221": {
+    "source": "02-Evidence/results/peak_matches.csv (FIRST, VLASS, LS-DR10, unWISE, AllWISE, CatWISE, Gaia, SDSS, DR16Q, MQv8, Duncan DR8, PS1)",
+    "inner_E": {
+      "ra": 41.2868933,
+      "dec": -8.7137778,
+      "optical_ir_hits_4p5as": 0,
+      "cataloged_radio_hits_4p5as": 0,
+      "vlass_peak_local_sigma": 2.83
+    },
+    "inner_W": {
+      "ra": 41.2627153,
+      "dec": -8.7136619,
+      "first_sep_as": 0.518,
+      "first_id": "J024503.0-084249",
+      "duncan_hits_4p5as": 2,
+      "nearest_duncan_sep_as": 2.999,
+      "nearest_duncan_fqual": 0
+    },
+    "outer_L1_excluded": {
+      "first_sep_as": 0.461,
+      "vlass_sep_as": 0.395,
+      "duncan_sep_as_wc": 0.188,
+      "duncan_sep_as_vizier": 0.208,
+      "duncan_zphot": "0.886\u00b10.685",
+      "duncan_fqual": 0,
+      "allwise_sep_as": 1.624
+    },
+    "gordon2023_core": {
+      "z_sdss": 1.23838,
+      "note": "Single core entry only; does not assign lobes."
+    }
+  }
+}

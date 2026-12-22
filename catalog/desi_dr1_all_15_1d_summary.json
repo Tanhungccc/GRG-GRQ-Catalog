@@ -1,0 +1,742 @@
+{
+  "description": "100% (15/15 unique targets; 18/18 redrock hits incl. 3 bright/dark duplicates) of DESI DR1 (iron) 1D coadd spectra downloaded, measured at 4 A inverse-variance-weighted binning, and raw coadds deleted.",
+  "v20_measured_3": {
+    "B4_1": {
+      "targetid": 39627574581659219,
+      "healpix": 17666,
+      "survey": "main",
+      "program": "dark",
+      "z": 0.886562,
+      "zerr": 0.000126,
+      "zwarn": 0,
+      "deltachi2": 754.66,
+      "spectype": "QSO",
+      "subtype": "LOZ",
+      "sep_radio_arcsec": 1.136,
+      "median_flux_3800_5100": 0.972,
+      "lines": {
+        "MgII": {
+          "lobs_A": 5280.0,
+          "int_snr": 31.77,
+          "peak_snr": 9.58,
+          "peak_A": 5284.0
+        },
+        "[OII]": {
+          "lobs_A": 7031.4,
+          "int_snr": 0.9,
+          "peak_snr": 3.67,
+          "peak_A": 7028.0
+        },
+        "H\u03b2": {
+          "lobs_A": 9171.2,
+          "int_snr": 1.86,
+          "peak_snr": 3.32,
+          "peak_A": 9160.0
+        },
+        "[OIII]": {
+          "lobs_A": 9445.7,
+          "int_snr": 9.94,
+          "peak_snr": 9.63,
+          "peak_A": 9448.0
+        }
+      },
+      "source_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/176/17666/coadd-main-dark-17666.fits",
+      "coadd_size_bytes": 197956800,
+      "compact_note": "Raw coadd FITS deleted after measurement to keep D:\\tmp clean; re-fetchable from source_url."
+    },
+    "B7A_01": {
+      "targetid": 39627742081194976,
+      "healpix": 18678,
+      "survey": "main",
+      "program": "dark",
+      "z": 1.720203,
+      "zerr": 0.00039,
+      "zwarn": 0,
+      "deltachi2": 8361.38,
+      "spectype": "QSO",
+      "subtype": "HIZ",
+      "sep_radio_arcsec": 0.217,
+      "median_flux_3800_5100": 11.214,
+      "lines": {
+        "SiIV": {
+          "lobs_A": 3799.5,
+          "int_snr": 7.69,
+          "peak_snr": 3.32,
+          "peak_A": 3820.0
+        },
+        "CIV": {
+          "lobs_A": 4213.8,
+          "int_snr": 45.72,
+          "peak_snr": 14.32,
+          "peak_A": 4216.0
+        },
+        "CIII]": {
+          "lobs_A": 5192.1,
+          "int_snr": 24.16,
+          "peak_snr": 8.69,
+          "peak_A": 5164.0
+        },
+        "MgII": {
+          "lobs_A": 7613.2,
+          "int_snr": 24.65,
+          "peak_snr": 9.22,
+          "peak_A": 7580.0
+        }
+      },
+      "source_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/186/18678/coadd-main-dark-18678.fits",
+      "coadd_size_bytes": 321966720,
+      "compact_note": "Raw coadd FITS deleted after measurement to keep D:\\tmp clean; re-fetchable from source_url."
+    },
+    "B7A_07": {
+      "targetid": 39627658308359094,
+      "healpix": 17640,
+      "survey": "main",
+      "program": "dark",
+      "z": 1.057754,
+      "zerr": 0.000599,
+      "zwarn": 4,
+      "deltachi2": 8.47,
+      "spectype": "QSO",
+      "subtype": "LOZ",
+      "sep_radio_arcsec": 0.367,
+      "median_flux_3800_5100": 0.742,
+      "lines": {
+        "CIII]": {
+          "lobs_A": 3927.7,
+          "int_snr": 2.04,
+          "peak_snr": 2.39,
+          "peak_A": 3944.0
+        },
+        "MgII": {
+          "lobs_A": 5759.1,
+          "int_snr": 10.11,
+          "peak_snr": 4.2,
+          "peak_A": 5736.0
+        },
+        "[OII]": {
+          "lobs_A": 7669.4,
+          "int_snr": 1.04,
+          "peak_snr": 1.89,
+          "peak_A": 7660.0
+        }
+      },
+      "source_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/176/17640/coadd-main-dark-17640.fits",
+      "coadd_size_bytes": 673750080,
+      "compact_note": "Raw coadd FITS deleted after measurement to keep D:\\tmp clean; re-fetchable from source_url."
+    }
+  },
+  "v22_measured_additional": [
+    {
+      "group": "CORE",
+      "label": "B6C_06 J020318-0356",
+      "survey": "main",
+      "program": "bright",
+      "healpix": 17708,
+      "z": 0.2935,
+      "coadd_status": "OK_PRIOR_RUN",
+      "median_pixel_snr_4A": 7.12,
+      "top_lines": "[NII]:-3.7\u03c3, CaH:-2.9\u03c3, CaK:-2.9\u03c3, H\u03b1:-2.4\u03c3"
+    },
+    {
+      "group": "CORE",
+      "label": "B4_2 J011012-0310",
+      "survey": "main",
+      "program": "bright",
+      "healpix": 17985,
+      "z": 0.20848,
+      "coadd_status": "OK_PRIOR_RUN",
+      "median_pixel_snr_4A": 27.44,
+      "top_lines": "CaK:-15.5\u03c3, [NII]:+5.7\u03c3, H\u03b1:+5.6\u03c3, CaH:-4.7\u03c3"
+    },
+    {
+      "group": "CORE",
+      "label": "B6C_10 J211135-0035",
+      "survey": "main",
+      "program": "bright",
+      "healpix": 19107,
+      "z": 0.46471,
+      "coadd_status": "OK_PRIOR_RUN",
+      "median_pixel_snr_4A": 4.18,
+      "top_lines": "H\u03b1:+30.7\u03c3, [NII]:+28.3\u03c3, [OIII]:+25.8\u03c3, [OII]:+9.8\u03c3"
+    },
+    {
+      "group": "CORE",
+      "label": "B6C_01 J235053-0632",
+      "survey": "main",
+      "program": "dark",
+      "healpix": 17376,
+      "targetid": 39627633910092227,
+      "sep_arcsec": 0.633,
+      "z": 0.685771,
+      "zerr": 7.9e-05,
+      "zwarn": 0,
+      "deltachi2": 648.2,
+      "spectype": "GALAXY",
+      "subtype": "",
+      "coadd_status": "OK",
+      "coadd_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/173/17376/coadd-main-dark-17376.fits",
+      "coadd_bytes": 224654400,
+      "median_pixel_snr_4A": 4.473,
+      "n_good_4A_bins": 1547,
+      "lines": {
+        "MgII": {
+          "lobs_A": 4718.1,
+          "int_snr": -0.12,
+          "peak_snr": -2.78,
+          "peak_A": 4696.0
+        },
+        "[OII]": {
+          "lobs_A": 6283.0,
+          "int_snr": -0.25,
+          "peak_snr": 2.67,
+          "peak_A": 6284.0
+        },
+        "CaK": {
+          "lobs_A": 6631.2,
+          "int_snr": -5.08,
+          "peak_snr": -4.37,
+          "peak_A": 6628.0
+        },
+        "CaH": {
+          "lobs_A": 6689.9,
+          "int_snr": -4.32,
+          "peak_snr": -4.69,
+          "peak_A": 6688.0
+        },
+        "H\u03b2": {
+          "lobs_A": 8195.1,
+          "int_snr": -4.56,
+          "peak_snr": -3.05,
+          "peak_A": 8180.0
+        },
+        "[OIII]": {
+          "lobs_A": 8440.4,
+          "int_snr": 3.9,
+          "peak_snr": 6.66,
+          "peak_A": 8440.0
+        }
+      }
+    },
+    {
+      "group": "CORE",
+      "label": "B5C_02 J210806-0016",
+      "survey": "main",
+      "program": "bright",
+      "healpix": 19113,
+      "targetid": 39627784007451691,
+      "sep_arcsec": 1.062,
+      "z": 0.492164,
+      "zerr": 0.000259,
+      "zwarn": 0,
+      "deltachi2": 364.23,
+      "spectype": "GALAXY",
+      "subtype": "",
+      "coadd_status": "OK",
+      "coadd_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/bright/191/19113/coadd-main-bright-19113.fits",
+      "coadd_bytes": 791020800,
+      "median_pixel_snr_4A": 6.168,
+      "n_good_4A_bins": 1550,
+      "lines": {
+        "MgII": {
+          "lobs_A": 4176.2,
+          "int_snr": 1.54,
+          "peak_snr": 1.8,
+          "peak_A": 4164.0
+        },
+        "[OII]": {
+          "lobs_A": 5561.4,
+          "int_snr": 1.06,
+          "peak_snr": 2.56,
+          "peak_A": 5540.0
+        },
+        "CaK": {
+          "lobs_A": 5869.7,
+          "int_snr": -3.72,
+          "peak_snr": -2.97,
+          "peak_A": 5868.0
+        },
+        "CaH": {
+          "lobs_A": 5921.6,
+          "int_snr": -2.24,
+          "peak_snr": -3.1,
+          "peak_A": 5912.0
+        },
+        "H\u03b2": {
+          "lobs_A": 7253.9,
+          "int_snr": -1.22,
+          "peak_snr": -2.24,
+          "peak_A": 7252.0
+        },
+        "[OIII]": {
+          "lobs_A": 7471.0,
+          "int_snr": 0.43,
+          "peak_snr": 1.68,
+          "peak_A": 7472.0
+        }
+      }
+    },
+    {
+      "group": "CORE",
+      "label": "M11 J215947-0048",
+      "survey": "main",
+      "program": "dark",
+      "healpix": 19041,
+      "targetid": 39627772141771756,
+      "sep_arcsec": 4.557,
+      "z": 0.736468,
+      "zerr": 0.00012,
+      "zwarn": 0,
+      "deltachi2": 300.61,
+      "spectype": "GALAXY",
+      "subtype": "",
+      "coadd_status": "OK",
+      "coadd_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/190/19041/coadd-main-dark-19041.fits",
+      "coadd_bytes": 340706880,
+      "median_pixel_snr_4A": 2.689,
+      "n_good_4A_bins": 1549,
+      "lines": {
+        "MgII": {
+          "lobs_A": 4859.9,
+          "int_snr": 0.96,
+          "peak_snr": 1.91,
+          "peak_A": 4892.0
+        },
+        "[OII]": {
+          "lobs_A": 6472.0,
+          "int_snr": 1.6,
+          "peak_snr": 2.44,
+          "peak_A": 6448.0
+        },
+        "CaK": {
+          "lobs_A": 6830.7,
+          "int_snr": -0.41,
+          "peak_snr": -2.21,
+          "peak_A": 6836.0
+        },
+        "CaH": {
+          "lobs_A": 6891.1,
+          "int_snr": -0.02,
+          "peak_snr": 2.27,
+          "peak_A": 6932.0
+        },
+        "H\u03b2": {
+          "lobs_A": 8441.5,
+          "int_snr": -2.63,
+          "peak_snr": -2.05,
+          "peak_A": 8472.0
+        },
+        "[OIII]": {
+          "lobs_A": 8694.2,
+          "int_snr": -1.69,
+          "peak_snr": -2.65,
+          "peak_A": 8664.0
+        }
+      }
+    },
+    {
+      "group": "LOBE",
+      "label": "B6C_06 J020318-0356|FITS_P1",
+      "survey": "main",
+      "program": "dark",
+      "healpix": 17708,
+      "targetid": 39627688641561936,
+      "sep_arcsec": 9.528,
+      "z": 1.482443,
+      "zerr": 7.2e-05,
+      "zwarn": 0,
+      "deltachi2": 70.82,
+      "spectype": "GALAXY",
+      "subtype": "",
+      "coadd_status": "OK",
+      "coadd_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/177/17708/coadd-main-dark-17708.fits",
+      "coadd_bytes": 479505600,
+      "median_pixel_snr_4A": 1.209,
+      "n_good_4A_bins": 1550,
+      "lines": {
+        "CIV": {
+          "lobs_A": 3845.5,
+          "int_snr": 0.3,
+          "peak_snr": 2.08,
+          "peak_A": 3856.0
+        },
+        "CIII]": {
+          "lobs_A": 4738.3,
+          "int_snr": -1.87,
+          "peak_snr": 2.2,
+          "peak_A": 4748.0
+        },
+        "MgII": {
+          "lobs_A": 6947.7,
+          "int_snr": -1.73,
+          "peak_snr": -1.91,
+          "peak_A": 6956.0
+        },
+        "[OII]": {
+          "lobs_A": 9252.3,
+          "int_snr": 7.63,
+          "peak_snr": 14.23,
+          "peak_A": 9256.0
+        }
+      }
+    },
+    {
+      "group": "CORE",
+      "label": "B6C_10 J211135-0035",
+      "survey": "main",
+      "program": "dark",
+      "healpix": 19107,
+      "targetid": 39627777980242670,
+      "sep_arcsec": 0.649,
+      "z": 0.464712,
+      "zerr": 8e-06,
+      "zwarn": 0,
+      "deltachi2": 18854.16,
+      "spectype": "GALAXY",
+      "subtype": "",
+      "coadd_status": "OK",
+      "coadd_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/191/19107/coadd-main-dark-19107.fits",
+      "coadd_bytes": 755331840,
+      "median_pixel_snr_4A": 9.355,
+      "n_good_4A_bins": 1549,
+      "lines": {
+        "MgII": {
+          "lobs_A": 4099.4,
+          "int_snr": 1.56,
+          "peak_snr": -2.15,
+          "peak_A": 4064.0
+        },
+        "[OII]": {
+          "lobs_A": 5459.1,
+          "int_snr": 20.24,
+          "peak_snr": 31.33,
+          "peak_A": 5460.0
+        },
+        "CaK": {
+          "lobs_A": 5761.7,
+          "int_snr": -6.24,
+          "peak_snr": -4.18,
+          "peak_A": 5764.0
+        },
+        "CaH": {
+          "lobs_A": 5812.7,
+          "int_snr": -1.27,
+          "peak_snr": 4.1,
+          "peak_A": 5812.0
+        },
+        "H\u03b2": {
+          "lobs_A": 7120.4,
+          "int_snr": 9.67,
+          "peak_snr": 17.06,
+          "peak_A": 7120.0
+        },
+        "[OIII]": {
+          "lobs_A": 7333.6,
+          "int_snr": 49.03,
+          "peak_snr": 71.8,
+          "peak_A": 7332.0
+        },
+        "H\u03b1": {
+          "lobs_A": 9612.6,
+          "int_snr": 59.49,
+          "peak_snr": 34.92,
+          "peak_A": 9612.0
+        },
+        "[NII]": {
+          "lobs_A": 9642.9,
+          "int_snr": 53.39,
+          "peak_snr": 34.56,
+          "peak_A": 9612.0
+        }
+      }
+    },
+    {
+      "group": "CORE",
+      "label": "#31 J034443-0155",
+      "survey": "main",
+      "program": "dark",
+      "healpix": 23100,
+      "targetid": 39627737350016379,
+      "sep_arcsec": 0.217,
+      "z": 0.945561,
+      "zerr": 1.5e-05,
+      "zwarn": 0,
+      "deltachi2": 87991.06,
+      "spectype": "QSO",
+      "subtype": "LOZ",
+      "coadd_status": "OK",
+      "coadd_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/231/23100/coadd-main-dark-23100.fits",
+      "coadd_bytes": 728936640,
+      "median_pixel_snr_4A": 68.63,
+      "n_good_4A_bins": 1550,
+      "lines": {
+        "CIII]": {
+          "lobs_A": 3713.6,
+          "int_snr": 74.9,
+          "peak_snr": 22.99,
+          "peak_A": 3708.0
+        },
+        "MgII": {
+          "lobs_A": 5445.1,
+          "int_snr": 194.01,
+          "peak_snr": 49.04,
+          "peak_A": 5436.0
+        },
+        "[OII]": {
+          "lobs_A": 7251.3,
+          "int_snr": 19.96,
+          "peak_snr": 25.84,
+          "peak_A": 7252.0
+        },
+        "CaK": {
+          "lobs_A": 7653.2,
+          "int_snr": -4.51,
+          "peak_snr": -3.59,
+          "peak_A": 7652.0
+        },
+        "CaH": {
+          "lobs_A": 7720.9,
+          "int_snr": 10.43,
+          "peak_snr": 5.59,
+          "peak_A": 7708.0
+        },
+        "H\u03b2": {
+          "lobs_A": 9458.0,
+          "int_snr": 69.72,
+          "peak_snr": 25.27,
+          "peak_A": 9452.0
+        }
+      }
+    },
+    {
+      "group": "CORE",
+      "label": "#31 J034443-0155",
+      "survey": "main",
+      "program": "dark",
+      "healpix": 23100,
+      "targetid": 39627737350016424,
+      "sep_arcsec": 8.857,
+      "z": 1.20295,
+      "zerr": 3.6e-05,
+      "zwarn": 0,
+      "deltachi2": 166.03,
+      "spectype": "GALAXY",
+      "subtype": "",
+      "coadd_status": "OK",
+      "coadd_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/231/23100/coadd-main-dark-23100.fits",
+      "coadd_bytes": 728936640,
+      "median_pixel_snr_4A": 0.48,
+      "n_good_4A_bins": 1550,
+      "lines": {
+        "CIII]": {
+          "lobs_A": 4204.8,
+          "int_snr": 0.12,
+          "peak_snr": 1.89,
+          "peak_A": 4188.0
+        },
+        "MgII": {
+          "lobs_A": 6165.5,
+          "int_snr": 0.1,
+          "peak_snr": 2.74,
+          "peak_A": 6124.0
+        },
+        "[OII]": {
+          "lobs_A": 8210.6,
+          "int_snr": 10.82,
+          "peak_snr": 18.17,
+          "peak_A": 8216.0
+        },
+        "CaK": {
+          "lobs_A": 8665.7,
+          "int_snr": -0.19,
+          "peak_snr": 1.97,
+          "peak_A": 8700.0
+        },
+        "CaH": {
+          "lobs_A": 8742.3,
+          "int_snr": 0.18,
+          "peak_snr": 3.66,
+          "peak_A": 8748.0
+        }
+      }
+    },
+    {
+      "group": "CORE",
+      "label": "B5C_04 J024310-0304",
+      "healpix": 17732,
+      "targetid": 39627712934971179,
+      "z": 0.473136,
+      "zerr": 0.000109,
+      "zwarn": 0,
+      "deltachi2": 1452.79,
+      "spectype": "GALAXY",
+      "sep_arcsec": 0.713,
+      "coadd_status": "OK",
+      "coadd_bytes": 434877120,
+      "median_pixel_snr_4A": 12.549,
+      "lines": {
+        "MgII": {
+          "lobs_A": 4122.9,
+          "int_snr": -2.64
+        },
+        "[OII]": {
+          "lobs_A": 5490.5,
+          "int_snr": -0.64
+        },
+        "CaK": {
+          "lobs_A": 5794.8,
+          "int_snr": -7.79
+        },
+        "CaH": {
+          "lobs_A": 5846.1,
+          "int_snr": -3.58
+        },
+        "H\u03b2": {
+          "lobs_A": 7161.4,
+          "int_snr": -3.54
+        },
+        "[OIII]": {
+          "lobs_A": 7375.8,
+          "int_snr": -0.48
+        }
+      },
+      "coadd_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/177/17732/coadd-main-dark-17732.fits"
+    },
+    {
+      "group": "CORE",
+      "label": "M1 J004059-0651",
+      "healpix": 17929,
+      "targetid": 39627622107321996,
+      "z": 0.351603,
+      "zerr": 5e-06,
+      "zwarn": 0,
+      "deltachi2": 139734.39,
+      "spectype": "QSO",
+      "sep_arcsec": 0.671,
+      "coadd_status": "OK",
+      "coadd_bytes": 333694080,
+      "median_pixel_snr_4A": 26.16,
+      "lines": {
+        "MgII": {
+          "lobs_A": 3782.8,
+          "int_snr": 40.64
+        },
+        "[OII]": {
+          "lobs_A": 5037.5,
+          "int_snr": 12.59
+        },
+        "CaK": {
+          "lobs_A": 5316.7,
+          "int_snr": -1.02
+        },
+        "CaH": {
+          "lobs_A": 5363.8,
+          "int_snr": -0.32
+        },
+        "H\u03b2": {
+          "lobs_A": 6570.6,
+          "int_snr": 43.84
+        },
+        "[OIII]": {
+          "lobs_A": 6767.3,
+          "int_snr": 90.21
+        },
+        "H\u03b1": {
+          "lobs_A": 8870.3,
+          "int_snr": 263.76
+        },
+        "[NII]": {
+          "lobs_A": 8898.2,
+          "int_snr": 213.65
+        }
+      },
+      "coadd_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/179/17929/coadd-main-dark-17929.fits"
+    },
+    {
+      "group": "CORE",
+      "label": "M12 J002909-0404",
+      "healpix": 17963,
+      "targetid": 39627688247296978,
+      "z": 1.917683,
+      "zerr": 0.000157,
+      "zwarn": 0,
+      "deltachi2": 17430.07,
+      "spectype": "QSO",
+      "sep_arcsec": 1.995,
+      "coadd_status": "OK",
+      "coadd_bytes": 112685760,
+      "median_pixel_snr_4A": 43.26,
+      "lines": {
+        "SiIV": {
+          "lobs_A": 4075.3,
+          "int_snr": 14.54
+        },
+        "CIV": {
+          "lobs_A": 4519.7,
+          "int_snr": -64.45
+        },
+        "CIII]": {
+          "lobs_A": 5569.1,
+          "int_snr": 33.6
+        },
+        "MgII": {
+          "lobs_A": 8165.9,
+          "int_snr": 60.65
+        }
+      },
+      "coadd_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/179/17963/coadd-main-dark-17963.fits"
+    },
+    {
+      "group": "LOBE",
+      "label": "#29 J215915-0211|L1_arch",
+      "healpix": 19018,
+      "targetid": 39627735902979960,
+      "z": 0.371393,
+      "zerr": 3.3e-05,
+      "zwarn": 0,
+      "deltachi2": 1832.26,
+      "spectype": "GALAXY",
+      "sep_arcsec": 6.204,
+      "coadd_status": "OK",
+      "coadd_bytes": 171996480,
+      "median_pixel_snr_4A": 18.086,
+      "lines": {
+        "MgII": {
+          "lobs_A": 3838.2,
+          "int_snr": -2.59
+        },
+        "[OII]": {
+          "lobs_A": 5111.3,
+          "int_snr": 6.33
+        },
+        "CaK": {
+          "lobs_A": 5394.6,
+          "int_snr": -8.77
+        },
+        "CaH": {
+          "lobs_A": 5442.3,
+          "int_snr": -3.97
+        },
+        "H\u03b2": {
+          "lobs_A": 6666.8,
+          "int_snr": -5.84
+        },
+        "[OIII]": {
+          "lobs_A": 6866.3,
+          "int_snr": 4.23
+        },
+        "H\u03b1": {
+          "lobs_A": 9000.2,
+          "int_snr": 19.07
+        },
+        "[NII]": {
+          "lobs_A": 9028.5,
+          "int_snr": 14.56
+        }
+      },
+      "coadd_url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/main/dark/190/19018/coadd-main-dark-19018.fits"
+    }
+  ],
+  "n_v20": 3,
+  "n_v22_ok": 14,
+  "n_unique_targets_verified": 15
+}
