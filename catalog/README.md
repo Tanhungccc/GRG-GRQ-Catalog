@@ -12,7 +12,7 @@
 | Repository | Archive package | Contents |
 | --- | --- | --- |
 | `catalog/` | top directory | Tables 1 and 2, evidence tiers, cross-matches, measurements, and test results |
-| `scripts/` | `scripts/` (nine scripts) | Reproduction, verification, figure, and packaging scripts |
+| `scripts/` | `scripts/` (ten scripts) | Reproduction, verification, figure, and packaging scripts |
 | `scripts/wide_search/` | `supplementary_sample/` | Supplementary sample: code, results, and input cutouts |
 | `paper/pasa_paper1/` | not included | LaTeX source, figures, and image descriptions of the paper |
 
@@ -22,8 +22,9 @@ All sources are candidates. None is confirmed as a giant radio galaxy or quasar 
 
 - **Table 1 (`catalog/table1_zspec_grgs.csv`) — `25` spectroscopic (`z_spec`) candidates** (`0.747–2.632 Mpc`, spectroscopic catalog entries across VizieR CfA [`14/25`], SDSS DR17 SkyServer [`10/25`], and DESI DR1 `iron` [`B7A_01`]; `25/25` separate host coordinates and unified `host_sep_arcsec`). Individual redshifts and radio associations can remain uncertain (e.g., `B3_11`, `B3_4`, `B5C_01`).
 - **Table 2 (`catalog/table2_zphot_candidates.csv`) — `13` photometric or rounded catalogue-estimated candidates** (`0.867–2.609 Mpc`; strictly separated from `z_spec`). Three rows carry published photometric uncertainties; ten come from Milliquas v7.2/v8 (rounded to `0.1` increments without individual `σ_z`; formatted consistently to one decimal place, `z_min = 0.121–0.470` for `D_5 ≥ 0.7 Mpc`).
-- **Ordinal Evidence Tiers (`catalog/tiers_h1_h4_matrix.csv`):** `Tier A = 10` (all `z_spec`, `9/10 ≥ 1.0 Mpc`), `Tier B = 23` (`12 z_spec`, `11 z_phot`), `Tier C = 5` (`3 z_spec`, `2 z_phot`). Across all 38 active systems, `13/38` are three-island (`3i`) at `3σ` (`3` in Tier A: `#31`, `N12`, `B7A_01`); at `5σ`, `B6C_06` and `B7A_17` also split into three.
-- **Tier A criteria and beam-corrected sizes (`catalog/tier_criteria.csv`, `38` rows):** the four numerical criteria for Tier A, the `5σ` size less one beam major axis (`24/38 ≥ 1.0 Mpc`), and the lobe separation `D_sep` of the EMU-search systems (`6/18 ≥ 1.0 Mpc`). The criteria were written after grading and used only to lower a tier: `N6`, `M5R`, `B4_2`, `B5C_04`, `B6C_10`, and `B6C_01` moved from Tier A to Tier B because none of their lobe peaks has a VLASS or FIRST component.
+- **Ordinal Evidence Tiers (`catalog/tiers_h1_h4_matrix.csv`):** `Tier A = 9` (all `z_spec`, `8/9 ≥ 1.0 Mpc`), `Tier B = 22` (`11 z_spec`, `11 z_phot`), `Tier C = 7` (`5 z_spec`, `2 z_phot`). Across all 38 active systems, `13/38` are three-island (`3i`) at `3σ` (`2` in Tier A: `#31`, `B7A_01`); at `5σ`, `B6C_06` and `B7A_17` also split into three.
+- **Tier A criteria and beam-corrected sizes (`catalog/tier_criteria.csv`, `38` rows):** the five numerical criteria for Tier A, the `5σ` size less one beam major axis (`24/38 ≥ 1.0 Mpc`), and the lobe separation `D_sep` of the EMU-search systems (`6/18 ≥ 1.0 Mpc`). The criteria were written after grading and used only to lower a tier: `N6`, `M5R`, `B4_2`, `B5C_04`, and `B6C_10` moved from Tier A to Tier B, and `B6C_01` from Tier A to Tier C, because none of their lobe peaks has a VLASS or FIRST component (`B6C_01` also fails the next check).
+- **Lobe-neighbour check (`catalog/lobe_neighbour_check.csv`, `75` lobes):** a lobe is doubtful if it is not joined to the core at `3σ` and an unrelated radio source at least half as bright lies within `90"`. This puts `N12` and `B6C_01` in Tier C.
 - **CatSouth redshifts (`catalog/catsouth_redshifts.csv`, `38` rows):** photometric redshifts of Fu et al. (2025) for `11` Table 1 and `8` Table 2 hosts, with sizes recomputed at those redshifts. The adopted redshifts are unchanged.
 - **Aligned-pair control (`catalog/m_aligned_pairs_null.json`):** EMU pairs whose two lobes point along the source axis, compared with shifted cores (`scripts/aligned_pairs_null.py`).
 - **Known systems recovered (`catalog/known_redetected.csv`, `2` rows):** `B4_7` (`2018arXiv180807178V`) and `B4_3` (Zhelenkova & Khoruzhenko 2026) were published by others and are not counted among the 38 candidates. Screening and cross-match files made before `B4_3` was moved still contain it, sometimes labelled `Table2`.
@@ -39,7 +40,7 @@ From inside an unpacked `zenodo_v1/` archive directory:
 python scripts/verify_zenodo.py
 ```
 
-`verify_zenodo.py` checks `SHA256SUMS.txt` byte-for-byte, CSV/JSON counts (`25 + 13 = 38`), tier counts (`10/23/5`), the Tier A criteria, the four excluded systems, `CITATION.cff` parity, `host_sep_arcsec` (`25/25`), Milliquas 1-decimal formatting (`10/10`), DESI distinct `TARGETID`s (`16`), `measurements_by_fits.csv` (`56` rows, `B3_11` split), Track C null totals (`93/60/343/804`, total `1,300`), the supplementary sample (`7` rows), and—when `astropy` / `numpy` are installed—*Planck* 2018 `LAS -> D` conversions (`33` rows, `≤0.001 Mpc`) and `track_c_realizations.npz`.
+`verify_zenodo.py` checks `SHA256SUMS.txt` byte-for-byte, CSV/JSON counts (`25 + 13 = 38`), tier counts (`9/22/7`), the Tier A criteria, the four excluded systems, `CITATION.cff` parity, `host_sep_arcsec` (`25/25`), Milliquas 1-decimal formatting (`10/10`), DESI distinct `TARGETID`s (`16`), `measurements_by_fits.csv` (`56` rows, `B3_11` split), Track C null totals (`93/60/343/804`, total `1,300`), the supplementary sample (`7` rows), and—when `astropy` / `numpy` are installed—*Planck* 2018 `LAS -> D` conversions (`33` rows, `≤0.001 Mpc`) and `track_c_realizations.npz`.
 
 To reproduce Track C core/group/pair counts from scratch with `scripts/reproduce_track_c.py`:
 

@@ -4,7 +4,8 @@
 A Tier A system needs all of: (1) a spectroscopic host redshift; (2) a 5-sigma size of at least 0.7 Mpc after
 subtracting one beam major axis, for every mask definition tested; (3) a VLASS or FIRST component within 6 arcsec
 of at least one ASKAP peak of the measured source (18 arcsec or more from the host); (4) no such component within
-1.5 arcsec of a Duncan (2022) or CatWISE2020 object at a peak that sets the size.
+1.5 arcsec of a Duncan (2022) or CatWISE2020 object at a peak that sets the size; (5) no doubtful lobe in
+lobe_neighbour_check.csv (a system with a doubtful lobe is in Tier C).
 The criteria were made explicit after the systems had been graded, so they are used only to lower a tier.
 
 usage: tier_criteria.py            (reads and writes in catalog/)
@@ -32,6 +33,7 @@ pair = {r["name"]: float(r["pair_sep_arcsec"]) for r in read("trackc_selected_pa
 peaks = read("lobe_host_check.csv")
 seen = {(p["name"], p["sep_host_arcsec"]) for p in peaks}
 assert OUTSIDE <= seen and NOT_SIZE <= seen
+doubt = {r["name"] for r in read("lobe_neighbour_check.csv") if r["doubtful"] == "1"}
 out = []
 for table in ("table1_zspec_grgs.csv", "table2_zphot_candidates.csv"):
     for r in read(table):
@@ -44,10 +46,10 @@ for table in ("table1_zspec_grgs.csv", "table2_zphot_candidates.csv"):
         pa = [float(p["pa_deg"]) for p in t]
         both = any(abs((x - y + 180) % 360 - 180) > 90 for x in pa for y in pa)
         host = [p for p in t if p["separate_host_at_peak"] == "1" and (n, p["sep_host_arcsec"]) not in NOT_SIZE]
-        crit = [r["z_type"] == "z_spec", low >= 0.7, bool(t), not host]
+        crit = [r["z_type"] == "z_spec", low >= 0.7, bool(t), not host, n not in doubt]
         out.append(dict(name=n, evidence_tier=r["evidence_tier"], z_type=r["z_type"], beam_major_arcsec=b, d_5s_mpc=d5, d_5s_minus_beam_mpc=round(d5 - b * mpc, 3), min_size_all_masks_minus_beam_mpc=round(low, 3),
                         d_sep_mpc=round(pair[n] * mpc, 3) if n in pair and not n.startswith("B3_11") else "", n_peaks_with_vlass_or_first=len(t), lobes_with_vlass_or_first=2 if both else int(bool(t)),
-                        c1_z_spec=int(crit[0]), c2_size=int(crit[1]), c3_lobe_component=int(crit[2]), c4_no_separate_host=int(crit[3]), meets_all=int(all(crit))))
+                        c1_z_spec=int(crit[0]), c2_size=int(crit[1]), c3_lobe_component=int(crit[2]), c4_no_separate_host=int(crit[3]), c5_no_doubtful_lobe=int(crit[4]), meets_all=int(all(crit))))
 with open(C / "tier_criteria.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, out[0], lineterminator="\n")
     w.writeheader()

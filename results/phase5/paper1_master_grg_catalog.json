@@ -986,8 +986,8 @@
       "arxiv_alias_status": "HTTP_200_0_HITS_20261221",
       "gordon2023_min_as": "17446.1",
       "koribalski2026_min_as": "80116.8",
-      "evidence_tier": "A",
-      "tier_reason": "z_spec verified + clean morph + pass screening",
+      "evidence_tier": "C",
+      "tier_reason": "N12_NE_lobe_bright_neighbour",
       "desi_dr1_z": "",
       "desi_dr1_zerr": "",
       "desi_dr1_zwarn": "",
@@ -997,7 +997,7 @@
       "desi_dr1_note": "NO_DR1_SPECTRUM_IN_10AS",
       "lobe_screen_v20_status": "VIZIER_CFA_11CAT_HTTP200_CHECKED",
       "primary_obs_ids": "FITS:cutout-2382030-imagecube-529845.fits | ASKAP:EMU SB77346 | SPEC:V/154/sdss16:1237678879958958576",
-      "h1_h4_summary": "H1 strongly favoured; H2-H4 disfavoured by current data",
+      "h1_h4_summary": "H1 plausible; one lobe may belong to a neighbouring source (H2)",
       "host_sep_legacy_logged_arcsec": "",
       "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
@@ -2156,8 +2156,8 @@
       "arxiv_alias_status": "HTTP_200_0_HITS_20261221",
       "gordon2023_min_as": "9680.4",
       "koribalski2026_min_as": "74614.6",
-      "evidence_tier": "B",
-      "tier_reason": "no_vlass_first_component_at_lobes",
+      "evidence_tier": "C",
+      "tier_reason": "B6C_01_NE_lobe_bright_neighbour",
       "desi_dr1_z": "0.68577",
       "desi_dr1_zerr": "0.00008",
       "desi_dr1_zwarn": "0",
@@ -2167,7 +2167,7 @@
       "desi_dr1_note": "DIRECT_MATCH (main/dark hp=17376 GALAXY/)",
       "lobe_screen_v20_status": "FITS_P2_CATWISE_0P55AS",
       "primary_obs_ids": "FITS:cutout-2382113-imagecube-351346.fits | ASKAP:EMU SB62516 | SPEC:V/154/sdss16:1237680243596919414 | DESI_DR1:39627633910092227:hp17376",
-      "h1_h4_summary": "H1 favoured; minor morph/size caveat",
+      "h1_h4_summary": "H1 plausible; one lobe may belong to a neighbouring source (H2)",
       "host_sep_legacy_logged_arcsec": "",
       "host_sep_basis": "angular_sep(radio_ra/dec, host_ra/dec)"
     },
@@ -4236,14 +4236,14 @@
   "table2_n_zphot": 13,
   "total_active_candidates": 38,
   "tier_counts": {
-    "A": 10,
-    "B": 23,
-    "C": 5
+    "A": 9,
+    "B": 22,
+    "C": 7
   },
   "tier_counts_t1_zspec": {
-    "A": 10,
-    "B": 12,
-    "C": 3
+    "A": 9,
+    "B": 11,
+    "C": 5
   },
   "tier_counts_t2_zphot": {
     "A": 0,
@@ -4782,7 +4782,17 @@
     "file": "tier_criteria.csv",
     "script": "tier_criteria.py",
     "date": "2026-12-22",
-    "tier_A": "spectroscopic redshift; 5-sigma size minus one beam major axis >= 0.7 Mpc for every mask tested; VLASS or FIRST component within 6 arcsec of at least one peak of the measured source 18 arcsec or more from the host; no such component within 1.5 arcsec of a D22 or CatWISE2020 object at a peak that sets the size",
+    "tier_A": "spectroscopic redshift; 5-sigma size minus one beam major axis >= 0.7 Mpc for every mask tested; VLASS or FIRST component within 6 arcsec of at least one peak of the measured source 18 arcsec or more from the host; no such component within 1.5 arcsec of a D22 or CatWISE2020 object at a peak that sets the size; no doubtful lobe in lobe_neighbour_check.csv",
     "note": "Made explicit after the systems had been graded, so used only to lower a tier. J000416.7-290235, #3, #13, M11, and #18 meet all four criteria but stay in Tier B because of earlier caveats."
+  },
+  "lobe_neighbour_check": {
+    "file": "lobe_neighbour_check.csv",
+    "script": "lobe_neighbour_check.py",
+    "date": "2026-12-22",
+    "rule": "a lobe is doubtful if it is not joined to the core at 3 sigma and a radio source outside the measured source, at least half as bright, lies within 90 arcsec",
+    "tier_changed": {
+      "N12 J015029-0245": "A -> C",
+      "B6C_01 J235053-0632": "B -> C"
+    }
   }
 }

@@ -9,7 +9,7 @@ J000416.7-290235,T1_zspec,B,0.5584,,0.841,NO,z_spec (size depends on mask/host a
 #13 J023749-0314,T1_zspec,B,0.3713,174.2,0.922,NO,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
 M11 J215947-0048,T1_zspec,B,0.7376,340.76,2.557,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
 M1 J004059-0651,T1_zspec,A,0.351,377.78,1.929,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
-N12 J015029-0245,T1_zspec,A,0.8135,218.3,1.696,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+N12 J015029-0245,T1_zspec,C,0.8135,218.3,1.696,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
 #18 J39.76-8.28,T1_zspec,B,0.4841,196.3,1.214,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
 N6 J020702-2718,T1_zspec,B,0.2087,305.0,1.074,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
 M5R J050416-3428,T1_zspec,B,0.3096,335.5,1.576,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
@@ -22,7 +22,7 @@ B5C_04 J024310-0304,T1_zspec,B,0.4728,192.7,1.176,YES,z_spec (size depends on ma
 B5C_01 J021823-0819,T1_zspec,C,0.5867,132.2,0.901,NO,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
 B6C_06 J020318-0356,T1_zspec,B,0.2931,293.8,1.329,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
 B6C_10 J211135-0035,T1_zspec,B,0.465,178.5,1.08,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
-B6C_01 J235053-0632,T1_zspec,B,0.6854,254.4,1.856,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
+B6C_01 J235053-0632,T1_zspec,C,0.6854,254.4,1.856,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
 B7A_01 J223259-0200,T1_zspec,A,1.72020,188.0,1.631,YES,z_spec (size depends on mask/host assoc; see mask_sensitivity & B4_1/#1),,,,,
 J034021.6-311352,T2_zphot,B,0.336±0.027,,0.885,NO,No D22 error — sensitivity scenario only (no Gaussian P),,,,UNAVAILABLE,UNAVAILABLE
 J003132.1-201021,T2_zphot,B,0.694±0.065,,0.867,NO,No D22 error — sensitivity scenario only (no Gaussian P),,,,UNAVAILABLE,UNAVAILABLE

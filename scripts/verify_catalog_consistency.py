@@ -58,12 +58,17 @@ def main():
 
     tcr = read_csv(cat / "tier_criteria.csv")
     check("Tier criteria cover the candidates", {r["name"]: r["evidence_tier"] for r in tcr}, {r["name"]: r["evidence_tier"] for r in active})
-    check("Tier A systems failing a criterion", [r["name"] for r in tcr if r["evidence_tier"] == "A" and "0" in (r["c1_z_spec"], r["c2_size"], r["c3_lobe_component"], r["c4_no_separate_host"])], [])
+    check("Tier A systems failing a criterion", [r["name"] for r in tcr if r["evidence_tier"] == "A" and "0" in (r["c1_z_spec"], r["c2_size"], r["c3_lobe_component"], r["c4_no_separate_host"], r["c5_no_doubtful_lobe"])], [])
     check("Sizes >= 1 Mpc [5 sigma, minus beam]", [sum(float(r[k]) >= 1 for r in tcr) for k in ("d_5s_mpc", "d_5s_minus_beam_mpc")], [28, 24])
     check("3-sigma island counts", sum(r["isl"] == "3i" for r in active), 13)
     isl3 = {r["source_name"]: r["n_isl_3s"] for r in read_csv(cat / "measurements_by_fits.csv") if r["role"] == "primary" and r["n_isl_3s"] and r["catalog_status"].startswith("active")}
     check("Island column equals 3-sigma count", [r["name"] for r in active if r["name"] in isl3 and r["isl"] != isl3[r["name"]] + "i"], [])
 
+    nb = read_csv(cat / "lobe_neighbour_check.csv")
+    tier = {r["name"]: r["evidence_tier"] for r in active}
+    check("Lobe-neighbour check covers the candidates", {r["name"]: r["evidence_tier"] for r in nb}, tier)
+    check("Systems with a doubtful lobe, all in Tier C", sorted((r["name"], tier[r["name"]]) for r in nb if r["doubtful"] == "1"), [("B6C_01 J235053-0632", "C"), ("N12 J015029-0245", "C")])
+    check("Lobes [all, joined to the core]", [len(nb), sum(r["joined_to_core_3s"] == "1" for r in nb)], [75, 42])
     cs = read_csv(cat / "catsouth_redshifts.csv")
     check("CatSouth matches [z_spec, z_phot]", [sum(r["z_type"] == t and r["matched"] == "1" for r in cs) for t in ("z_spec", "z_phot")], [11, 8])
     check("CatSouth adopted redshifts equal the catalogue", {r["name"]: r["z_adopted"] for r in cs}, {r["name"]: r["z"] for r in active})
